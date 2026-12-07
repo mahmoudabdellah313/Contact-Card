@@ -1,0 +1,2424 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
+    <meta name="description" content="بطاقة التواصل الرقمية لمحمود عبداللاه علي - تواصل مباشر وحفظ جهة الاتصال">
+    <meta property="og:title" content="محمود عبداللاه علي | بطاقة التواصل الرقمية">
+    <meta property="og:description" content="تواصل مباشر عبر الهاتف، واتساب، البريد الإلكتروني، وحفظ جهة الاتصال">
+    <meta property="og:type" content="profile">
+    <meta name="theme-color" id="meta-theme-color" content="#0f766e">
+    <title>بطاقة التواصل الرقمية | محمود عبداللاه علي</title>
+    <script>
+        (function () {
+            try {
+                const stored = localStorage.getItem('contact_card_theme');
+                const theme = (stored === 'dark' || stored === 'light') ? stored : 'light';
+                document.documentElement.setAttribute('data-theme', theme);
+                const meta = document.getElementById('meta-theme-color');
+                if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b1120' : '#0f766e');
+            } catch (e) { }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-page: #f4f7fa;
+            --bg-grad-1: #e6f4f1;
+            --bg-grad-2: #e8f1fb;
+            --bg-card: #ffffff;
+            --bg-subtle: #f8fafc;
+            --bg-hover: #f1f5f9;
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
+            --accent: #0f766e;
+            --accent-hover: #0d625b;
+            --accent-soft: #d1fae5;
+            --banner-start: #0f766e;
+            --banner-mid: #0e7490;
+            --banner-end: #0284c7;
+            --whatsapp: #15803d;
+            --whatsapp-hover: #166534;
+            --call: #1d4ed8;
+            --call-hover: #1e40af;
+            --border: #e2e8f0;
+            --border-hover: #cbd5e1;
+            --badge-bg: #ecfdf5;
+            --badge-text: #047857;
+            --badge-border: #a7f3d0;
+            --card-ring: rgba(15, 23, 42, 0.06);
+            --focus-ring: rgba(15, 118, 110, 0.35);
+            --shadow-card: 0 22px 48px -18px rgba(15, 23, 42, 0.14), 0 6px 16px -6px rgba(15, 23, 42, 0.05);
+
+            /* ألوان الأيقونات الاحترافية - الوضع النهاري */
+            --icon-phone: #1d4ed8;
+            --icon-phone-bg: #eff6ff;
+            --icon-phone-border: #bfdbfe;
+            --icon-email: #4338ca;
+            --icon-email-bg: #eef2ff;
+            --icon-email-border: #c7d2fe;
+            --icon-web: #0369a1;
+            --icon-web-bg: #f0f9ff;
+            --icon-web-border: #bae6fd;
+            --icon-copy: #475569;
+            --icon-send: #0f766e;
+            --icon-external: #0284c7;
+            --icon-success: #047857;
+            --icon-fb: #1877f2;
+            --icon-fb-bg: #eff6ff;
+            --icon-fb-border: #bfdbfe;
+            --icon-li: #0a66c2;
+            --icon-li-bg: #e0f2fe;
+            --icon-li-border: #bae6fd;
+            --icon-gh: #1e293b;
+            --icon-gh-bg: #f1f5f9;
+            --icon-gh-border: #cbd5e1;
+            --icon-tg: #0284c7;
+            --icon-tg-bg: #f0f9ff;
+            --icon-tg-border: #bae6fd;
+            --icon-x: #0f172a;
+            --icon-x-bg: #f8fafc;
+            --icon-x-border: #cbd5e1;
+            --icon-ig: #be185d;
+            --icon-ig-bg: #fdf2f8;
+            --icon-ig-border: #fbcfe8;
+            --icon-yt: #dc2626;
+            --icon-yt-bg: #fef2f2;
+            --icon-yt-border: #fecaca;
+            --icon-share: #99f6e4;
+            --icon-qr: #bae6fd;
+            --icon-moon: #fef08a;
+            --icon-sun: #fde047;
+            --icon-print: #e2e8f0;
+        }
+
+        [data-theme="dark"] {
+            --bg-page: #0b1120;
+            --bg-grad-1: #0f2936;
+            --bg-grad-2: #111827;
+            --bg-card: #111827;
+            --bg-subtle: #182234;
+            --bg-hover: #1f2c42;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --accent: #2dd4bf;
+            --accent-hover: #5eead4;
+            --accent-soft: rgba(45, 212, 191, 0.14);
+            --banner-start: #115e59;
+            --banner-mid: #155e75;
+            --banner-end: #0369a1;
+            --whatsapp: #16a34a;
+            --whatsapp-hover: #22c55e;
+            --call: #2563eb;
+            --call-hover: #3b82f6;
+            --border: #243247;
+            --border-hover: #364966;
+            --badge-bg: rgba(16, 185, 129, 0.14);
+            --badge-text: #6ee7b7;
+            --badge-border: rgba(110, 231, 183, 0.25);
+            --card-ring: rgba(255, 255, 255, 0.07);
+            --focus-ring: rgba(45, 212, 191, 0.4);
+            --shadow-card: 0 28px 60px -18px rgba(0, 0, 0, 0.65), 0 8px 20px -6px rgba(0, 0, 0, 0.4);
+
+            /* ألوان الأيقونات الاحترافية - الوضع الليلي */
+            --icon-phone: #60a5fa;
+            --icon-phone-bg: rgba(37, 99, 235, 0.16);
+            --icon-phone-border: rgba(96, 165, 250, 0.3);
+            --icon-email: #a5b4fc;
+            --icon-email-bg: rgba(99, 102, 241, 0.16);
+            --icon-email-border: rgba(165, 180, 252, 0.3);
+            --icon-web: #38bdf8;
+            --icon-web-bg: rgba(14, 165, 233, 0.16);
+            --icon-web-border: rgba(56, 189, 248, 0.3);
+            --icon-copy: #cbd5e1;
+            --icon-send: #2dd4bf;
+            --icon-external: #38bdf8;
+            --icon-success: #34d399;
+            --icon-fb: #60a5fa;
+            --icon-fb-bg: rgba(24, 119, 242, 0.18);
+            --icon-fb-border: rgba(96, 165, 250, 0.32);
+            --icon-li: #38bdf8;
+            --icon-li-bg: rgba(10, 102, 194, 0.2);
+            --icon-li-border: rgba(56, 189, 248, 0.32);
+            --icon-gh: #e2e8f0;
+            --icon-gh-bg: rgba(148, 163, 184, 0.15);
+            --icon-gh-border: rgba(203, 213, 225, 0.28);
+            --icon-tg: #38bdf8;
+            --icon-tg-bg: rgba(2, 132, 199, 0.18);
+            --icon-tg-border: rgba(56, 189, 248, 0.32);
+            --icon-x: #f8fafc;
+            --icon-x-bg: rgba(148, 163, 184, 0.14);
+            --icon-x-border: rgba(226, 232, 240, 0.26);
+            --icon-ig: #f472b6;
+            --icon-ig-bg: rgba(219, 39, 119, 0.18);
+            --icon-ig-border: rgba(244, 114, 182, 0.32);
+            --icon-yt: #f87171;
+            --icon-yt-bg: rgba(220, 38, 38, 0.18);
+            --icon-yt-border: rgba(248, 113, 113, 0.32);
+            --icon-share: #5eead4;
+            --icon-qr: #7dd3fc;
+            --icon-moon: #fde047;
+            --icon-sun: #facc15;
+            --icon-print: #f1f5f9;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+            background: radial-gradient(circle at 85% 0%, var(--bg-grad-1) 0%, var(--bg-page) 48%, var(--bg-grad-2) 100%);
+            color: var(--text-primary);
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+            line-height: 1.6;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        body.modal-open {
+            overflow: hidden;
+        }
+
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            inset-inline: 0;
+            height: 3px;
+            background: transparent;
+            z-index: 50;
+            pointer-events: none;
+        }
+
+        .scroll-progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, var(--accent), var(--banner-end));
+            transition: width 0.1s linear;
+        }
+
+        .card-wrapper {
+            width: 100%;
+            max-width: 448px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border-radius: 28px;
+            box-shadow: var(--shadow-card);
+            border: 1px solid var(--card-ring);
+            overflow: hidden;
+            animation: cardReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes cardReveal {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        .card-banner {
+            height: 122px;
+            background: linear-gradient(135deg, var(--banner-start) 0%, var(--banner-mid) 55%, var(--banner-end) 100%);
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 14px 16px;
+        }
+
+        .card-banner::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.24), transparent 62%);
+            pointer-events: none;
+        }
+
+        .banner-actions {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .banner-btn {
+            position: relative;
+            z-index: 2;
+            background: rgba(15, 23, 42, 0.28);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.32);
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 7px 12px;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .banner-btn.icon-only {
+            padding: 7px 9px;
+        }
+
+        .banner-btn:hover {
+            background: rgba(15, 23, 42, 0.44);
+        }
+
+        .banner-btn:active {
+            transform: scale(0.96);
+        }
+
+        #share-btn svg {
+            color: var(--icon-share);
+        }
+
+        #qr-btn svg {
+            color: var(--icon-qr);
+        }
+
+        #theme-icon-moon {
+            color: var(--icon-moon);
+        }
+
+        #theme-icon-sun {
+            color: var(--icon-sun);
+        }
+
+        #print-btn svg {
+            color: var(--icon-print);
+        }
+
+        .card-body {
+            padding: 0 24px 26px;
+            text-align: center;
+        }
+
+        .avatar-container {
+            width: 116px;
+            height: 116px;
+            margin: -58px auto 12px;
+            border-radius: 9999px;
+            padding: 4px;
+            background: var(--bg-card);
+            box-shadow: 0 12px 26px -8px rgba(15, 23, 42, 0.28);
+            position: relative;
+            z-index: 2;
+        }
+
+        .avatar-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 9999px;
+            object-fit: cover;
+            display: block;
+            background: var(--accent-soft);
+        }
+
+        .avatar-fallback {
+            width: 100%;
+            height: 100%;
+            border-radius: 9999px;
+            background: linear-gradient(135deg, var(--accent-soft), var(--bg-grad-2));
+            color: var(--accent);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.9rem;
+            font-weight: 800;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            border: 1px solid var(--badge-border);
+            border-radius: 9999px;
+            padding: 3px 12px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--badge-text);
+            animation: pulseDot 2.2s infinite;
+        }
+
+        @keyframes pulseDot {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: 0.45;
+                transform: scale(0.85);
+            }
+        }
+
+        .person-name {
+            font-size: 1.54rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .person-title {
+            font-size: 0.94rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 4px;
+            display: none;
+        }
+
+        .person-company,
+        .person-note {
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+            display: none;
+        }
+
+        .person-company {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .person-note {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 10px 14px;
+            margin-bottom: 18px;
+        }
+
+        .person-location {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 14px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .person-location svg {
+            color: var(--accent);
+        }
+
+        .quick-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        .wa-helper-row {
+            display: none;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+
+        .wa-copy-msg-btn {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+            border-radius: 9999px;
+            padding: 5px 12px;
+            font-family: inherit;
+            font-size: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .wa-copy-msg-btn svg {
+            width: 14px;
+            height: 14px;
+            color: var(--whatsapp);
+        }
+
+        .wa-copy-msg-btn:hover,
+        .wa-copy-msg-btn.copied {
+            background: var(--accent-soft);
+            border-color: var(--accent);
+            color: var(--text-primary);
+        }
+
+        .vcard-actions {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 22px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: none;
+            border-radius: 16px;
+            padding: 13px 16px;
+            font-family: inherit;
+            font-size: 0.94rem;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.15s ease, background-color 0.2s ease, opacity 0.2s ease;
+        }
+
+        .btn:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn:not(:disabled):hover {
+            transform: translateY(-1px);
+        }
+
+        .btn:not(:disabled):active {
+            transform: scale(0.98);
+        }
+
+        .btn:focus-visible,
+        .icon-action-btn:focus-visible,
+        .banner-btn:focus-visible,
+        .modal-btn:focus-visible,
+        .sheet-option:focus-visible,
+        .mode-pill:focus-visible,
+        .social-pill:focus-visible,
+        .copy-all-link:focus-visible,
+        .wa-copy-msg-btn:focus-visible {
+            outline: 3px solid var(--focus-ring);
+            outline-offset: 2px;
+        }
+
+        .btn-call {
+            background: var(--call);
+            color: #ffffff;
+        }
+
+        .btn-call:hover {
+            background: var(--call-hover);
+        }
+
+        .btn-whatsapp {
+            background: var(--whatsapp);
+            color: #ffffff;
+        }
+
+        .btn-whatsapp:hover {
+            background: var(--whatsapp-hover);
+        }
+
+        .btn-vcard {
+            flex: 1;
+            background: var(--accent);
+            color: #ffffff;
+            padding: 14px 18px;
+            font-size: 0.98rem;
+        }
+
+        [data-theme="dark"] .btn-vcard {
+            color: #062825;
+        }
+
+        .btn-vcard:not(:disabled):hover {
+            background: var(--accent-hover);
+        }
+
+        .btn-vcard-share {
+            background: var(--bg-subtle);
+            color: var(--accent);
+            border: 1px solid var(--border);
+            padding: 14px;
+            display: none;
+        }
+
+        .btn-vcard-share:not(:disabled):hover {
+            border-color: var(--accent);
+            background: var(--bg-hover);
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-inline: 4px;
+        }
+
+        .section-heading {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: var(--text-muted);
+            text-align: start;
+        }
+
+        .copy-all-link {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            color: var(--accent);
+            font-family: inherit;
+            font-size: 0.76rem;
+            font-weight: 700;
+            cursor: pointer;
+            padding: 4px 10px;
+            border-radius: 9999px;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .copy-all-link:hover,
+        .copy-all-link.copied {
+            background: var(--accent-soft);
+            border-color: var(--accent);
+        }
+
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            text-align: start;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 11px 14px;
+            transition: border-color 0.2s ease, background-color 0.2s ease;
+        }
+
+        .info-item:hover {
+            border-color: var(--border-hover);
+            background: var(--bg-hover);
+        }
+
+        .info-main {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+            flex: 1;
+        }
+
+        .info-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-icon[data-tone="phone"] {
+            color: var(--icon-phone);
+            background: var(--icon-phone-bg);
+            border-color: var(--icon-phone-border);
+        }
+
+        .info-icon[data-tone="email"] {
+            color: var(--icon-email);
+            background: var(--icon-email-bg);
+            border-color: var(--icon-email-border);
+        }
+
+        .info-icon[data-tone="web"] {
+            color: var(--icon-web);
+            background: var(--icon-web-bg);
+            border-color: var(--icon-web-border);
+        }
+
+        .info-text {
+            min-width: 0;
+            flex: 1;
+        }
+
+        .info-label {
+            display: block;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+
+        .info-value {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            direction: ltr;
+            unicode-bidi: isolate;
+            text-align: right;
+        }
+
+        .action-group {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+
+        .icon-action-btn {
+            width: 36px;
+            height: 36px;
+            padding: 0;
+            border: 1px solid var(--border);
+            background: var(--bg-card);
+            color: var(--icon-copy);
+            border-radius: 12px;
+            font-family: inherit;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.15s ease;
+        }
+
+        .icon-action-btn[data-role="send"] {
+            color: var(--icon-send);
+        }
+
+        .icon-action-btn[data-role="external"] {
+            color: var(--icon-external);
+        }
+
+        .icon-action-btn:hover {
+            background: var(--bg-hover);
+            border-color: var(--border-hover);
+        }
+
+        .icon-action-btn.copied {
+            background: var(--accent-soft);
+            color: var(--icon-success);
+            border-color: var(--accent);
+        }
+
+        .social-row {
+            display: none;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .social-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            border-radius: 9999px;
+            padding: 8px 15px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+        }
+
+        .social-pill[data-platform="facebook"] {
+            background: var(--icon-fb-bg);
+            border-color: var(--icon-fb-border);
+        }
+
+        .social-pill[data-platform="facebook"] svg {
+            color: var(--icon-fb);
+        }
+
+        .social-pill[data-platform="linkedin"] {
+            background: var(--icon-li-bg);
+            border-color: var(--icon-li-border);
+        }
+
+        .social-pill[data-platform="linkedin"] svg {
+            color: var(--icon-li);
+        }
+
+        .social-pill[data-platform="github"] {
+            background: var(--icon-gh-bg);
+            border-color: var(--icon-gh-border);
+        }
+
+        .social-pill[data-platform="github"] svg {
+            color: var(--icon-gh);
+        }
+
+        .social-pill[data-platform="telegram"] {
+            background: var(--icon-tg-bg);
+            border-color: var(--icon-tg-border);
+        }
+
+        .social-pill[data-platform="telegram"] svg {
+            color: var(--icon-tg);
+        }
+
+        .social-pill[data-platform="x"],
+        .social-pill[data-platform="twitter"] {
+            background: var(--icon-x-bg);
+            border-color: var(--icon-x-border);
+        }
+
+        .social-pill[data-platform="x"] svg,
+        .social-pill[data-platform="twitter"] svg {
+            color: var(--icon-x);
+        }
+
+        .social-pill[data-platform="instagram"] {
+            background: var(--icon-ig-bg);
+            border-color: var(--icon-ig-border);
+        }
+
+        .social-pill[data-platform="instagram"] svg {
+            color: var(--icon-ig);
+        }
+
+        .social-pill[data-platform="youtube"] {
+            background: var(--icon-yt-bg);
+            border-color: var(--icon-yt-border);
+        }
+
+        .social-pill[data-platform="youtube"] svg {
+            color: var(--icon-yt);
+        }
+
+        .social-pill:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            transform: translateY(-1px);
+        }
+
+        .card-footer {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(9, 13, 22, 0.62);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            z-index: 60;
+        }
+
+        .modal-backdrop.open {
+            display: flex;
+        }
+
+        .modal-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 24px;
+            width: 100%;
+            max-width: 356px;
+            text-align: center;
+            box-shadow: 0 24px 52px rgba(0, 0, 0, 0.35);
+            animation: cardReveal 0.2s ease;
+        }
+
+        .modal-title {
+            font-size: 1.06rem;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .modal-subtitle {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .qr-mode-switch {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 4px;
+            margin-bottom: 14px;
+        }
+
+        .mode-pill {
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            border-radius: 10px;
+            padding: 6px 8px;
+            font-family: inherit;
+            font-size: 0.78rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .mode-pill.active {
+            background: var(--bg-card);
+            color: var(--accent);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+        }
+
+        .qr-frame {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+            min-width: 248px;
+            min-height: 248px;
+        }
+
+        .qr-frame canvas {
+            width: 220px;
+            height: 220px;
+            display: block;
+            image-rendering: pixelated;
+        }
+
+        .qr-target-text {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            direction: ltr;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            margin-bottom: 14px;
+        }
+
+        .sheet-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 14px;
+            text-align: start;
+        }
+
+        .sheet-option {
+            width: 100%;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            border-radius: 14px;
+            padding: 11px 14px;
+            font-family: inherit;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .sheet-option:hover {
+            background: var(--bg-hover);
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .modal-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .modal-btn {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            border-radius: 14px;
+            padding: 10px;
+            font-family: inherit;
+            font-size: 0.84rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.15s ease;
+        }
+
+        .modal-btn.full {
+            grid-column: 1 / -1;
+        }
+
+        .modal-btn:hover {
+            background: var(--bg-hover);
+        }
+
+        .modal-btn.primary {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+        }
+
+        [data-theme="dark"] .modal-btn.primary {
+            color: #062825;
+        }
+
+        .modal-btn.primary:hover {
+            background: var(--accent-hover);
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: #0f172a;
+            color: #ffffff;
+            padding: 11px 20px;
+            border-radius: 9999px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease, transform 0.25s ease;
+            z-index: 70;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            max-width: calc(100vw - 32px);
+        }
+
+        .toast svg {
+            color: var(--icon-success);
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        svg {
+            width: 17px;
+            height: 17px;
+            flex-shrink: 0;
+        }
+
+        @media print {
+            body {
+                background: #ffffff !important;
+                padding: 0 !important;
+            }
+
+            .card {
+                box-shadow: none !important;
+                border: 1px solid #e2e8f0 !important;
+            }
+
+            .scroll-progress,
+            .banner-btn,
+            .icon-action-btn,
+            .copy-all-link,
+            .wa-helper-row,
+            .toast,
+            .modal-backdrop {
+                display: none !important;
+            }
+        }
+
+        @media (max-width: 390px) {
+            .card-body {
+                padding: 0 16px 22px;
+            }
+
+            .quick-actions {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+
+    <main class="card-wrapper">
+        <section class="card" aria-label="بطاقة التواصل الشخصية">
+            <div class="card-banner">
+                <div class="banner-actions">
+                    <button type="button" id="share-btn" class="banner-btn" aria-label="مشاركة البطاقة">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="18" cy="5" r="3" />
+                            <circle cx="6" cy="12" r="3" />
+                            <circle cx="18" cy="19" r="3" />
+                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+                        </svg>
+                        <span>مشاركة</span>
+                    </button>
+
+                    <button type="button" id="theme-toggle" class="banner-btn icon-only" aria-label="تبديل المظهر"
+                        title="تبديل الوضع النهاري / الليلي">
+                        <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                        <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none;">
+                            <circle cx="12" cy="12" r="5" />
+                            <line x1="12" y1="1" x2="12" y2="3" />
+                            <line x1="12" y1="21" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="3" y2="12" />
+                            <line x1="21" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </svg>
+                    </button>
+
+                    <button type="button" id="print-btn" class="banner-btn icon-only" aria-label="طباعة البطاقة"
+                        title="طباعة البطاقة">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 6 2 18 2 18 9" />
+                            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                            <rect x="6" y="14" width="12" height="8" />
+                        </svg>
+                    </button>
+                </div>
+
+                <button type="button" id="qr-btn" class="banner-btn" aria-label="عرض رمز QR">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="7" height="7" />
+                        <rect x="14" y="3" width="7" height="7" />
+                        <rect x="3" y="14" width="7" height="7" />
+                        <path d="M14 14h3v3h-3zM20 14v3h-3M14 20h7" />
+                    </svg>
+                    <span>رمز QR</span>
+                </button>
+            </div>
+
+            <div class="card-body">
+                <div class="avatar-container">
+                    <img id="profile-avatar" class="avatar-img" src="profile.jpg" alt="الصورة الشخصية">
+                    <div id="avatar-fallback" class="avatar-fallback" aria-hidden="true"></div>
+                </div>
+
+                <div class="status-badge" id="status-badge">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span id="display-status"></span>
+                </div>
+
+                <h1 class="person-name" id="display-name"></h1>
+                <p class="person-title" id="display-title"></p>
+                <p class="person-company" id="display-company"></p>
+                <p class="person-location" id="display-location-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span id="display-location"></span>
+                </p>
+
+                <p class="person-note" id="display-note"></p>
+
+                <div class="quick-actions">
+                    <a class="btn btn-call" id="call-link" href="#" aria-label="اتصال مباشر">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        <span>اتصال مباشر</span>
+                    </a>
+
+                    <a class="btn btn-whatsapp" id="whatsapp-link" href="#" target="_blank" rel="noopener noreferrer"
+                        aria-label="تواصل عبر واتساب">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path
+                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                        </svg>
+                        <span>واتساب</span>
+                    </a>
+                </div>
+
+                <div class="wa-helper-row" id="wa-helper-row">
+                    <button type="button" id="copy-wa-msg-btn" class="wa-copy-msg-btn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                        </svg>
+                        <span class="btn-label-text">نسخ نص رسالة واتساب</span>
+                    </button>
+                </div>
+
+                <div class="vcard-actions">
+                    <button type="button" id="download-vcard" class="btn btn-vcard">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>
+                        <span id="vcard-btn-text">حفظ جهة الاتصال (vCard)</span>
+                    </button>
+
+                    <button type="button" id="share-vcard-btn" class="btn btn-vcard-share"
+                        aria-label="مشاركة ملف جهة الاتصال" title="مشاركة ملف جهة الاتصال (.vcf)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+                            <polyline points="16 6 12 2 8 6" />
+                            <line x1="12" y1="2" x2="12" y2="15" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="section-header">
+                    <span class="section-heading">بيانات التواصل المباشرة</span>
+                    <button type="button" id="copy-all-btn" class="copy-all-link">نسخ الكل</button>
+                </div>
+
+                <div class="info-list" id="info-list"></div>
+                <div class="social-row" id="social-links-row"></div>
+                <div class="card-footer" id="copyright-footer"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- نافذة رمز QR -->
+    <div id="qr-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+        <div class="modal-box">
+            <h2 class="modal-title" id="qr-modal-title">امسح الرمز للتواصل</h2>
+            <p class="modal-subtitle">اختر نوع الرمز ثم وجّه كاميرا الهاتف</p>
+
+            <div class="qr-mode-switch" role="tablist" aria-label="نوع رمز QR">
+                <button type="button" class="mode-pill active" id="qr-mode-link" role="tab" aria-selected="true">رابط
+                    البطاقة</button>
+                <button type="button" class="mode-pill" id="qr-mode-contact" role="tab" aria-selected="false">جهة
+                    اتصال</button>
+            </div>
+
+            <div class="qr-frame">
+                <canvas id="qr-canvas" width="220" height="220" aria-label="رمز الاستجابة السريعة"></canvas>
+            </div>
+            <p class="qr-target-text" id="qr-target-text"></p>
+            <div class="modal-actions">
+                <button type="button" id="qr-download" class="modal-btn primary">حفظ PNG</button>
+                <button type="button" id="qr-copy-link" class="modal-btn">نسخ المحتوى</button>
+                <button type="button" id="qr-close" class="modal-btn full">إغلاق</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة خيارات البريد الإلكتروني والمشاركة -->
+    <div id="action-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="action-modal-title">
+        <div class="modal-box">
+            <h2 class="modal-title" id="action-modal-title">خيارات</h2>
+            <p class="modal-subtitle" id="action-modal-subtitle"></p>
+            <div class="sheet-list" id="action-sheet-list"></div>
+            <div class="modal-actions">
+                <button type="button" id="action-modal-close" class="modal-btn full">إغلاق</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12" />
+        </svg>
+        <span id="toast-message">تم النسخ بنجاح</span>
+    </div>
+
+    <script>
+        (function () {
+            'use strict';
+
+            const CONTACT_DATA = {
+                firstName: 'محمود عبداللاه',
+                lastName: 'علي',
+                fullName: 'محمود عبداللاه علي',
+                fileSlug: 'Mahmoud-Abdellah',
+                company: '',
+                title: '',
+                note: '',
+                status: '',
+                city: 'سوهاج',
+                country: 'مصر',
+                phoneRaw: '+201210783572',
+                phoneDisplay: '+20 121 078 3572',
+                whatsappNumber: '201210783572',
+                whatsappMessage: 'مرحباً محمود، تواصلت معك عبر بطاقة التواصل الرقمية.',
+                email: 'mahmoudabdellah313@gmail.com',
+                website: '',
+                socials: [
+                    {
+                        platform: 'facebook',
+                        label: 'Facebook',
+                        url: 'https://www.facebook.com/mahmoud.abdellah.532401'
+                    },
+                    {
+                        platform: 'linkedin',
+                        label: 'LinkedIn',
+                        url: 'https://www.linkedin.com/in/mahmoudabdellah313'
+                    },
+                    {
+                        platform: 'github',
+                        label: 'GitHub',
+                        url: 'https://github.com/mahmoudabdellah313'
+                    }
+                ]
+            };
+
+            const SVG_PATHS = {
+                copy: ['<rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>', 2],
+                check: ['<polyline points="20 6 9 17 4 12"/>', 2.4],
+                phone: ['<rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>', 2],
+                email: ['<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>', 2],
+                send: ['<line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>', 2],
+                globe: ['<circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>', 2],
+                external: ['<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>', 2],
+                facebook: ['<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>', 2],
+                linkedin: ['<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>', 2],
+                github: ['<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>', 2],
+                telegram: ['<line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>', 2],
+                x: ['<path d="M4 4l16 16"/><path d="M20 4L4 20"/>', 2.2],
+                twitter: ['<path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>', 2],
+                instagram: ['<rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>', 2],
+                youtube: ['<path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>', 2],
+                link: ['<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>', 2]
+            };
+
+            function buildSvg(name, decorative = true) {
+                const [inner, sw] = SVG_PATHS[name] || SVG_PATHS.link;
+                const aria = decorative ? ' aria-hidden="true"' : '';
+                return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"${aria}>${inner}</svg>`;
+            }
+
+            const $ = (id) => document.getElementById(id);
+            const rootEl = document.documentElement;
+            const metaThemeColor = $('meta-theme-color');
+            const themeToggleBtn = $('theme-toggle');
+            const themeIconMoon = $('theme-icon-moon');
+            const themeIconSun = $('theme-icon-sun');
+            const printBtn = $('print-btn');
+            const scrollBarEl = $('scroll-progress-bar');
+            const avatarImg = $('profile-avatar');
+            const avatarFallback = $('avatar-fallback');
+            const toastEl = $('toast');
+            const toastMsgEl = $('toast-message');
+            const vcardBtn = $('download-vcard');
+            const vcardBtnText = $('vcard-btn-text');
+            const shareVcardBtn = $('share-vcard-btn');
+            const shareBtn = $('share-btn');
+            const copyAllBtn = $('copy-all-btn');
+            const waHelperRow = $('wa-helper-row');
+            const copyWaMsgBtn = $('copy-wa-msg-btn');
+            const infoListEl = $('info-list');
+            const socialLinksRow = $('social-links-row');
+
+            const qrBtn = $('qr-btn');
+            const qrModal = $('qr-modal');
+            const qrClose = $('qr-close');
+            const qrDownload = $('qr-download');
+            const qrCopyLinkBtn = $('qr-copy-link');
+            const qrCanvas = $('qr-canvas');
+            const qrTargetText = $('qr-target-text');
+            const qrModeLinkBtn = $('qr-mode-link');
+            const qrModeContactBtn = $('qr-mode-contact');
+
+            const actionModal = $('action-modal');
+            const actionModalTitle = $('action-modal-title');
+            const actionModalSubtitle = $('action-modal-subtitle');
+            const actionSheetList = $('action-sheet-list');
+            const actionModalClose = $('action-modal-close');
+
+            let toastTimer = null;
+            let lastFocusedElement = null;
+            let currentQrMode = 'link';
+            const buttonResetTimers = new WeakMap();
+
+            const cleanText = (val) => String(val ?? '').replace(/[\r\n\u0000-\u001F\u007F]+/g, ' ').trim().slice(0, 500);
+            const isSafeHttpUrl = (url) => {
+                const candidate = cleanText(url);
+                if (!candidate) return false;
+                try {
+                    const parsed = new URL(candidate);
+                    return parsed.protocol === 'https:' || parsed.protocol === 'http:';
+                } catch (e) {
+                    return false;
+                }
+            };
+            const isSafePhone = (phone) => /^\+?[0-9\s\-()]{6,22}$/.test(cleanText(phone));
+            const isSafeEmail = (email) => /^[^\s@<>()[\]\\,;:\s@"]+@[^\s@<>()[\]\\,;:\s@"]+\.[^\s@<>()[\]\\,;:\s@"]{2,}$/.test(cleanText(email));
+            const sanitizeFileSlug = (slug) => {
+                const s = cleanText(slug).replace(/[^a-zA-Z0-9_-]/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
+                return s || 'Contact-Card';
+            };
+            const escapeVCard = (val) => cleanText(val).replace(/([\\;,])/g, '\\$1');
+            const escapeMeCard = (val) => cleanText(val).replace(/([\\;,:"])/g, '\\$1');
+            const formatUrl = (url) => cleanText(url).replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '');
+
+            function foldVCardLine(line, maxBytes = 75) {
+                const encoder = new TextEncoder();
+                if (encoder.encode(line).length <= maxBytes) return line;
+                const chars = Array.from(line);
+                const lines = [];
+                let current = '';
+                for (let i = 0; i < chars.length; i++) {
+                    const ch = chars[i];
+                    const limit = lines.length === 0 ? maxBytes : maxBytes - 1;
+                    if (encoder.encode(current + ch).length > limit && current.length > 0) {
+                        lines.push(lines.length === 0 ? current : ` ${current}`);
+                        current = ch;
+                    } else {
+                        current += ch;
+                    }
+                }
+                if (current.length > 0) {
+                    lines.push(lines.length === 0 ? current : ` ${current}`);
+                }
+                return lines.join('\r\n');
+            }
+
+            function updateScrollProgress() {
+                if (!scrollBarEl) return;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+                scrollBarEl.style.width = `${pct}%`;
+            }
+
+            window.addEventListener('scroll', updateScrollProgress, { passive: true });
+            updateScrollProgress();
+
+            function syncThemeUI(theme, persist) {
+                const isDark = theme === 'dark';
+                rootEl.setAttribute('data-theme', isDark ? 'dark' : 'light');
+                themeIconMoon.style.display = isDark ? 'none' : 'block';
+                themeIconSun.style.display = isDark ? 'block' : 'none';
+                if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#0b1120' : '#0f766e');
+                if (persist) {
+                    try { localStorage.setItem('contact_card_theme', theme); } catch (e) { }
+                }
+            }
+
+            syncThemeUI(rootEl.getAttribute('data-theme') || 'light', false);
+
+            themeToggleBtn.addEventListener('click', () => {
+                syncThemeUI(rootEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true);
+            });
+
+            printBtn.addEventListener('click', () => {
+                window.print();
+            });
+
+            function showToast(message) {
+                toastMsgEl.textContent = cleanText(message);
+                toastEl.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+            }
+
+            function triggerDownload(href, filename) {
+                const link = document.createElement('a');
+                link.href = href;
+                const extMatch = /\.([a-zA-Z0-9]+)$/.exec(filename);
+                const baseName = sanitizeFileSlug(filename.replace(/\.[^.]+$/, ''));
+                link.download = extMatch ? `${baseName}.${extMatch[1]}` : baseName;
+                link.rel = 'noopener';
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            }
+
+            function copyText(text, onSuccess, onFail) {
+                const safeStr = String(text ?? '').slice(0, 4000);
+                if (!safeStr) return showToast('لا يوجد محتوى متاح للنسخ');
+
+                const fail = () => {
+                    if (typeof onFail === 'function') onFail();
+                    else showToast('تعذّر النسخ في هذا المتصفح');
+                };
+
+                const legacyCopy = () => {
+                    const ta = document.createElement('textarea');
+                    ta.value = safeStr;
+                    ta.setAttribute('readonly', '');
+                    ta.style.cssText = 'position:fixed;opacity:0';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    let ok = false;
+                    try { ok = Boolean(document.execCommand('copy')); } catch (e) { ok = false; }
+                    document.body.removeChild(ta);
+                    if (ok && typeof onSuccess === 'function') onSuccess();
+                    else fail();
+                };
+
+                if (navigator.clipboard && window.isSecureContext) {
+                    navigator.clipboard.writeText(safeStr)
+                        .then(() => { if (typeof onSuccess === 'function') onSuccess(); })
+                        .catch(legacyCopy);
+                } else {
+                    legacyCopy();
+                }
+            }
+
+            function markCopied(btn) {
+                if (btn.classList.contains('icon-action-btn')) {
+                    if (!btn.dataset.origHtml) btn.dataset.origHtml = btn.innerHTML;
+                    btn.classList.add('copied');
+                    btn.innerHTML = buildSvg('check');
+                    clearTimeout(buttonResetTimers.get(btn));
+                    buttonResetTimers.set(btn, setTimeout(() => {
+                        btn.classList.remove('copied');
+                        btn.innerHTML = btn.dataset.origHtml;
+                    }, 1800));
+                    return;
+                }
+
+                const labelEl = btn.querySelector('.btn-label-text') || btn;
+                if (!btn.dataset.orig) btn.dataset.orig = labelEl.textContent;
+                btn.classList.add('copied');
+                labelEl.textContent = 'تم النسخ';
+                clearTimeout(buttonResetTimers.get(btn));
+                buttonResetTimers.set(btn, setTimeout(() => {
+                    btn.classList.remove('copied');
+                    labelEl.textContent = btn.dataset.orig;
+                }, 1800));
+            }
+
+            function attachCopyAction(btn, getVal, toastMessage) {
+                btn.addEventListener('click', () => {
+                    const val = typeof getVal === 'function' ? getVal() : getVal;
+                    if (!val) return showToast('لا يوجد محتوى متاح للنسخ');
+                    copyText(val, () => {
+                        showToast(toastMessage);
+                        markCopied(btn);
+                    });
+                });
+            }
+
+            function createCopyButton(value, toastMessage, ariaLabel) {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'icon-action-btn';
+                btn.dataset.role = 'copy';
+                btn.setAttribute('aria-label', ariaLabel);
+                btn.setAttribute('title', ariaLabel);
+                btn.innerHTML = buildSvg('copy');
+                attachCopyAction(btn, value, toastMessage);
+                return btn;
+            }
+
+            function createInfoRow({ iconName, label, value, tone, actions }) {
+                const item = document.createElement('div');
+                item.className = 'info-item';
+                item.innerHTML = `
+                    <div class="info-main">
+                        <div class="info-icon" data-tone="${tone || ''}">${buildSvg(iconName)}</div>
+                        <div class="info-text">
+                            <span class="info-label"></span>
+                            <span class="info-value"></span>
+                        </div>
+                    </div>`;
+                item.querySelector('.info-label').textContent = label;
+                item.querySelector('.info-value').textContent = value;
+
+                const group = document.createElement('div');
+                group.className = 'action-group';
+                actions.forEach((el) => group.appendChild(el));
+                item.appendChild(group);
+                return item;
+            }
+
+            function openModal(modalEl, focusTarget) {
+                lastFocusedElement = document.activeElement;
+                modalEl.classList.add('open');
+                document.body.classList.add('modal-open');
+                if (focusTarget) focusTarget.focus();
+            }
+
+            function closeModal(modalEl) {
+                modalEl.classList.remove('open');
+                if (!document.querySelector('.modal-backdrop.open')) {
+                    document.body.classList.remove('modal-open');
+                }
+                if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+                    lastFocusedElement.focus();
+                }
+            }
+
+            function bindModalClose(modalEl, closeBtn) {
+                closeBtn.addEventListener('click', () => closeModal(modalEl));
+                modalEl.addEventListener('click', (e) => { if (e.target === modalEl) closeModal(modalEl); });
+            }
+
+            function getValidSocials() {
+                return (CONTACT_DATA.socials || []).filter((item) => item && cleanText(item.label) && isSafeHttpUrl(item.url));
+            }
+
+            function getSocialByPlatform(name) {
+                const re = new RegExp(name, 'i');
+                const found = getValidSocials().find((s) => cleanText(s.platform).toLowerCase() === name || re.test(cleanText(s.label)));
+                return found ? cleanText(found.url) : '';
+            }
+
+            function getShareUrl() {
+                if (window.location && /^https?:$/i.test(window.location.protocol) && isSafeHttpUrl(window.location.href)) {
+                    return window.location.href;
+                }
+                const gh = getSocialByPlatform('github');
+                if (gh) return gh;
+                return isSafeHttpUrl(CONTACT_DATA.website) ? cleanText(CONTACT_DATA.website) : '';
+            }
+
+            function buildWhatsappUrl() {
+                const cleanWa = cleanText(CONTACT_DATA.whatsappNumber).replace(/[^\d]/g, '');
+                if (!/^\d{7,15}$/.test(cleanWa)) return '';
+                const msg = cleanText(CONTACT_DATA.whatsappMessage).slice(0, 600);
+                return msg
+                    ? `https://wa.me/${cleanWa}?text=${encodeURIComponent(msg)}`
+                    : `https://wa.me/${cleanWa}`;
+            }
+
+            function buildSummaryText() {
+                const locationText = [cleanText(CONTACT_DATA.city), cleanText(CONTACT_DATA.country)].filter(Boolean).join('، ');
+                const lines = [
+                    cleanText(CONTACT_DATA.fullName),
+                    cleanText(CONTACT_DATA.title),
+                    cleanText(CONTACT_DATA.company),
+                    locationText ? `الموقع: ${locationText}` : '',
+                    CONTACT_DATA.phoneDisplay ? `الهاتف: ${cleanText(CONTACT_DATA.phoneDisplay)}` : '',
+                    isSafeEmail(CONTACT_DATA.email) ? `البريد: ${cleanText(CONTACT_DATA.email)}` : '',
+                    isSafeHttpUrl(CONTACT_DATA.website) ? `الموقع الإلكتروني: ${cleanText(CONTACT_DATA.website)}` : ''
+                ];
+                getValidSocials().forEach((s) => lines.push(`${cleanText(s.label)}: ${cleanText(s.url)}`));
+                return lines.filter(Boolean).join('\n');
+            }
+
+            function openEmailSheet() {
+                if (!isSafeEmail(CONTACT_DATA.email)) return showToast('عنوان البريد الإلكتروني غير صالح');
+                const safeEmail = cleanText(CONTACT_DATA.email);
+                const subject = encodeURIComponent(`تواصل عبر البطاقة الرقمية - ${cleanText(CONTACT_DATA.fullName)}`);
+                actionModalTitle.textContent = 'إرسال بريد إلكتروني';
+                actionModalSubtitle.textContent = safeEmail;
+                actionSheetList.innerHTML = '';
+
+                const options = [
+                    {
+                        text: 'فتح تطبيق البريد الافتراضي',
+                        arrow: '←',
+                        href: `mailto:${encodeURIComponent(safeEmail)}?subject=${subject}`,
+                        external: false
+                    },
+                    {
+                        text: 'إرسال عبر Gmail في المتصفح',
+                        arrow: '↗',
+                        href: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(safeEmail)}&su=${subject}`,
+                        external: true
+                    }
+                ];
+
+                let firstLink = null;
+                options.forEach((opt) => {
+                    const a = document.createElement('a');
+                    a.className = 'sheet-option';
+                    a.href = opt.href;
+                    if (opt.external) {
+                        a.target = '_blank';
+                        a.rel = 'noopener noreferrer';
+                    }
+                    a.innerHTML = `<span></span><span></span>`;
+                    a.children[0].textContent = opt.text;
+                    a.children[1].textContent = opt.arrow;
+                    a.addEventListener('click', () => closeModal(actionModal));
+                    actionSheetList.appendChild(a);
+                    if (!firstLink) firstLink = a;
+                });
+
+                openModal(actionModal, firstLink);
+            }
+
+            function hydrateCard() {
+                const fullName = cleanText(CONTACT_DATA.fullName) || 'بطاقة التواصل';
+                document.title = `بطاقة التواصل الرقمية | ${fullName}`;
+                avatarImg.alt = `الصورة الشخصية لـ ${fullName}`;
+
+                const parts = fullName.split(/\s+/).filter(Boolean);
+                avatarFallback.textContent = parts.length <= 1
+                    ? (parts[0] || 'م').slice(0, 2)
+                    : `${parts[0][0]} ${parts[parts.length - 1][0]}`;
+
+                if (cleanText(CONTACT_DATA.status)) {
+                    $('display-status').textContent = cleanText(CONTACT_DATA.status);
+                } else {
+                    $('status-badge').style.display = 'none';
+                }
+
+                $('display-name').textContent = fullName;
+
+                if (cleanText(CONTACT_DATA.title)) {
+                    const titleEl = $('display-title');
+                    titleEl.textContent = cleanText(CONTACT_DATA.title);
+                    titleEl.style.display = 'block';
+                }
+
+                const locText = [cleanText(CONTACT_DATA.city), cleanText(CONTACT_DATA.country)].filter(Boolean).join('، ');
+                if (locText) {
+                    $('display-location').textContent = locText;
+                } else {
+                    $('display-location-wrap').style.display = 'none';
+                }
+
+                if (cleanText(CONTACT_DATA.company)) {
+                    const companyEl = $('display-company');
+                    companyEl.textContent = cleanText(CONTACT_DATA.company);
+                    companyEl.style.display = 'block';
+                }
+
+                if (cleanText(CONTACT_DATA.note)) {
+                    const noteEl = $('display-note');
+                    noteEl.textContent = cleanText(CONTACT_DATA.note);
+                    noteEl.style.display = 'block';
+                }
+
+                const callLinkEl = $('call-link');
+                const cleanPhone = cleanText(CONTACT_DATA.phoneRaw);
+                if (cleanPhone && isSafePhone(cleanPhone)) {
+                    callLinkEl.href = `tel:${cleanPhone.replace(/[^+\d]/g, '')}`;
+                } else {
+                    callLinkEl.removeAttribute('href');
+                    callLinkEl.setAttribute('aria-disabled', 'true');
+                }
+
+                const waLinkEl = $('whatsapp-link');
+                const waUrl = buildWhatsappUrl();
+                if (waUrl && isSafeHttpUrl(waUrl)) {
+                    waLinkEl.href = waUrl;
+                } else {
+                    waLinkEl.removeAttribute('href');
+                    waLinkEl.setAttribute('aria-disabled', 'true');
+                }
+
+                if (cleanText(CONTACT_DATA.whatsappMessage)) {
+                    waHelperRow.style.display = 'flex';
+                }
+
+                const sendEmailBtn = document.createElement('button');
+                sendEmailBtn.type = 'button';
+                sendEmailBtn.className = 'icon-action-btn';
+                sendEmailBtn.dataset.role = 'send';
+                sendEmailBtn.setAttribute('aria-label', 'إرسال بريد إلكتروني');
+                sendEmailBtn.setAttribute('title', 'إرسال بريد إلكتروني');
+                sendEmailBtn.innerHTML = buildSvg('send');
+                sendEmailBtn.addEventListener('click', openEmailSheet);
+
+                infoListEl.innerHTML = '';
+                if (CONTACT_DATA.phoneDisplay && isSafePhone(CONTACT_DATA.phoneDisplay)) {
+                    infoListEl.appendChild(createInfoRow({
+                        iconName: 'phone',
+                        label: 'رقم الهاتف',
+                        value: cleanText(CONTACT_DATA.phoneDisplay),
+                        tone: 'phone',
+                        actions: [createCopyButton(cleanPhone || cleanText(CONTACT_DATA.phoneDisplay), 'تم نسخ رقم الهاتف', 'نسخ رقم الهاتف')]
+                    }));
+                }
+
+                if (isSafeEmail(CONTACT_DATA.email)) {
+                    infoListEl.appendChild(createInfoRow({
+                        iconName: 'email',
+                        label: 'البريد الإلكتروني',
+                        value: cleanText(CONTACT_DATA.email),
+                        tone: 'email',
+                        actions: [
+                            createCopyButton(cleanText(CONTACT_DATA.email), 'تم نسخ البريد الإلكتروني', 'نسخ البريد الإلكتروني'),
+                            sendEmailBtn
+                        ]
+                    }));
+                }
+
+                if (isSafeHttpUrl(CONTACT_DATA.website)) {
+                    const safeWeb = cleanText(CONTACT_DATA.website);
+                    const visitWebLink = document.createElement('a');
+                    visitWebLink.className = 'icon-action-btn';
+                    visitWebLink.dataset.role = 'external';
+                    visitWebLink.href = safeWeb;
+                    visitWebLink.target = '_blank';
+                    visitWebLink.rel = 'noopener noreferrer';
+                    visitWebLink.setAttribute('aria-label', 'زيارة الموقع الإلكتروني');
+                    visitWebLink.setAttribute('title', 'زيارة الموقع الإلكتروني');
+                    visitWebLink.innerHTML = buildSvg('external');
+
+                    infoListEl.appendChild(createInfoRow({
+                        iconName: 'globe',
+                        label: 'الموقع الإلكتروني',
+                        value: formatUrl(safeWeb),
+                        tone: 'web',
+                        actions: [
+                            createCopyButton(safeWeb, 'تم نسخ رابط الموقع', 'نسخ رابط الموقع'),
+                            visitWebLink
+                        ]
+                    }));
+                }
+
+                socialLinksRow.innerHTML = '';
+                const validSocials = getValidSocials();
+                if (validSocials.length > 0) {
+                    validSocials.forEach((item) => {
+                        const a = document.createElement('a');
+                        const plat = cleanText(item.platform || item.label).toLowerCase();
+                        a.className = 'social-pill';
+                        a.dataset.platform = plat;
+                        a.href = cleanText(item.url);
+                        a.target = '_blank';
+                        a.rel = 'noopener noreferrer';
+                        a.innerHTML = `${buildSvg(plat)}<span></span>`;
+                        a.querySelector('span').textContent = cleanText(item.label);
+                        socialLinksRow.appendChild(a);
+                    });
+                    socialLinksRow.style.display = 'flex';
+                }
+
+                const year = Math.max(2026, new Date().getFullYear());
+                $('copyright-footer').textContent = `© ${year} ${fullName}. جميع الحقوق محفوظة.`;
+
+                if (typeof navigator.canShare === 'function') {
+                    try {
+                        const probe = new File(['BEGIN:VCARD\r\nEND:VCARD'], 'test.vcf', { type: 'text/vcard' });
+                        if (navigator.canShare({ files: [probe] })) {
+                            shareVcardBtn.style.display = 'inline-flex';
+                        }
+                    } catch (e) { }
+                }
+            }
+
+            hydrateCard();
+
+            avatarImg.addEventListener('error', () => {
+                avatarImg.style.display = 'none';
+                avatarFallback.style.display = 'flex';
+            });
+
+            attachCopyAction(copyWaMsgBtn, () => cleanText(CONTACT_DATA.whatsappMessage), 'تم نسخ رسالة واتساب الجاهزة');
+            attachCopyAction(copyAllBtn, buildSummaryText, 'تم نسخ جميع بيانات التواصل');
+
+            shareBtn.addEventListener('click', async () => {
+                const url = getShareUrl();
+                if (!url) return showToast('لا يوجد رابط متاح للمشاركة حالياً');
+                const fullName = cleanText(CONTACT_DATA.fullName);
+                const shareTitle = `بطاقة التواصل | ${fullName}`;
+                const shareText = CONTACT_DATA.title
+                    ? `${fullName} - ${cleanText(CONTACT_DATA.title)}`
+                    : fullName;
+
+                if (navigator.share) {
+                    try {
+                        await navigator.share({ title: shareTitle, text: shareText, url });
+                        return;
+                    } catch (e) {
+                        if (e && e.name === 'AbortError') return;
+                    }
+                }
+
+                copyText(url, () => showToast('تم نسخ رابط البطاقة للمشاركة'));
+            });
+
+            /* مولّد رمز QR محلي بالكامل (ISO/IEC 18004 - مستوى M) */
+            const StandardQR = (function () {
+                const EXP = new Uint8Array(512);
+                const LOG = new Uint8Array(256);
+                let v = 1;
+                for (let i = 0; i < 255; i++) {
+                    EXP[i] = v;
+                    LOG[v] = i;
+                    v <<= 1;
+                    if (v & 256) v ^= 0x11d;
+                }
+                for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
+
+                const gfMul = (a, b) => (a === 0 || b === 0 ? 0 : EXP[(LOG[a] + LOG[b]) % 255]);
+
+                function rsEncode(data, ecLen) {
+                    let poly = [1];
+                    for (let i = 0; i < ecLen; i++) {
+                        const next = new Array(poly.length + 1).fill(0);
+                        for (let j = 0; j < poly.length; j++) {
+                            next[j] ^= poly[j];
+                            next[j + 1] ^= gfMul(poly[j], EXP[i]);
+                        }
+                        poly = next;
+                    }
+                    const buf = new Uint8Array(data.length + ecLen);
+                    buf.set(data);
+                    for (let i = 0; i < data.length; i++) {
+                        const lead = buf[i];
+                        if (lead !== 0) {
+                            for (let j = 1; j < poly.length; j++) buf[i + j] ^= gfMul(poly[j], lead);
+                        }
+                    }
+                    return Array.from(buf.slice(data.length));
+                }
+
+                const VERSION_M = [
+                    null,
+                    [16, 10, 1, []],
+                    [28, 16, 1, [6, 18]],
+                    [44, 26, 1, [6, 22]],
+                    [64, 18, 2, [6, 26]],
+                    [86, 24, 2, [6, 30]],
+                    [108, 16, 4, [6, 34]],
+                    [124, 18, 4, [6, 22, 38]],
+                    [154, 22, 4, [6, 24, 42]]
+                ];
+                const FORMAT_BITS_M = [0x5412, 0x5125, 0x5e7c, 0x5b4b, 0x45f9, 0x40ce, 0x4f97, 0x4aa0];
+                const VERSION_BITS = { 7: 0x07c94, 8: 0x085bc };
+
+                function chooseVersion(byteLen) {
+                    for (let ver = 1; ver <= 8; ver++) {
+                        const maxBytes = Math.floor((VERSION_M[ver][0] * 8 - 12) / 8);
+                        if (byteLen <= maxBytes) return ver;
+                    }
+                    return 8;
+                }
+
+                function buildCodewords(bytes, ver) {
+                    const totalData = VERSION_M[ver][0];
+                    const maxBytes = Math.floor((totalData * 8 - 12) / 8);
+                    const sliced = bytes.slice(0, maxBytes);
+                    const bits = [];
+                    const pushBits = (num, len) => {
+                        for (let i = len - 1; i >= 0; i--) bits.push((num >> i) & 1);
+                    };
+
+                    pushBits(0b0100, 4);
+                    pushBits(sliced.length, 8);
+                    for (const b of sliced) pushBits(b, 8);
+
+                    const cap = totalData * 8;
+                    const term = Math.min(4, cap - bits.length);
+                    if (term > 0) pushBits(0, term);
+                    while (bits.length % 8 !== 0) bits.push(0);
+
+                    const dataCw = [];
+                    for (let i = 0; i < bits.length; i += 8) {
+                        let byteVal = 0;
+                        for (let b = 0; b < 8; b++) byteVal = (byteVal << 1) | bits[i + b];
+                        dataCw.push(byteVal);
+                    }
+
+                    const pads = [0xec, 0x11];
+                    let p = 0;
+                    while (dataCw.length < totalData) dataCw.push(pads[p++ % 2]);
+
+                    const [, ecPerBlock, numBlocks] = VERSION_M[ver];
+                    const shortLen = Math.floor(totalData / numBlocks);
+                    const longCount = totalData % numBlocks;
+                    const dataBlocks = [];
+                    const ecBlocks = [];
+                    let offset = 0;
+
+                    for (let b = 0; b < numBlocks; b++) {
+                        const len = shortLen + (b >= numBlocks - longCount ? 1 : 0);
+                        const block = dataCw.slice(offset, offset + len);
+                        offset += len;
+                        dataBlocks.push(block);
+                        ecBlocks.push(rsEncode(block, ecPerBlock));
+                    }
+
+                    const out = [];
+                    const maxLen = shortLen + (longCount > 0 ? 1 : 0);
+                    for (let i = 0; i < maxLen; i++) {
+                        for (let b = 0; b < numBlocks; b++) {
+                            if (i < dataBlocks[b].length) out.push(dataBlocks[b][i]);
+                        }
+                    }
+                    for (let i = 0; i < ecPerBlock; i++) {
+                        for (let b = 0; b < numBlocks; b++) out.push(ecBlocks[b][i]);
+                    }
+                    return out;
+                }
+
+                function createBaseMatrix(ver) {
+                    const size = 17 + ver * 4;
+                    const grid = Array.from({ length: size }, () => Array(size).fill(0));
+                    const reserved = Array.from({ length: size }, () => Array(size).fill(false));
+
+                    const setMod = (r, c, dark) => {
+                        if (r >= 0 && r < size && c >= 0 && c < size) {
+                            grid[r][c] = dark ? 1 : 0;
+                            reserved[r][c] = true;
+                        }
+                    };
+
+                    const placeFinder = (r0, c0) => {
+                        for (let r = -1; r <= 7; r++) {
+                            for (let c = -1; c <= 7; c++) {
+                                const inside = r >= 0 && r <= 6 && c >= 0 && c <= 6;
+                                const dark = inside && (r === 0 || r === 6 || c === 0 || c === 6 || (r >= 2 && r <= 4 && c >= 2 && c <= 4));
+                                setMod(r0 + r, c0 + c, dark);
+                            }
+                        }
+                    };
+
+                    placeFinder(0, 0);
+                    placeFinder(0, size - 7);
+                    placeFinder(size - 7, 0);
+
+                    for (let i = 8; i < size - 8; i++) {
+                        setMod(6, i, i % 2 === 0);
+                        setMod(i, 6, i % 2 === 0);
+                    }
+
+                    const centers = VERSION_M[ver][3];
+                    for (const rCenter of centers) {
+                        for (const cCenter of centers) {
+                            if (reserved[rCenter][cCenter]) continue;
+                            for (let dr = -2; dr <= 2; dr++) {
+                                for (let dc = -2; dc <= 2; dc++) {
+                                    setMod(rCenter + dr, cCenter + dc, Math.abs(dr) === 2 || Math.abs(dc) === 2 || (!dr && !dc));
+                                }
+                            }
+                        }
+                    }
+
+                    setMod(size - 8, 8, true);
+
+                    for (let i = 0; i < 9; i++) {
+                        if (i !== 6) {
+                            reserved[8][i] = true;
+                            reserved[i][8] = true;
+                        }
+                    }
+                    for (let i = 0; i < 8; i++) {
+                        reserved[8][size - 1 - i] = true;
+                        reserved[size - 1 - i][8] = true;
+                    }
+
+                    if (ver >= 7) {
+                        for (let i = 0; i < 6; i++) {
+                            for (let j = 0; j < 3; j++) {
+                                reserved[i][size - 11 + j] = true;
+                                reserved[size - 11 + j][i] = true;
+                            }
+                        }
+                    }
+
+                    return { grid, reserved, size };
+                }
+
+                const MASKS = [
+                    (r, c) => (r + c) % 2 === 0,
+                    (r) => r % 2 === 0,
+                    (_, c) => c % 3 === 0,
+                    (r, c) => (r + c) % 3 === 0,
+                    (r, c) => (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0,
+                    (r, c) => ((r * c) % 2) + ((r * c) % 3) === 0,
+                    (r, c) => (((r * c) % 2) + ((r * c) % 3)) % 2 === 0,
+                    (r, c) => (((r + c) % 2) + ((r * c) % 3)) % 2 === 0
+                ];
+
+                function applyInfoBits(grid, size, ver, maskId) {
+                    const fBits = FORMAT_BITS_M[maskId];
+                    const coordsA = [
+                        [8, 0], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5], [8, 7], [8, 8],
+                        [7, 8], [5, 8], [4, 8], [3, 8], [2, 8], [1, 8], [0, 8]
+                    ];
+                    const coordsB = [
+                        [size - 1, 8], [size - 2, 8], [size - 3, 8], [size - 4, 8], [size - 5, 8], [size - 6, 8], [size - 7, 8],
+                        [8, size - 8], [8, size - 7], [8, size - 6], [8, size - 5], [8, size - 4], [8, size - 3], [8, size - 2], [8, size - 1]
+                    ];
+                    for (let i = 0; i < 15; i++) {
+                        const bit = ((fBits >> (14 - i)) & 1) === 1 ? 1 : 0;
+                        grid[coordsA[i][0]][coordsA[i][1]] = bit;
+                        grid[coordsB[i][0]][coordsB[i][1]] = bit;
+                    }
+                    if (ver >= 7 && VERSION_BITS[ver]) {
+                        const vBits = VERSION_BITS[ver];
+                        for (let i = 0; i < 18; i++) {
+                            const bit = ((vBits >> (17 - i)) & 1) === 1 ? 1 : 0;
+                            const r = Math.floor(i / 3);
+                            const c = size - 11 + (i % 3);
+                            grid[r][c] = bit;
+                            grid[c][r] = bit;
+                        }
+                    }
+                }
+
+                function penaltyScore(grid, size) {
+                    let score = 0;
+                    const countRuns = (line) => {
+                        let run = 1;
+                        for (let i = 1; i < line.length; i++) {
+                            if (line[i] === line[i - 1]) run++;
+                            else {
+                                if (run >= 5) score += 3 + (run - 5);
+                                run = 1;
+                            }
+                        }
+                        if (run >= 5) score += 3 + (run - 5);
+                    };
+
+                    for (let r = 0; r < size; r++) {
+                        countRuns(grid[r]);
+                        countRuns(grid.map((row) => row[r]));
+                    }
+
+                    for (let r = 0; r < size - 1; r++) {
+                        for (let c = 0; c < size - 1; c++) {
+                            const v = grid[r][c];
+                            if (v === grid[r][c + 1] && v === grid[r + 1][c] && v === grid[r + 1][c + 1]) score += 3;
+                        }
+                    }
+                    return score;
+                }
+
+                function encode(text) {
+                    const bytes = new TextEncoder().encode(String(text ?? ''));
+                    const ver = chooseVersion(bytes.length);
+                    const codewords = buildCodewords(bytes, ver);
+                    const { grid, reserved, size } = createBaseMatrix(ver);
+
+                    const raw = grid.map((r) => r.slice());
+                    let bitIdx = 0;
+                    const totalBits = codewords.length * 8;
+                    let upward = true;
+
+                    for (let col = size - 1; col > 0; col -= 2) {
+                        if (col === 6) col--;
+                        for (let step = 0; step < size; step++) {
+                            const row = upward ? size - 1 - step : step;
+                            for (let dx = 0; dx < 2; dx++) {
+                                const c = col - dx;
+                                if (!reserved[row][c]) {
+                                    raw[row][c] = bitIdx < totalBits
+                                        ? (codewords[bitIdx >> 3] >> (7 - (bitIdx++ & 7))) & 1
+                                        : 0;
+                                }
+                            }
+                        }
+                        upward = !upward;
+                    }
+
+                    let best = null;
+                    let bestScore = Infinity;
+
+                    for (let m = 0; m < 8; m++) {
+                        const cand = raw.map((r) => r.slice());
+                        for (let r = 0; r < size; r++) {
+                            for (let c = 0; c < size; c++) {
+                                if (!reserved[r][c] && MASKS[m](r, c)) cand[r][c] ^= 1;
+                            }
+                        }
+                        applyInfoBits(cand, size, ver, m);
+                        const score = penaltyScore(cand, size);
+                        if (score < bestScore) {
+                            bestScore = score;
+                            best = cand;
+                        }
+                    }
+                    return best;
+                }
+
+                return { encode };
+            })();
+
+            function drawQRCode(canvas, text) {
+                const matrix = StandardQR.encode(text);
+                const modules = matrix.length;
+                const ctx = canvas.getContext('2d');
+                const scale = Math.min(2, Math.max(1, window.devicePixelRatio || 1));
+                const logicalSize = 220;
+                canvas.width = logicalSize * scale;
+                canvas.height = logicalSize * scale;
+                ctx.setTransform(scale, 0, 0, scale, 0, 0);
+
+                const quietZone = 16;
+                const cellSize = (logicalSize - quietZone * 2) / modules;
+                ctx.fillStyle = '#ffffff';
+                ctx.fillRect(0, 0, logicalSize, logicalSize);
+                ctx.fillStyle = '#0f172a';
+
+                for (let r = 0; r < modules; r++) {
+                    for (let c = 0; c < modules; c++) {
+                        if (matrix[r][c]) {
+                            const x = Math.floor(quietZone + c * cellSize);
+                            const y = Math.floor(quietZone + r * cellSize);
+                            ctx.fillRect(x, y, Math.ceil(quietZone + (c + 1) * cellSize) - x, Math.ceil(quietZone + (r + 1) * cellSize) - y);
+                        }
+                    }
+                }
+            }
+
+            function getMeCardPayload() {
+                const gh = getSocialByPlatform('github');
+                const li = getSocialByPlatform('linkedin');
+                const fb = getSocialByPlatform('facebook');
+                const primaryUrl = isSafeHttpUrl(CONTACT_DATA.website) ? cleanText(CONTACT_DATA.website) : gh;
+                const extraLinks = [
+                    gh && gh !== primaryUrl ? `GitHub ${gh}` : '',
+                    li ? `LinkedIn ${li}` : '',
+                    fb ? `Facebook ${fb}` : ''
+                ].filter(Boolean);
+                const fields = [
+                    CONTACT_DATA.fullName ? `N:${escapeMeCard(CONTACT_DATA.fullName)}` : '',
+                    isSafePhone(CONTACT_DATA.phoneRaw) ? `TEL:${escapeMeCard(cleanText(CONTACT_DATA.phoneRaw))}` : '',
+                    isSafeEmail(CONTACT_DATA.email) ? `EMAIL:${escapeMeCard(cleanText(CONTACT_DATA.email))}` : '',
+                    primaryUrl ? `URL:${escapeMeCard(primaryUrl)}` : '',
+                    extraLinks.length ? `NOTE:${escapeMeCard(extraLinks.join(' | '))}` : ''
+                ].filter(Boolean);
+                return `MECARD:${fields.join(';')};;`;
+            }
+
+            function getCurrentQrPayload() {
+                return currentQrMode === 'contact' ? getMeCardPayload() : getShareUrl();
+            }
+
+            function renderQr(mode) {
+                currentQrMode = mode === 'contact' ? 'contact' : 'link';
+                const isContact = currentQrMode === 'contact';
+                qrModeLinkBtn.classList.toggle('active', !isContact);
+                qrModeLinkBtn.setAttribute('aria-selected', String(!isContact));
+                qrModeContactBtn.classList.toggle('active', isContact);
+                qrModeContactBtn.setAttribute('aria-selected', String(isContact));
+
+                const payload = getCurrentQrPayload();
+                drawQRCode(qrCanvas, payload);
+                qrTargetText.textContent = isContact
+                    ? `${cleanText(CONTACT_DATA.fullName)} (${cleanText(CONTACT_DATA.phoneRaw)})`
+                    : payload;
+            }
+
+            attachCopyAction(
+                qrCopyLinkBtn,
+                getCurrentQrPayload,
+                () => currentQrMode === 'contact' ? 'تم نسخ بيانات جهة الاتصال (MeCard)' : 'تم نسخ رابط البطاقة'
+            );
+
+            qrModeLinkBtn.addEventListener('click', () => renderQr('link'));
+            qrModeContactBtn.addEventListener('click', () => renderQr('contact'));
+
+            qrBtn.addEventListener('click', () => {
+                renderQr('link');
+                openModal(qrModal, qrClose);
+            });
+
+            qrDownload.addEventListener('click', () => {
+                triggerDownload(
+                    qrCanvas.toDataURL('image/png'),
+                    `${sanitizeFileSlug(CONTACT_DATA.fileSlug)}-${currentQrMode === 'contact' ? 'Contact-QR' : 'Link-QR'}.png`
+                );
+                showToast('تم حفظ صورة رمز QR');
+            });
+
+            bindModalClose(qrModal, qrClose);
+            bindModalClose(actionModal, actionModalClose);
+
+            document.addEventListener('keydown', (e) => {
+                const openM = document.querySelector('.modal-backdrop.open');
+                if (!openM) return;
+                if (e.key === 'Escape') {
+                    closeModal(openM);
+                    return;
+                }
+                if (e.key === 'Tab') {
+                    const focusables = openM.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])');
+                    if (!focusables.length) return;
+                    const first = focusables[0];
+                    const last = focusables[focusables.length - 1];
+                    if (e.shiftKey && document.activeElement === first) {
+                        e.preventDefault();
+                        last.focus();
+                    } else if (!e.shiftKey && document.activeElement === last) {
+                        e.preventDefault();
+                        first.focus();
+                    }
+                }
+            });
+
+            function getAvatarBase64() {
+                return new Promise((resolve) => {
+                    if (!avatarImg.complete || avatarImg.naturalWidth === 0 || avatarImg.style.display === 'none') {
+                        return resolve(null);
+                    }
+                    try {
+                        const c = document.createElement('canvas');
+                        c.width = 240;
+                        c.height = 240;
+                        c.getContext('2d').drawImage(avatarImg, 0, 0, 240, 240);
+                        resolve(c.toDataURL('image/jpeg', 0.85).split(',')[1] || null);
+                    } catch (e) {
+                        resolve(null);
+                    }
+                });
+            }
+
+            async function tryFetchStaticVCard() {
+                if (!window.location || !/^https?:$/i.test(window.location.protocol)) return null;
+                try {
+                    const res = await fetch('contact.vcf', { cache: 'no-store' });
+                    if (!res.ok) return null;
+                    const text = await res.text();
+                    if (!text || text.length > 500000) return null;
+                    if (!/BEGIN:VCARD/i.test(text) || !/END:VCARD/i.test(text)) return null;
+                    const phone = cleanText(CONTACT_DATA.phoneRaw);
+                    const email = cleanText(CONTACT_DATA.email).toLowerCase();
+                    if (phone && !text.includes(phone)) return null;
+                    if (email && !text.toLowerCase().includes(email)) return null;
+                    return text.replace(/\r?\n/g, '\r\n');
+                } catch (e) {
+                    return null;
+                }
+            }
+
+            async function createVCardFile() {
+                const staticVCard = await tryFetchStaticVCard();
+                let content = staticVCard;
+                const safeSlug = sanitizeFileSlug(CONTACT_DATA.fileSlug);
+
+                if (!content) {
+                    const photoBase64 = await getAvatarBase64();
+                    const validSocials = getValidSocials();
+                    const ghUrl = getSocialByPlatform('github');
+                    const vcardUrl = isSafeHttpUrl(CONTACT_DATA.website) ? cleanText(CONTACT_DATA.website) : ghUrl;
+                    const notes = [];
+                    if (CONTACT_DATA.note) notes.push(cleanText(CONTACT_DATA.note));
+                    validSocials.forEach((soc) => notes.push(`${cleanText(soc.label)}: ${cleanText(soc.url)}`));
+
+                    const rawLines = [
+                        'BEGIN:VCARD',
+                        'VERSION:3.0',
+                        `N;CHARSET=UTF-8:${escapeVCard(CONTACT_DATA.lastName)};${escapeVCard(CONTACT_DATA.firstName)};;;`,
+                        `FN;CHARSET=UTF-8:${escapeVCard(CONTACT_DATA.fullName)}`
+                    ];
+                    if (CONTACT_DATA.company) rawLines.push(`ORG;CHARSET=UTF-8:${escapeVCard(CONTACT_DATA.company)}`);
+                    if (CONTACT_DATA.title) rawLines.push(`TITLE;CHARSET=UTF-8:${escapeVCard(CONTACT_DATA.title)}`);
+                    if (CONTACT_DATA.city || CONTACT_DATA.country) {
+                        rawLines.push(`ADR;TYPE=WORK;CHARSET=UTF-8:;;${escapeVCard(CONTACT_DATA.city)};;${escapeVCard(CONTACT_DATA.country)}`);
+                    }
+                    if (isSafePhone(CONTACT_DATA.phoneRaw)) rawLines.push(`TEL;TYPE=CELL:${cleanText(CONTACT_DATA.phoneRaw)}`);
+                    if (isSafeEmail(CONTACT_DATA.email)) rawLines.push(`EMAIL;TYPE=INTERNET:${cleanText(CONTACT_DATA.email)}`);
+                    if (vcardUrl) rawLines.push(`URL:${cleanText(vcardUrl)}`);
+                    validSocials.forEach((soc) => {
+                        rawLines.push(`X-SOCIALPROFILE;TYPE=${escapeVCard(soc.label)}:${cleanText(soc.url)}`);
+                    });
+                    if (notes.length) rawLines.push(`NOTE;CHARSET=UTF-8:${escapeVCard(notes.join(' | '))}`);
+                    rawLines.push(`REV:${new Date().toISOString()}`);
+
+                    if (photoBase64) {
+                        rawLines.push(`PHOTO;ENCODING=b;TYPE=JPEG:${photoBase64}`);
+                    }
+                    rawLines.push('END:VCARD');
+
+                    content = rawLines.map((ln) => foldVCardLine(ln)).join('\r\n');
+                }
+
+                return {
+                    blob: new Blob([content], { type: 'text/vcard;charset=utf-8' }),
+                    file: new File([content], `${safeSlug}.vcf`, { type: 'text/vcard' }),
+                    filename: `${safeSlug}.vcf`
+                };
+            }
+
+            vcardBtn.addEventListener('click', async () => {
+                const orig = vcardBtnText.textContent;
+                vcardBtn.disabled = true;
+                vcardBtnText.textContent = 'جاري تجهيز الملف...';
+                try {
+                    const { blob, filename } = await createVCardFile();
+                    const url = URL.createObjectURL(blob);
+                    triggerDownload(url, filename);
+                    setTimeout(() => URL.revokeObjectURL(url), 1000);
+                    showToast('تم حفظ ملف جهة الاتصال بنجاح');
+                } catch (e) {
+                    showToast('تعذّر إنشاء ملف جهة الاتصال');
+                } finally {
+                    vcardBtn.disabled = false;
+                    vcardBtnText.textContent = orig;
+                }
+            });
+
+            shareVcardBtn.addEventListener('click', async () => {
+                shareVcardBtn.disabled = true;
+                try {
+                    const { file } = await createVCardFile();
+                    await navigator.share({ title: cleanText(CONTACT_DATA.fullName), files: [file] });
+                } catch (e) {
+                    showToast('تعذّر مشاركة ملف جهة الاتصال');
+                } finally {
+                    shareVcardBtn.disabled = false;
+                }
+            });
+        })();
+    </script>
+</body>
+
+</html>
