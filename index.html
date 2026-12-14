@@ -2,273 +2,182 @@
 <html lang="ar" dir="rtl" data-theme="light">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta http-equiv="Content-Security-Policy"
-        content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';">
-    <meta name="description" content="بطاقة التواصل الرقمية لمحمود عبداللاه علي - تواصل مباشر وحفظ جهة الاتصال">
-    <meta property="og:title" content="محمود عبداللاه علي | بطاقة التواصل الرقمية">
-    <meta property="og:description" content="تواصل مباشر عبر الهاتف، واتساب، البريد الإلكتروني، وحفظ جهة الاتصال">
-    <meta property="og:type" content="profile">
-    <meta name="theme-color" id="meta-theme-color" content="#0f766e">
-    <title>بطاقة التواصل الرقمية | محمود عبداللاه علي</title>
-    <script>
-        (function () {
-            try {
-                const stored = localStorage.getItem('contact_card_theme');
-                const theme = (stored === 'dark' || stored === 'light') ? stored : 'light';
-                document.documentElement.setAttribute('data-theme', theme);
-                const meta = document.getElementById('meta-theme-color');
-                if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b1120' : '#0f766e');
-            } catch (e) { }
-        })();
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0f62fe" />
+    <meta name="description"
+        content="بطاقة التواصل الرقمية الرسمية - محمود عبداللاه علي البدري | أخصائي استقبال فندقي وخدمة عملاء" />
+    <meta property="og:title" content="محمود عبداللاه علي البدري | بطاقة تواصل رقمية" />
+    <meta property="og:description"
+        content="أخصائي استقبال وضيافة فندقية في فندق نيروخ - العقبة، الأردن. تواصل مباشر وحفظ جهة الاتصال بضغطة زر." />
+    <meta property="og:type" content="profile" />
+    <title>محمود عبداللاه علي البدري | بطاقة تواصل رقمية</title>
     <style>
         :root {
-            --bg-page: #f4f7fa;
-            --bg-grad-1: #e6f4f1;
-            --bg-grad-2: #e8f1fb;
+            /* لون أساسي واحد احترافي وأنيق: أزرق ملكي */
+            --accent: #0f62fe;
+            --accent-2: #1d4ed8;
+            --accent-soft: rgba(15, 98, 254, 0.09);
+            --accent-border: rgba(15, 98, 254, 0.25);
+            --shadow-btn: 0 8px 20px rgba(15, 98, 254, 0.24);
+            --focus-ring: 0 0 0 3px rgba(15, 98, 254, 0.32);
+
+            --bg-page-1: #e9eff8;
+            --bg-page-2: #f8fafc;
             --bg-card: #ffffff;
-            --bg-subtle: #f8fafc;
-            --bg-hover: #f1f5f9;
-            --text-primary: #0f172a;
+            --bg-elevated: #f8fafc;
+            --bg-hover: #eef4ff;
+            --text-main: #0f172a;
             --text-secondary: #334155;
             --text-muted: #64748b;
-            --accent: #0f766e;
-            --accent-hover: #0d625b;
-            --accent-soft: #d1fae5;
-            --banner-start: #0f766e;
-            --banner-mid: #0e7490;
-            --banner-end: #0284c7;
-            --whatsapp: #15803d;
-            --whatsapp-hover: #166534;
-            --call: #1d4ed8;
-            --call-hover: #1e40af;
-            --border: #e2e8f0;
+            --border-color: #e2e8f0;
             --border-hover: #cbd5e1;
-            --badge-bg: #ecfdf5;
-            --badge-text: #047857;
-            --badge-border: #a7f3d0;
-            --card-ring: rgba(15, 23, 42, 0.06);
-            --focus-ring: rgba(15, 118, 110, 0.35);
-            --shadow-card: 0 22px 48px -18px rgba(15, 23, 42, 0.14), 0 6px 16px -6px rgba(15, 23, 42, 0.05);
+            --whatsapp: #15803d;
+            --whatsapp-bg: #ecfdf3;
+            --whatsapp-hover: #dcfce7;
+            --whatsapp-border: #bbf7d0;
+            --status-dot: #10b981;
+            --status-bg: rgba(16, 185, 129, 0.12);
+            --status-text: #047857;
+            --shadow-card: 0 24px 60px rgba(15, 23, 42, 0.09), 0 4px 16px rgba(15, 23, 42, 0.03);
+            --toast-bg: #0f172a;
+            --toast-text: #ffffff;
+            --modal-backdrop: rgba(15, 23, 42, 0.55);
 
-            /* ألوان الأيقونات الاحترافية - الوضع النهاري */
-            --icon-phone: #1d4ed8;
-            --icon-phone-bg: #eff6ff;
-            --icon-phone-border: #bfdbfe;
-            --icon-email: #4338ca;
-            --icon-email-bg: #eef2ff;
-            --icon-email-border: #c7d2fe;
-            --icon-web: #0369a1;
-            --icon-web-bg: #f0f9ff;
-            --icon-web-border: #bae6fd;
-            --icon-copy: #475569;
-            --icon-send: #0f766e;
-            --icon-external: #0284c7;
-            --icon-success: #047857;
-            --icon-fb: #1877f2;
-            --icon-fb-bg: #eff6ff;
-            --icon-fb-border: #bfdbfe;
-            --icon-li: #0a66c2;
-            --icon-li-bg: #e0f2fe;
-            --icon-li-border: #bae6fd;
-            --icon-gh: #1e293b;
-            --icon-gh-bg: #f1f5f9;
-            --icon-gh-border: #cbd5e1;
-            --icon-tg: #0284c7;
-            --icon-tg-bg: #f0f9ff;
-            --icon-tg-border: #bae6fd;
-            --icon-x: #0f172a;
-            --icon-x-bg: #f8fafc;
-            --icon-x-border: #cbd5e1;
-            --icon-ig: #be185d;
-            --icon-ig-bg: #fdf2f8;
-            --icon-ig-border: #fbcfe8;
-            --icon-yt: #dc2626;
-            --icon-yt-bg: #fef2f2;
-            --icon-yt-border: #fecaca;
-            --icon-share: #99f6e4;
-            --icon-qr: #bae6fd;
-            --icon-moon: #fef08a;
-            --icon-sun: #fde047;
-            --icon-print: #e2e8f0;
+            --card-max-w: 440px;
+            --card-radius: 30px;
+            --card-pad-x: 22px;
+            --cover-h: 132px;
+            --avatar-size: 104px;
+            --avatar-font: 38px;
+            --name-size: 21.5px;
         }
 
-        [data-theme="dark"] {
-            --bg-page: #0b1120;
-            --bg-grad-1: #0f2936;
-            --bg-grad-2: #111827;
-            --bg-card: #111827;
-            --bg-subtle: #182234;
-            --bg-hover: #1f2c42;
-            --text-primary: #f1f5f9;
+        html[data-theme="dark"] {
+            --bg-page-1: #060911;
+            --bg-page-2: #0f172a;
+            --bg-card: #131c2e;
+            --bg-elevated: #1a263d;
+            --bg-hover: #20304c;
+            --text-main: #f8fafc;
             --text-secondary: #cbd5e1;
             --text-muted: #94a3b8;
-            --accent: #2dd4bf;
-            --accent-hover: #5eead4;
-            --accent-soft: rgba(45, 212, 191, 0.14);
-            --banner-start: #115e59;
-            --banner-mid: #155e75;
-            --banner-end: #0369a1;
-            --whatsapp: #16a34a;
-            --whatsapp-hover: #22c55e;
-            --call: #2563eb;
-            --call-hover: #3b82f6;
-            --border: #243247;
-            --border-hover: #364966;
-            --badge-bg: rgba(16, 185, 129, 0.14);
-            --badge-text: #6ee7b7;
-            --badge-border: rgba(110, 231, 183, 0.25);
-            --card-ring: rgba(255, 255, 255, 0.07);
-            --focus-ring: rgba(45, 212, 191, 0.4);
-            --shadow-card: 0 28px 60px -18px rgba(0, 0, 0, 0.65), 0 8px 20px -6px rgba(0, 0, 0, 0.4);
-
-            /* ألوان الأيقونات الاحترافية - الوضع الليلي */
-            --icon-phone: #60a5fa;
-            --icon-phone-bg: rgba(37, 99, 235, 0.16);
-            --icon-phone-border: rgba(96, 165, 250, 0.3);
-            --icon-email: #a5b4fc;
-            --icon-email-bg: rgba(99, 102, 241, 0.16);
-            --icon-email-border: rgba(165, 180, 252, 0.3);
-            --icon-web: #38bdf8;
-            --icon-web-bg: rgba(14, 165, 233, 0.16);
-            --icon-web-border: rgba(56, 189, 248, 0.3);
-            --icon-copy: #cbd5e1;
-            --icon-send: #2dd4bf;
-            --icon-external: #38bdf8;
-            --icon-success: #34d399;
-            --icon-fb: #60a5fa;
-            --icon-fb-bg: rgba(24, 119, 242, 0.18);
-            --icon-fb-border: rgba(96, 165, 250, 0.32);
-            --icon-li: #38bdf8;
-            --icon-li-bg: rgba(10, 102, 194, 0.2);
-            --icon-li-border: rgba(56, 189, 248, 0.32);
-            --icon-gh: #e2e8f0;
-            --icon-gh-bg: rgba(148, 163, 184, 0.15);
-            --icon-gh-border: rgba(203, 213, 225, 0.28);
-            --icon-tg: #38bdf8;
-            --icon-tg-bg: rgba(2, 132, 199, 0.18);
-            --icon-tg-border: rgba(56, 189, 248, 0.32);
-            --icon-x: #f8fafc;
-            --icon-x-bg: rgba(148, 163, 184, 0.14);
-            --icon-x-border: rgba(226, 232, 240, 0.26);
-            --icon-ig: #f472b6;
-            --icon-ig-bg: rgba(219, 39, 119, 0.18);
-            --icon-ig-border: rgba(244, 114, 182, 0.32);
-            --icon-yt: #f87171;
-            --icon-yt-bg: rgba(220, 38, 38, 0.18);
-            --icon-yt-border: rgba(248, 113, 113, 0.32);
-            --icon-share: #5eead4;
-            --icon-qr: #7dd3fc;
-            --icon-moon: #fde047;
-            --icon-sun: #facc15;
-            --icon-print: #f1f5f9;
+            --border-color: #24324a;
+            --border-hover: #36496b;
+            --accent: #3b82f6;
+            --accent-2: #2563eb;
+            --accent-soft: rgba(59, 130, 246, 0.15);
+            --accent-border: rgba(59, 130, 246, 0.34);
+            --whatsapp: #4ade80;
+            --whatsapp-bg: rgba(22, 163, 74, 0.14);
+            --whatsapp-hover: rgba(22, 163, 74, 0.24);
+            --whatsapp-border: rgba(74, 222, 128, 0.3);
+            --status-dot: #34d399;
+            --status-bg: rgba(52, 211, 153, 0.14);
+            --status-text: #6ee7b7;
+            --shadow-card: 0 28px 65px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.04);
+            --toast-bg: #f8fafc;
+            --toast-text: #0f172a;
+            --modal-backdrop: rgba(2, 6, 23, 0.72);
         }
 
-        *,
-        *::before,
-        *::after {
+        * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            -webkit-tap-highlight-color: transparent;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+        }
+
+        html,
+        body {
+            overflow-x: clip;
         }
 
         body {
-            font-family: 'Cairo', system-ui, -apple-system, sans-serif;
-            background: radial-gradient(circle at 85% 0%, var(--bg-grad-1) 0%, var(--bg-page) 48%, var(--bg-grad-2) 100%);
-            color: var(--text-primary);
+            background:
+                radial-gradient(circle at 15% 15%, var(--accent-soft), transparent 42%),
+                radial-gradient(circle at 85% 85%, rgba(29, 78, 216, 0.06), transparent 42%),
+                linear-gradient(145deg, var(--bg-page-1) 0%, var(--bg-page-2) 100%);
+            color: var(--text-main);
+            min-height: 100vh;
             min-height: 100dvh;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 24px 16px;
-            line-height: 1.6;
-            transition: background-color 0.25s ease, color 0.25s ease;
-        }
-
-        body.modal-open {
-            overflow: hidden;
-        }
-
-        .scroll-progress {
-            position: fixed;
-            top: 0;
-            inset-inline: 0;
-            height: 3px;
-            background: transparent;
-            z-index: 50;
-            pointer-events: none;
-        }
-
-        .scroll-progress-bar {
-            height: 100%;
-            width: 0%;
-            background: linear-gradient(90deg, var(--accent), var(--banner-end));
-            transition: width 0.1s linear;
-        }
-
-        .card-wrapper {
-            width: 100%;
-            max-width: 448px;
+            padding: clamp(12px, 3vw, 32px) clamp(10px, 2.5vw, 20px);
+            transition: background 0.25s ease, color 0.25s ease;
         }
 
         .card {
+            position: relative;
+            width: 100%;
+            max-width: var(--card-max-w);
             background: var(--bg-card);
-            border-radius: 28px;
+            border: 1px solid var(--border-color);
+            border-radius: var(--card-radius);
             box-shadow: var(--shadow-card);
-            border: 1px solid var(--card-ring);
             overflow: hidden;
-            animation: cardReveal 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+            text-align: center;
+            padding-bottom: 24px;
+            transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, max-width 0.25s ease, border-radius 0.25s ease;
+            animation: cardIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
         }
 
-        @keyframes cardReveal {
+        @keyframes cardIn {
             from {
                 opacity: 0;
-                transform: translateY(10px);
+                transform: translateY(12px) scale(0.99);
             }
 
             to {
                 opacity: 1;
-                transform: translateY(0);
+                transform: translateY(0) scale(1);
             }
         }
 
-        @media (prefers-reduced-motion: reduce) {
-
-            *,
-            *::before,
-            *::after {
-                animation: none !important;
-                transition: none !important;
-            }
-        }
-
-        .card-banner {
-            height: 122px;
-            background: linear-gradient(135deg, var(--banner-start) 0%, var(--banner-mid) 55%, var(--banner-end) 100%);
+        .cover {
             position: relative;
+            height: var(--cover-h);
+            background: linear-gradient(130deg, var(--accent) 0%, var(--accent-2) 100%);
+            background-size: 200% 200%;
+            animation: coverFlow 12s ease infinite;
             display: flex;
-            justify-content: space-between;
             align-items: flex-start;
-            padding: 14px 16px;
+            justify-content: space-between;
+            padding: clamp(12px, 3vw, 16px);
+            overflow: hidden;
         }
 
-        .card-banner::after {
+        @keyframes coverFlow {
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        .cover::before {
             content: "";
             position: absolute;
             inset: 0;
-            background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.24), transparent 62%);
+            background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+            background-size: 18px 18px;
+            opacity: 0.42;
             pointer-events: none;
         }
 
-        .banner-actions {
+        .cover::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.06) 0%, rgba(15, 23, 42, 0.24) 100%);
+            pointer-events: none;
+        }
+
+        .toolbar-group {
             position: relative;
             z-index: 2;
             display: flex;
@@ -276,782 +185,755 @@
             gap: 8px;
         }
 
-        .banner-btn {
-            position: relative;
-            z-index: 2;
-            background: rgba(15, 23, 42, 0.28);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.32);
-            color: #ffffff;
+        .icon-btn {
+            min-width: 36px;
+            height: 36px;
+            padding: 0 8px;
             border-radius: 12px;
-            padding: 7px 12px;
-            font-family: inherit;
-            font-size: 0.78rem;
-            font-weight: 700;
-            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            background: rgba(15, 23, 42, 0.22);
+            color: #ffffff;
+            font-size: 12.5px;
+            font-weight: 800;
             display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            transition: background-color 0.2s ease, transform 0.15s ease;
-        }
-
-        .banner-btn.icon-only {
-            padding: 7px 9px;
-        }
-
-        .banner-btn:hover {
-            background: rgba(15, 23, 42, 0.44);
-        }
-
-        .banner-btn:active {
-            transform: scale(0.96);
-        }
-
-        #share-btn svg {
-            color: var(--icon-share);
-        }
-
-        #qr-btn svg {
-            color: var(--icon-qr);
-        }
-
-        #theme-icon-moon {
-            color: var(--icon-moon);
-        }
-
-        #theme-icon-sun {
-            color: var(--icon-sun);
-        }
-
-        #print-btn svg {
-            color: var(--icon-print);
-        }
-
-        .card-body {
-            padding: 0 24px 26px;
-            text-align: center;
-        }
-
-        .avatar-container {
-            width: 116px;
-            height: 116px;
-            margin: -58px auto 12px;
-            border-radius: 9999px;
-            padding: 4px;
-            background: var(--bg-card);
-            box-shadow: 0 12px 26px -8px rgba(15, 23, 42, 0.28);
-            position: relative;
-            z-index: 2;
-        }
-
-        .avatar-img {
-            width: 100%;
-            height: 100%;
-            border-radius: 9999px;
-            object-fit: cover;
-            display: block;
-            background: var(--accent-soft);
-        }
-
-        .avatar-fallback {
-            width: 100%;
-            height: 100%;
-            border-radius: 9999px;
-            background: linear-gradient(135deg, var(--accent-soft), var(--bg-grad-2));
-            color: var(--accent);
-            display: none;
             align-items: center;
             justify-content: center;
-            font-size: 1.9rem;
-            font-weight: 800;
+            cursor: pointer;
+            backdrop-filter: blur(8px);
+            transition: background 0.2s ease, transform 0.15s ease;
         }
 
-        .status-badge {
+        .icon-btn:hover {
+            background: rgba(15, 23, 42, 0.4);
+            transform: translateY(-1px);
+        }
+
+        :is(.icon-btn, button, a, input, select, textarea):focus-visible {
+            outline: none;
+            box-shadow: var(--focus-ring);
+        }
+
+        .avatar-wrap {
+            position: relative;
+            z-index: 3;
+            margin-top: calc(var(--avatar-size) * -0.54);
+            display: flex;
+            justify-content: center;
+        }
+
+        .avatar-ring {
+            padding: 4px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            box-shadow: 0 10px 26px rgba(15, 23, 42, 0.18);
+        }
+
+        .avatar {
+            width: var(--avatar-size);
+            height: var(--avatar-size);
+            border-radius: 50%;
+            background: var(--bg-card);
+            border: 3px solid var(--bg-card);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--avatar-font);
+            font-weight: 800;
+            color: var(--accent);
+            overflow: hidden;
+            user-select: none;
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .info {
+            padding: 14px var(--card-pad-x) 16px;
+        }
+
+        .status-pill {
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            background: var(--badge-bg);
-            color: var(--badge-text);
-            border: 1px solid var(--badge-border);
-            border-radius: 9999px;
-            padding: 3px 12px;
-            font-size: 0.76rem;
+            padding: 4px 11px;
+            border-radius: 999px;
+            background: var(--status-bg);
+            color: var(--status-text);
+            font-size: 11.5px;
             font-weight: 700;
             margin-bottom: 10px;
+            max-width: 100%;
         }
 
         .status-dot {
             width: 7px;
             height: 7px;
+            flex-shrink: 0;
             border-radius: 50%;
-            background: var(--badge-text);
-            animation: pulseDot 2.2s infinite;
+            background: var(--status-dot);
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+            animation: pulseDot 2.2s ease-in-out infinite;
         }
 
         @keyframes pulseDot {
             0%, 100% {
-                opacity: 1;
-                transform: scale(1);
+                box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
             }
 
             50% {
-                opacity: 0.45;
-                transform: scale(0.85);
+                box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.35);
             }
         }
 
-        .person-name {
-            font-size: 1.54rem;
-            font-weight: 800;
-            color: var(--text-primary);
-            margin-bottom: 4px;
-        }
-
-        .person-title {
-            font-size: 0.94rem;
-            font-weight: 700;
-            color: var(--accent);
-            margin-bottom: 4px;
-            display: none;
-        }
-
-        .person-company,
-        .person-note {
-            font-size: 0.84rem;
-            color: var(--text-secondary);
-            display: none;
-        }
-
-        .person-company {
-            font-weight: 600;
-            margin-bottom: 4px;
-        }
-
-        .person-note {
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 10px 14px;
-            margin-bottom: 18px;
-        }
-
-        .person-location {
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            margin-bottom: 14px;
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-        }
-
-        .person-location svg {
-            color: var(--accent);
-        }
-
-        .quick-actions {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 12px;
-            margin-bottom: 10px;
-        }
-
-        .wa-helper-row {
-            display: none;
-            justify-content: center;
-            margin-bottom: 12px;
-        }
-
-        .wa-copy-msg-btn {
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            color: var(--text-secondary);
-            border-radius: 9999px;
-            padding: 5px 12px;
-            font-family: inherit;
-            font-size: 0.75rem;
-            font-weight: 700;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
-        }
-
-        .wa-copy-msg-btn svg {
-            width: 14px;
-            height: 14px;
-            color: var(--whatsapp);
-        }
-
-        .wa-copy-msg-btn:hover,
-        .wa-copy-msg-btn.copied {
-            background: var(--accent-soft);
-            border-color: var(--accent);
-            color: var(--text-primary);
-        }
-
-        .vcard-actions {
+        .name-row {
             display: flex;
-            gap: 8px;
-            margin-bottom: 22px;
-        }
-
-        .btn {
-            display: inline-flex;
+            width: 100%;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 6px;
+            margin-bottom: 4px;
+            flex-wrap: wrap;
+        }
+
+        .name {
+            font-size: var(--name-size);
+            font-weight: 800;
+            letter-spacing: -0.015em;
+            overflow-wrap: anywhere;
+        }
+
+        .verified-badge {
+            color: var(--accent);
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .role {
+            font-size: clamp(13px, 3.4vw, 14px);
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 8px;
+            overflow-wrap: anywhere;
+        }
+
+        .bio {
+            font-size: clamp(12.5px, 3.2vw, 13px);
+            color: var(--text-muted);
+            line-height: 1.65;
+            margin-bottom: 12px;
+            overflow-wrap: anywhere;
+        }
+
+        .skills-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .skill-chip {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-color);
+            padding: 4px 10px;
+            border-radius: 999px;
+        }
+
+        .primary-actions {
+            padding: 2px var(--card-pad-x) 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .cta-row {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 10px;
+        }
+
+        .btn-save {
+            padding: 13px 14px;
             border: none;
             border-radius: 16px;
-            padding: 13px 16px;
-            font-family: inherit;
-            font-size: 0.94rem;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+            color: #ffffff;
+            font-size: clamp(13px, 3.5vw, 14.5px);
             font-weight: 700;
-            text-decoration: none;
             cursor: pointer;
-            transition: transform 0.15s ease, background-color 0.2s ease, opacity 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: var(--shadow-btn);
+            transition: transform 0.16s ease, filter 0.2s ease;
+            min-width: 0;
         }
 
-        .btn:disabled {
-            opacity: 0.65;
-            cursor: not-allowed;
-            transform: none;
-        }
-
-        .btn:not(:disabled):hover {
+        .btn-save:hover {
+            filter: brightness(1.06);
             transform: translateY(-1px);
         }
 
-        .btn:not(:disabled):active {
-            transform: scale(0.98);
+        .btn-qr {
+            padding: 0 13px;
+            border-radius: 16px;
+            border: 1px solid var(--accent-border);
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: background 0.2s ease, transform 0.15s ease;
+            white-space: nowrap;
         }
 
-        .btn:focus-visible,
-        .icon-action-btn:focus-visible,
-        .banner-btn:focus-visible,
-        .modal-btn:focus-visible,
-        .sheet-option:focus-visible,
-        .mode-pill:focus-visible,
-        .social-pill:focus-visible,
-        .copy-all-link:focus-visible,
-        .wa-copy-msg-btn:focus-visible {
-            outline: 3px solid var(--focus-ring);
-            outline-offset: 2px;
+        .btn-qr:hover,
+        .btn-quick:hover,
+        .btn-copy:hover {
+            background: var(--bg-hover);
+            transform: translateY(-1px);
         }
 
-        .btn-call {
-            background: var(--call);
-            color: #ffffff;
+        .quick-row,
+        .copy-bar,
+        .inquiry-actions,
+        .qr-actions,
+        .qr-tabs {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
         }
 
-        .btn-call:hover {
-            background: var(--call-hover);
+        .copy-bar {
+            padding: 0 var(--card-pad-x) 14px;
+        }
+
+        .btn-quick {
+            padding: 11px 10px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-size: clamp(12.5px, 3.3vw, 13.5px);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-elevated);
+            color: var(--text-main);
+            transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+            min-width: 0;
+            white-space: nowrap;
+        }
+
+        .btn-quick:hover {
+            border-color: var(--border-hover);
         }
 
         .btn-whatsapp {
-            background: var(--whatsapp);
-            color: #ffffff;
+            background: var(--whatsapp-bg);
+            border-color: var(--whatsapp-border);
+            color: var(--whatsapp);
         }
 
         .btn-whatsapp:hover {
             background: var(--whatsapp-hover);
         }
 
-        .btn-vcard {
-            flex: 1;
-            background: var(--accent);
-            color: #ffffff;
-            padding: 14px 18px;
-            font-size: 0.98rem;
-        }
-
-        [data-theme="dark"] .btn-vcard {
-            color: #062825;
-        }
-
-        .btn-vcard:not(:disabled):hover {
-            background: var(--accent-hover);
-        }
-
-        .btn-vcard-share {
-            background: var(--bg-subtle);
-            color: var(--accent);
-            border: 1px solid var(--border);
-            padding: 14px;
-            display: none;
-        }
-
-        .btn-vcard-share:not(:disabled):hover {
-            border-color: var(--accent);
-            background: var(--bg-hover);
-        }
-
-        .section-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 10px;
-            padding-inline: 4px;
-        }
-
-        .section-heading {
-            font-size: 0.78rem;
-            font-weight: 800;
-            color: var(--text-muted);
-            text-align: start;
-        }
-
-        .copy-all-link {
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            color: var(--accent);
-            font-family: inherit;
-            font-size: 0.76rem;
+        .btn-copy {
+            padding: 10px;
+            border-radius: 14px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-card);
+            color: var(--text-secondary);
+            font-size: 12.5px;
             font-weight: 700;
             cursor: pointer;
-            padding: 4px 10px;
-            border-radius: 9999px;
-            transition: background-color 0.15s ease, border-color 0.15s ease;
-        }
-
-        .copy-all-link:hover,
-        .copy-all-link.copied {
-            background: var(--accent-soft);
-            border-color: var(--accent);
-        }
-
-        .info-list {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            text-align: start;
-        }
-
-        .info-item {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            border-radius: 18px;
-            padding: 11px 14px;
-            transition: border-color 0.2s ease, background-color 0.2s ease;
-        }
-
-        .info-item:hover {
-            border-color: var(--border-hover);
-            background: var(--bg-hover);
-        }
-
-        .info-main {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            min-width: 0;
-            flex: 1;
-        }
-
-        .info-icon {
-            width: 40px;
-            height: 40px;
-            border-radius: 12px;
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            color: var(--accent);
             display: flex;
             align-items: center;
             justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .info-icon[data-tone="phone"] {
-            color: var(--icon-phone);
-            background: var(--icon-phone-bg);
-            border-color: var(--icon-phone-border);
-        }
-
-        .info-icon[data-tone="email"] {
-            color: var(--icon-email);
-            background: var(--icon-email-bg);
-            border-color: var(--icon-email-border);
-        }
-
-        .info-icon[data-tone="web"] {
-            color: var(--icon-web);
-            background: var(--icon-web-bg);
-            border-color: var(--icon-web-border);
-        }
-
-        .info-text {
+            gap: 6px;
+            transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
             min-width: 0;
-            flex: 1;
-        }
-
-        .info-label {
-            display: block;
-            font-size: 0.74rem;
-            font-weight: 600;
-            color: var(--text-muted);
-        }
-
-        .info-value {
-            display: block;
-            font-size: 0.9rem;
-            font-weight: 700;
-            color: var(--text-primary);
             white-space: nowrap;
+        }
+
+        .btn-copy:hover {
+            border-color: var(--border-hover);
+            color: var(--text-main);
+        }
+
+        .btn-copy.copied {
+            background: var(--accent-soft);
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .content-tabs {
+            margin: 2px var(--card-pad-x) 12px;
+            padding: 4px;
+            border-radius: 14px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-color);
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 4px;
+        }
+
+        .content-tab {
+            padding: 8px 4px;
+            border: none;
+            border-radius: 10px;
+            background: transparent;
+            color: var(--text-muted);
+            font-size: clamp(11px, 3vw, 12px);
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
             overflow: hidden;
             text-overflow: ellipsis;
-            direction: ltr;
-            unicode-bidi: isolate;
-            text-align: right;
+            white-space: nowrap;
         }
 
-        .action-group {
+        .content-tab.active,
+        .qr-tab.active {
+            background: var(--bg-card);
+            color: var(--accent);
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        .links-list,
+        .services-list,
+        .inquiry-form {
+            padding: 0 var(--card-pad-x);
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+            text-align: start;
+        }
+
+        .link-row {
+            display: flex;
+            align-items: stretch;
+            gap: 7px;
+            min-width: 0;
+        }
+
+        .link-item {
+            flex: 1;
+            min-width: 0;
             display: flex;
             align-items: center;
-            gap: 6px;
-            flex-shrink: 0;
-        }
-
-        .icon-action-btn {
-            width: 36px;
-            height: 36px;
-            padding: 0;
-            border: 1px solid var(--border);
-            background: var(--bg-card);
-            color: var(--icon-copy);
-            border-radius: 12px;
-            font-family: inherit;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 11px 12px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
             text-decoration: none;
-            transition: all 0.15s ease;
+            color: var(--text-main);
+            transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
         }
 
-        .icon-action-btn[data-role="send"] {
-            color: var(--icon-send);
-        }
-
-        .icon-action-btn[data-role="external"] {
-            color: var(--icon-external);
-        }
-
-        .icon-action-btn:hover {
+        .link-item:hover {
+            border-color: var(--accent-border);
             background: var(--bg-hover);
-            border-color: var(--border-hover);
-        }
-
-        .icon-action-btn.copied {
-            background: var(--accent-soft);
-            color: var(--icon-success);
-            border-color: var(--accent);
-        }
-
-        .social-row {
-            display: none;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 8px;
-            margin-top: 16px;
-        }
-
-        .social-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            color: var(--text-primary);
-            border-radius: 9999px;
-            padding: 8px 15px;
-            font-size: 0.82rem;
-            font-weight: 700;
-            text-decoration: none;
-            transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
-        }
-
-        .social-pill[data-platform="facebook"] {
-            background: var(--icon-fb-bg);
-            border-color: var(--icon-fb-border);
-        }
-
-        .social-pill[data-platform="facebook"] svg {
-            color: var(--icon-fb);
-        }
-
-        .social-pill[data-platform="linkedin"] {
-            background: var(--icon-li-bg);
-            border-color: var(--icon-li-border);
-        }
-
-        .social-pill[data-platform="linkedin"] svg {
-            color: var(--icon-li);
-        }
-
-        .social-pill[data-platform="github"] {
-            background: var(--icon-gh-bg);
-            border-color: var(--icon-gh-border);
-        }
-
-        .social-pill[data-platform="github"] svg {
-            color: var(--icon-gh);
-        }
-
-        .social-pill[data-platform="telegram"] {
-            background: var(--icon-tg-bg);
-            border-color: var(--icon-tg-border);
-        }
-
-        .social-pill[data-platform="telegram"] svg {
-            color: var(--icon-tg);
-        }
-
-        .social-pill[data-platform="x"],
-        .social-pill[data-platform="twitter"] {
-            background: var(--icon-x-bg);
-            border-color: var(--icon-x-border);
-        }
-
-        .social-pill[data-platform="x"] svg,
-        .social-pill[data-platform="twitter"] svg {
-            color: var(--icon-x);
-        }
-
-        .social-pill[data-platform="instagram"] {
-            background: var(--icon-ig-bg);
-            border-color: var(--icon-ig-border);
-        }
-
-        .social-pill[data-platform="instagram"] svg {
-            color: var(--icon-ig);
-        }
-
-        .social-pill[data-platform="youtube"] {
-            background: var(--icon-yt-bg);
-            border-color: var(--icon-yt-border);
-        }
-
-        .social-pill[data-platform="youtube"] svg {
-            color: var(--icon-yt);
-        }
-
-        .social-pill:hover {
-            border-color: var(--accent);
-            color: var(--accent);
             transform: translateY(-1px);
         }
 
-        .card-footer {
-            margin-top: 20px;
-            padding-top: 14px;
-            border-top: 1px solid var(--border);
-            font-size: 0.78rem;
+        .link-copy-mini {
+            width: 40px;
+            flex-shrink: 0;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-elevated);
             color: var(--text-muted);
-        }
-
-        .modal-backdrop {
-            position: fixed;
-            inset: 0;
-            background: rgba(9, 13, 22, 0.62);
-            backdrop-filter: blur(6px);
-            -webkit-backdrop-filter: blur(6px);
-            display: none;
-            align-items: center;
-            justify-content: center;
-            padding: 16px;
-            z-index: 60;
-        }
-
-        .modal-backdrop.open {
-            display: flex;
-        }
-
-        .modal-box {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 24px;
-            padding: 24px;
-            width: 100%;
-            max-width: 356px;
-            text-align: center;
-            box-shadow: 0 24px 52px rgba(0, 0, 0, 0.35);
-            animation: cardReveal 0.2s ease;
-        }
-
-        .modal-title {
-            font-size: 1.06rem;
-            font-weight: 800;
-            margin-bottom: 4px;
-        }
-
-        .modal-subtitle {
-            font-size: 0.82rem;
-            color: var(--text-secondary);
-            margin-bottom: 12px;
-        }
-
-        .qr-mode-switch {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 6px;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 4px;
-            margin-bottom: 14px;
-        }
-
-        .mode-pill {
-            border: none;
-            background: transparent;
-            color: var(--text-secondary);
-            border-radius: 10px;
-            padding: 6px 8px;
-            font-family: inherit;
-            font-size: 0.78rem;
-            font-weight: 700;
-            cursor: pointer;
-            transition: background-color 0.15s ease, color 0.15s ease;
-        }
-
-        .mode-pill.active {
-            background: var(--bg-card);
-            color: var(--accent);
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-        }
-
-        .qr-frame {
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-radius: 18px;
-            padding: 14px;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            margin-bottom: 12px;
-            min-width: 248px;
-            min-height: 248px;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
         }
 
-        .qr-frame canvas {
-            width: 220px;
-            height: 220px;
-            display: block;
-            image-rendering: pixelated;
+        .link-copy-mini:hover {
+            background: var(--bg-hover);
+            color: var(--accent);
+            border-color: var(--accent-border);
         }
 
-        .qr-target-text {
-            font-size: 0.75rem;
+        .link-start {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+            flex: 1;
+        }
+
+        .link-icon,
+        .service-icon {
+            width: 36px;
+            height: 36px;
+            flex-shrink: 0;
+            border-radius: 11px;
+            background: var(--accent-soft);
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .link-icon.type-linkedin {
+            background: rgba(10, 102, 194, 0.12);
+            color: #0a66c2;
+        }
+
+        .link-icon.type-github {
+            background: rgba(100, 116, 139, 0.14);
+            color: var(--text-main);
+        }
+
+        .link-icon.type-map {
+            background: rgba(239, 68, 68, 0.12);
+            color: #ef4444;
+        }
+
+        .link-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            min-width: 0;
+            flex: 1;
+        }
+
+        .link-label {
+            font-size: 11.5px;
             color: var(--text-muted);
-            direction: ltr;
+            font-weight: 600;
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
-            margin-bottom: 14px;
         }
 
-        .sheet-list {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            margin-bottom: 14px;
-            text-align: start;
-        }
-
-        .sheet-option {
-            width: 100%;
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            color: var(--text-primary);
-            border-radius: 14px;
-            padding: 11px 14px;
-            font-family: inherit;
-            font-size: 0.88rem;
+        .link-value {
+            font-size: 12.5px;
             font-weight: 700;
-            text-decoration: none;
+            direction: ltr;
+            text-align: start;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        html[dir="rtl"] .link-value {
+            text-align: right;
+        }
+
+        .link-arrow {
+            color: var(--text-muted);
+            flex-shrink: 0;
             display: flex;
             align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+            transition: transform 0.15s ease;
         }
 
-        .sheet-option:hover {
-            background: var(--bg-hover);
-            border-color: var(--accent);
+        html[dir="ltr"] .link-arrow svg {
+            transform: rotate(180deg);
+        }
+
+        .link-item:hover .link-arrow {
+            transform: translateX(-3px);
             color: var(--accent);
         }
 
-        .modal-actions {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
+        html[dir="ltr"] .link-item:hover .link-arrow {
+            transform: translateX(3px);
         }
 
-        .modal-btn {
-            background: var(--bg-subtle);
-            border: 1px solid var(--border);
-            color: var(--text-primary);
-            border-radius: 14px;
-            padding: 10px;
-            font-family: inherit;
-            font-size: 0.84rem;
+        .service-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 11px;
+            padding: 12px 13px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            min-width: 0;
+        }
+
+        .service-card > div {
+            min-width: 0;
+            flex: 1;
+        }
+
+        .service-icon {
+            margin-top: 2px;
+        }
+
+        .service-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 2px;
+            overflow-wrap: anywhere;
+        }
+
+        .service-period {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--accent);
+            margin-bottom: 3px;
+            overflow-wrap: anywhere;
+        }
+
+        .service-desc {
+            font-size: 12px;
+            line-height: 1.55;
+            color: var(--text-muted);
+            overflow-wrap: anywhere;
+        }
+
+        .field-input,
+        .field-select,
+        .field-textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-elevated);
+            color: var(--text-main);
+            font-size: 13px;
+            transition: border-color 0.2s ease;
+        }
+
+        .field-textarea {
+            min-height: 76px;
+            resize: vertical;
+        }
+
+        .inquiry-actions {
+            gap: 8px;
+            margin-top: 2px;
+        }
+
+        .btn-send-wa,
+        .btn-send-email {
+            padding: 11px 10px;
+            border-radius: 13px;
+            font-size: 12.5px;
             font-weight: 700;
             cursor: pointer;
-            transition: background-color 0.15s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            min-width: 0;
+            white-space: nowrap;
         }
 
-        .modal-btn.full {
-            grid-column: 1 / -1;
+        .btn-send-wa {
+            border: 1px solid var(--whatsapp-border);
+            background: var(--whatsapp-bg);
+            color: var(--whatsapp);
         }
 
-        .modal-btn:hover {
+        .btn-send-wa:hover {
+            background: var(--whatsapp-hover);
+        }
+
+        .btn-send-email {
+            border: 1px solid var(--accent-border);
+            background: var(--accent-soft);
+            color: var(--accent);
+        }
+
+        .btn-send-email:hover {
             background: var(--bg-hover);
         }
 
-        .modal-btn.primary {
-            background: var(--accent);
-            border-color: var(--accent);
-            color: #ffffff;
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: var(--modal-backdrop);
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: clamp(12px, 4vw, 20px);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.22s ease;
+            z-index: 1000;
+            overflow-y: auto;
         }
 
-        [data-theme="dark"] .modal-btn.primary {
-            color: #062825;
+        .modal-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
         }
 
-        .modal-btn.primary:hover {
-            background: var(--accent-hover);
+        .modal-box {
+            width: 100%;
+            max-width: min(360px, 100%);
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: clamp(14px, 4vw, 20px);
+            text-align: center;
+            box-shadow: var(--shadow-card);
+            transform: scale(0.95);
+            transition: transform 0.22s ease;
+        }
+
+        .modal-overlay.open .modal-box {
+            transform: scale(1);
+        }
+
+        .modal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            gap: 8px;
+        }
+
+        .modal-title {
+            font-size: 16px;
+            font-weight: 800;
+        }
+
+        .modal-close {
+            width: 32px;
+            height: 32px;
+            flex-shrink: 0;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-elevated);
+            color: var(--text-main);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .qr-tabs {
+            gap: 6px;
+            background: var(--bg-elevated);
+            padding: 4px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+        }
+
+        .qr-tab {
+            padding: 7px 8px;
+            border: none;
+            border-radius: 9px;
+            background: transparent;
+            color: var(--text-muted);
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s ease, color 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .qr-frame {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            background: #ffffff;
+            border-radius: 18px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 12px;
+            width: clamp(160px, 46vw, 196px);
+            height: clamp(160px, 46vw, 196px);
+        }
+
+        .qr-frame canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border-radius: 6px;
+        }
+
+        .qr-hint {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            line-height: 1.5;
+        }
+
+        .qr-actions {
+            gap: 8px;
+        }
+
+        .btn-modal-action {
+            padding: 10px 10px;
+            border-radius: 13px;
+            border: 1px solid var(--accent-border);
+            background: var(--accent-soft);
+            color: var(--accent);
+            font-size: 12.5px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            transition: background 0.2s ease;
+            min-width: 0;
+            white-space: nowrap;
+        }
+
+        .btn-modal-action:hover {
+            background: var(--bg-hover);
+        }
+
+        .btn-modal-secondary {
+            border-color: var(--border-color);
+            background: var(--bg-elevated);
+            color: var(--text-main);
         }
 
         .toast {
             position: fixed;
-            bottom: 24px;
+            bottom: clamp(14px, 3vh, 24px);
             left: 50%;
-            transform: translateX(-50%) translateY(20px);
-            background: #0f172a;
-            color: #ffffff;
-            padding: 11px 20px;
-            border-radius: 9999px;
-            font-size: 0.88rem;
-            font-weight: 600;
-            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+            transform: translateX(-50%) translateY(16px);
+            background: var(--toast-bg);
+            color: var(--toast-text);
+            padding: 10px 16px;
+            border-radius: 999px;
+            font-size: 12.5px;
+            font-weight: 700;
+            box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
             opacity: 0;
             pointer-events: none;
-            transition: opacity 0.25s ease, transform 0.25s ease;
-            z-index: 70;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            max-width: calc(100vw - 32px);
-        }
-
-        .toast svg {
-            color: var(--icon-success);
+            transition: opacity 0.22s ease, transform 0.22s ease;
+            z-index: 1100;
+            max-width: calc(100vw - 24px);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
         }
 
         .toast.show {
@@ -1059,1364 +941,995 @@
             transform: translateX(-50%) translateY(0);
         }
 
+        .footer {
+            margin-top: 14px;
+            padding: 0 var(--card-pad-x);
+            font-size: 11.5px;
+            color: var(--text-muted);
+            overflow-wrap: anywhere;
+        }
+
         svg {
-            width: 17px;
-            height: 17px;
+            width: 18px;
+            height: 18px;
             flex-shrink: 0;
+        }
+
+        @media (max-width: 360px) {
+            :root {
+                --card-radius: 24px;
+                --card-pad-x: 14px;
+                --cover-h: 112px;
+                --avatar-size: 88px;
+                --avatar-font: 32px;
+                --name-size: 19px;
+            }
+
+            .quick-row,
+            .copy-bar,
+            .inquiry-actions,
+            .qr-actions {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+
+            .icon-btn {
+                min-width: 34px;
+                height: 34px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            :root {
+                --card-max-w: 460px;
+                --card-pad-x: 26px;
+                --cover-h: 142px;
+                --avatar-size: 110px;
+                --avatar-font: 40px;
+                --name-size: 22.5px;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            :root {
+                --card-max-w: 472px;
+            }
         }
 
         @media print {
             body {
-                background: #ffffff !important;
-                padding: 0 !important;
+                background: #ffffff;
+                padding: 0;
             }
 
             .card {
-                box-shadow: none !important;
-                border: 1px solid #e2e8f0 !important;
+                box-shadow: none;
+                border: 1px solid #cbd5e1;
+                max-width: 100%;
             }
 
-            .scroll-progress,
-            .banner-btn,
-            .icon-action-btn,
-            .copy-all-link,
-            .wa-helper-row,
-            .toast,
-            .modal-backdrop {
+            :is(.toolbar-group, .copy-bar, .link-copy-mini, .modal-overlay, .toast) {
                 display: none !important;
             }
         }
 
-        @media (max-width: 390px) {
-            .card-body {
-                padding: 0 16px 22px;
-            }
-
-            .quick-actions {
-                grid-template-columns: 1fr;
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
             }
         }
     </style>
 </head>
 
 <body>
-    <div class="scroll-progress" aria-hidden="true">
-        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
-    </div>
-
-    <main class="card-wrapper">
-        <section class="card" aria-label="بطاقة التواصل الشخصية">
-            <div class="card-banner">
-                <div class="banner-actions">
-                    <button type="button" id="share-btn" class="banner-btn" aria-label="مشاركة البطاقة">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="18" cy="5" r="3" />
-                            <circle cx="6" cy="12" r="3" />
-                            <circle cx="18" cy="19" r="3" />
-                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
-                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
-                        </svg>
-                        <span>مشاركة</span>
-                    </button>
-
-                    <button type="button" id="theme-toggle" class="banner-btn icon-only" aria-label="تبديل المظهر"
-                        title="تبديل الوضع النهاري / الليلي">
-                        <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-                        </svg>
-                        <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none;">
-                            <circle cx="12" cy="12" r="5" />
-                            <line x1="12" y1="1" x2="12" y2="3" />
-                            <line x1="12" y1="21" x2="12" y2="23" />
-                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-                            <line x1="1" y1="12" x2="3" y2="12" />
-                            <line x1="21" y1="12" x2="23" y2="12" />
-                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-                        </svg>
-                    </button>
-
-                    <button type="button" id="print-btn" class="banner-btn icon-only" aria-label="طباعة البطاقة"
-                        title="طباعة البطاقة">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <polyline points="6 9 6 2 18 2 18 9" />
-                            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
-                            <rect x="6" y="14" width="12" height="8" />
-                        </svg>
-                    </button>
-                </div>
-
-                <button type="button" id="qr-btn" class="banner-btn" aria-label="عرض رمز QR">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true">
-                        <rect x="3" y="3" width="7" height="7" />
-                        <rect x="14" y="3" width="7" height="7" />
-                        <rect x="3" y="14" width="7" height="7" />
-                        <path d="M14 14h3v3h-3zM20 14v3h-3M14 20h7" />
+    <main class="card">
+        <div class="cover">
+            <div class="toolbar-group">
+                <button class="icon-btn" id="themeToggleBtn" type="button" aria-label="تبديل المظهر" title="تبديل المظهر"></button>
+                <button class="icon-btn" id="langToggleBtn" type="button" aria-label="تغيير اللغة" title="Switch Language">EN</button>
+            </div>
+            <div class="toolbar-group">
+                <button class="icon-btn" id="qrOpenTopBtn" type="button" aria-label="عرض رمز QR" title="عرض رمز QR">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <path d="M14 14h3v3h-3z"></path>
+                        <path d="M20 14v3h-1"></path>
+                        <path d="M14 20h7"></path>
                     </svg>
-                    <span>رمز QR</span>
+                </button>
+                <button class="icon-btn" id="shareBtn" type="button" aria-label="مشاركة البطاقة" title="مشاركة البطاقة">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="18" cy="5" r="3"></circle>
+                        <circle cx="6" cy="12" r="3"></circle>
+                        <circle cx="18" cy="19" r="3"></circle>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="avatar-wrap">
+            <div class="avatar-ring">
+                <div class="avatar" id="avatarBox" aria-label="الصورة الشخصية">م</div>
+            </div>
+        </div>
+
+        <section class="info">
+            <div class="status-pill" id="statusPill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="statusText"></span>
+            </div>
+            <div class="name-row">
+                <h1 class="name" id="displayName"></h1>
+                <span class="verified-badge" id="verifiedBadge" title="حساب موثق" aria-label="حساب موثق">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2l2.39 1.98 3.06-.35.87 2.96 2.75 1.44-.75 3 1.42 2.76-2.06 2.32.22 3.07-2.99.78-1.53 2.7-2.97-.85-2.97.85-1.53-2.7-2.99-.78.22-3.07-2.06-2.32 1.42-2.76-.75-3 2.75-1.44.87-2.96 3.06.35L12 2zm-1.1 13.4l5.2-5.2-1.4-1.4-3.8 3.78-1.6-1.58-1.4 1.4 3 3z"></path>
+                    </svg>
+                </span>
+            </div>
+            <p class="role" id="displayRole"></p>
+            <p class="bio" id="displayBio"></p>
+            <div class="skills-row" id="skillsContainer" aria-label="المهارات"></div>
+        </section>
+
+        <section class="primary-actions">
+            <div class="cta-row">
+                <button class="btn-save" id="saveContactBtn" type="button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="8.5" cy="7" r="4"></circle>
+                        <line x1="20" y1="8" x2="20" y2="14"></line>
+                        <line x1="23" y1="11" x2="17" y2="11"></line>
+                    </svg>
+                    <span id="saveContactLabel"></span>
+                </button>
+                <button class="btn-qr" id="qrOpenBtn" type="button" aria-label="فتح رمز الاستجابة السريعة QR">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <path d="M14 14h3v3h-3z"></path>
+                        <path d="M20 14v3h-1"></path>
+                        <path d="M14 20h7"></path>
+                    </svg>
+                    <span>QR</span>
                 </button>
             </div>
 
-            <div class="card-body">
-                <div class="avatar-container">
-                    <img id="profile-avatar" class="avatar-img" src="profile.jpg" alt="الصورة الشخصية">
-                    <div id="avatar-fallback" class="avatar-fallback" aria-hidden="true"></div>
-                </div>
-
-                <div class="status-badge" id="status-badge">
-                    <span class="status-dot" aria-hidden="true"></span>
-                    <span id="display-status"></span>
-                </div>
-
-                <h1 class="person-name" id="display-name"></h1>
-                <p class="person-title" id="display-title"></p>
-                <p class="person-company" id="display-company"></p>
-                <p class="person-location" id="display-location-wrap">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true">
-                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                        <circle cx="12" cy="10" r="3" />
+            <div class="quick-row">
+                <a class="btn-quick" id="callBtn" href="#">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                     </svg>
-                    <span id="display-location"></span>
-                </p>
-
-                <p class="person-note" id="display-note"></p>
-
-                <div class="quick-actions">
-                    <a class="btn btn-call" id="call-link" href="#" aria-label="اتصال مباشر">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path
-                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                        </svg>
-                        <span>اتصال مباشر</span>
-                    </a>
-
-                    <a class="btn btn-whatsapp" id="whatsapp-link" href="#" target="_blank" rel="noopener noreferrer"
-                        aria-label="تواصل عبر واتساب">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path
-                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                        </svg>
-                        <span>واتساب</span>
-                    </a>
-                </div>
-
-                <div class="wa-helper-row" id="wa-helper-row">
-                    <button type="button" id="copy-wa-msg-btn" class="wa-copy-msg-btn">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
-                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-                        </svg>
-                        <span class="btn-label-text">نسخ نص رسالة واتساب</span>
-                    </button>
-                </div>
-
-                <div class="vcard-actions">
-                    <button type="button" id="download-vcard" class="btn btn-vcard">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                            <polyline points="7 10 12 15 17 10" />
-                            <line x1="12" y1="15" x2="12" y2="3" />
-                        </svg>
-                        <span id="vcard-btn-text">حفظ جهة الاتصال (vCard)</span>
-                    </button>
-
-                    <button type="button" id="share-vcard-btn" class="btn btn-vcard-share"
-                        aria-label="مشاركة ملف جهة الاتصال" title="مشاركة ملف جهة الاتصال (.vcf)">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
-                            <polyline points="16 6 12 2 8 6" />
-                            <line x1="12" y1="2" x2="12" y2="15" />
-                        </svg>
-                    </button>
-                </div>
-
-                <div class="section-header">
-                    <span class="section-heading">بيانات التواصل المباشرة</span>
-                    <button type="button" id="copy-all-btn" class="copy-all-link">نسخ الكل</button>
-                </div>
-
-                <div class="info-list" id="info-list"></div>
-                <div class="social-row" id="social-links-row"></div>
-                <div class="card-footer" id="copyright-footer"></div>
+                    <span id="callLabel"></span>
+                </a>
+                <a class="btn-quick btn-whatsapp" id="whatsappBtn" href="#" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                    </svg>
+                    <span id="whatsappLabel"></span>
+                </a>
             </div>
         </section>
+
+        <section class="copy-bar" aria-label="نسخ سريع">
+            <button class="btn-copy" id="copyPhoneBtn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copyPhoneLabel"></span>
+            </button>
+            <button class="btn-copy" id="copyEmailBtn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copyEmailLabel"></span>
+            </button>
+        </section>
+
+        <div class="content-tabs" role="tablist">
+            <button class="content-tab active" id="tabLinksBtn" type="button" role="tab" aria-controls="linksPanel" aria-selected="true"></button>
+            <button class="content-tab" id="tabExperienceBtn" type="button" role="tab" aria-controls="experiencePanel" aria-selected="false"></button>
+            <button class="content-tab" id="tabInquiryBtn" type="button" role="tab" aria-controls="inquiryPanel" aria-selected="false"></button>
+        </div>
+
+        <section class="tab-panel active" id="linksPanel" role="tabpanel" aria-labelledby="tabLinksBtn">
+            <div class="links-list" id="linksContainer" aria-label="روابط التواصل"></div>
+        </section>
+
+        <section class="tab-panel" id="experiencePanel" role="tabpanel" aria-labelledby="tabExperienceBtn">
+            <div class="services-list" id="experienceContainer" aria-label="الخبرات والشهادات"></div>
+        </section>
+
+        <section class="tab-panel" id="inquiryPanel" role="tabpanel" aria-labelledby="tabInquiryBtn">
+            <form class="inquiry-form" id="inquiryForm">
+                <input class="field-input" id="visitorName" type="text" maxlength="60" />
+                <select class="field-select" id="inquiryTopic" aria-label="موضوع التواصل"></select>
+                <textarea class="field-textarea" id="visitorMsg" maxlength="400"></textarea>
+                <div class="inquiry-actions">
+                    <button class="btn-send-wa" id="sendInquiryWaBtn" type="button">
+                        <span id="sendWaLabel"></span>
+                    </button>
+                    <button class="btn-send-email" id="sendInquiryMailBtn" type="button">
+                        <span id="sendMailLabel"></span>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <footer class="footer" id="footerText"></footer>
     </main>
 
-    <!-- نافذة رمز QR -->
-    <div id="qr-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title">
+    <!-- نافذة رمز الاستجابة السريعة QR -->
+    <div class="modal-overlay" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
         <div class="modal-box">
-            <h2 class="modal-title" id="qr-modal-title">امسح الرمز للتواصل</h2>
-            <p class="modal-subtitle">اختر نوع الرمز ثم وجّه كاميرا الهاتف</p>
-
-            <div class="qr-mode-switch" role="tablist" aria-label="نوع رمز QR">
-                <button type="button" class="mode-pill active" id="qr-mode-link" role="tab" aria-selected="true">رابط
-                    البطاقة</button>
-                <button type="button" class="mode-pill" id="qr-mode-contact" role="tab" aria-selected="false">جهة
-                    اتصال</button>
+            <div class="modal-header">
+                <h2 class="modal-title" id="qrModalTitle"></h2>
+                <button class="modal-close" id="qrCloseBtn" type="button" aria-label="إغلاق">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
             </div>
-
-            <div class="qr-frame">
-                <canvas id="qr-canvas" width="220" height="220" aria-label="رمز الاستجابة السريعة"></canvas>
+            <div class="qr-tabs" role="tablist">
+                <button class="qr-tab active" id="tabUrlBtn" type="button" role="tab" aria-selected="true"></button>
+                <button class="qr-tab" id="tabVcardBtn" type="button" role="tab" aria-selected="false"></button>
             </div>
-            <p class="qr-target-text" id="qr-target-text"></p>
-            <div class="modal-actions">
-                <button type="button" id="qr-download" class="modal-btn primary">حفظ PNG</button>
-                <button type="button" id="qr-copy-link" class="modal-btn">نسخ المحتوى</button>
-                <button type="button" id="qr-close" class="modal-btn full">إغلاق</button>
+            <div class="qr-frame" id="qrFrame"></div>
+            <p class="qr-hint" id="qrHint"></p>
+            <div class="qr-actions">
+                <button class="btn-modal-action" id="downloadQrBtn" type="button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    <span id="downloadQrLabel"></span>
+                </button>
+                <button class="btn-modal-action btn-modal-secondary" id="copyModalLinkBtn" type="button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span id="copyModalLinkLabel"></span>
+                </button>
             </div>
         </div>
     </div>
 
-    <!-- نافذة خيارات البريد الإلكتروني والمشاركة -->
-    <div id="action-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="action-modal-title">
-        <div class="modal-box">
-            <h2 class="modal-title" id="action-modal-title">خيارات</h2>
-            <p class="modal-subtitle" id="action-modal-subtitle"></p>
-            <div class="sheet-list" id="action-sheet-list"></div>
-            <div class="modal-actions">
-                <button type="button" id="action-modal-close" class="modal-btn full">إغلاق</button>
-            </div>
-        </div>
-    </div>
+    <div class="toast" id="toastBox" role="status" aria-live="polite"></div>
 
-    <div id="toast" class="toast" role="status" aria-live="polite">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-            stroke-linejoin="round" aria-hidden="true">
-            <polyline points="20 6 9 17 4 12" />
-        </svg>
-        <span id="toast-message">تم النسخ بنجاح</span>
-    </div>
-
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
     <script>
         (function () {
-            'use strict';
+            "use strict";
 
-            const CONTACT_DATA = {
-                firstName: 'محمود عبداللاه',
-                lastName: 'علي',
-                fullName: 'محمود عبداللاه علي',
-                fileSlug: 'Mahmoud-Abdellah',
-                company: '',
-                title: '',
-                note: '',
-                status: '',
-                city: 'سوهاج',
-                country: 'مصر',
-                phoneRaw: '+201210783572',
-                phoneDisplay: '+20 121 078 3572',
-                whatsappNumber: '201210783572',
-                whatsappMessage: 'مرحباً محمود، تواصلت معك عبر بطاقة التواصل الرقمية.',
-                email: 'mahmoudabdellah313@gmail.com',
-                website: '',
-                socials: [
-                    {
-                        platform: 'facebook',
-                        label: 'Facebook',
-                        url: 'https://www.facebook.com/mahmoud.abdellah.532401'
-                    },
-                    {
-                        platform: 'linkedin',
-                        label: 'LinkedIn',
-                        url: 'https://www.linkedin.com/in/mahmoudabdellah313'
-                    },
-                    {
-                        platform: 'github',
-                        label: 'GitHub',
-                        url: 'https://github.com/mahmoudabdellah313'
-                    }
+            const PROFILE = Object.freeze({
+                avatarUrl: "",
+                phone: "+201210783572",
+                whatsapp: "201210783572",
+                email: "mahmoudabdellah313@gmail.com",
+                linkedinUrl: "https://www.linkedin.com/in/mahmoudabdellah313/",
+                ar: {
+                    firstName: "محمود",
+                    lastName: "عبداللاه علي البدري",
+                    role: "أخصائي استقبال فندقي وخدمة عملاء • فندق نيروخ",
+                    status: "يعمل حالياً في العقبة، الأردن",
+                    bio: "خبرة عملية في الضيافة الفندقية، إدارة الحجوزات، خدمة العملاء، والمحاسبة وإدارة الفواتير مع سجل حافل بالتميز الوظيفي.",
+                    location: "العقبة، الأردن | سوهاج، مصر",
+                    skills: ["الضيافة الفندقية", "خدمة العملاء", "أنظمة الحجوزات", "المحاسبة والفواتير", "IC3 & Office"],
+                    topics: ["فرصة عمل / توظيف", "استفسار أو حجز فندقي", "تعاون مهني", "استفسار عام"],
+                    links: [
+                        { type: "email", label: "البريد الإلكتروني", value: "mahmoudabdellah313@gmail.com", url: "mailto:mahmoudabdellah313@gmail.com" },
+                        { type: "linkedin", label: "لينكدإن (LinkedIn)", value: "linkedin.com/in/mahmoudabdellah313", url: "https://www.linkedin.com/in/mahmoudabdellah313/" },
+                        { type: "github", label: "الموقع الشخصي / GitHub", value: "github.com/mahmoudabdellah313", url: "https://github.com/mahmoudabdellah313" },
+                        { type: "map", label: "الموقع الجغرافي", value: "سوهاج، مصر • العقبة، الأردن", url: "https://maps.app.goo.gl/cY84zYT2mz268cq77" }
+                    ],
+                    experience: [
+                        {
+                            icon: "hotel",
+                            title: "موظف استقبال فندقي – فندق نيروخ (الأردن)",
+                            period: "ديسمبر 2025 – الآن",
+                            desc: "إدارة إجراءات الوصول والمغادرة، أنظمة الحجوزات، الفواتير والمدفوعات، وتنسيق خدمات النزلاء في العقبة."
+                        },
+                        {
+                            icon: "award",
+                            title: "أمين صندوق – صيدليات الفؤاد وعبدين (مصر)",
+                            period: "أبريل 2024 – نوفمبر 2025",
+                            desc: "إدارة المدفوعات والفواتير وإغلاق الورديات المالية؛ حاصل على لقب «أفضل أمين صندوق» في صيدلية عابدين (ديسمبر 2024)."
+                        },
+                        {
+                            icon: "briefcase",
+                            title: "مدير ومشرف – بيوتيز هاوس وRising Center",
+                            period: "2018 – 2024",
+                            desc: "إدارة المبيعات والمخزون وخدمة العملاء وتنظيم الدورات التدريبية؛ حاصل على جائزة «أفضل مشرف» (ديسمبر 2018)."
+                        },
+                        {
+                            icon: "graduation",
+                            title: "المؤهل والشهادات التدريبية",
+                            period: "بكالوريوس التربية والعلوم – جامعة سوهاج 2020",
+                            desc: "شهادات IC3 Certiport وإدارة المشاريع وCPT (رسالة)، بالإضافة إلى Microsoft Office وAdobe Illustrator وSoftech وBe-Connect."
+                        }
+                    ]
+                },
+                en: {
+                    firstName: "Mahmoud",
+                    lastName: "Abdellah Ali El-badry",
+                    role: "Front Desk Receptionist – Nairoukh Hotel",
+                    status: "Currently in Aqaba, Jordan",
+                    bio: "Hospitality and customer service professional experienced in hotel reservation systems, guest relations, and financial cash handling.",
+                    location: "Aqaba, Jordan | Suhag, Egypt",
+                    skills: ["Hospitality", "Customer Service", "Hotel Systems", "Cash & Invoicing", "IC3 & Office"],
+                    topics: ["Job Opportunity", "Hospitality / Booking Inquiry", "Professional Collaboration", "General Inquiry"],
+                    links: [
+                        { type: "email", label: "Email Address", value: "mahmoudabdellah313@gmail.com", url: "mailto:mahmoudabdellah313@gmail.com" },
+                        { type: "linkedin", label: "LinkedIn", value: "linkedin.com/in/mahmoudabdellah313", url: "https://www.linkedin.com/in/mahmoudabdellah313/" },
+                        { type: "github", label: "Portfolio / GitHub", value: "github.com/mahmoudabdellah313", url: "https://github.com/mahmoudabdellah313" },
+                        { type: "map", label: "Location", value: "Suhag, Egypt • Aqaba, Jordan", url: "https://maps.app.goo.gl/cY84zYT2mz268cq77" }
+                    ],
+                    experience: [
+                        {
+                            icon: "hotel",
+                            title: "Front Desk Receptionist – Nairoukh Hotel (Jordan)",
+                            period: "December 2025 – Now",
+                            desc: "Managing check-in/out, reservation systems, daily invoices & payments, and guest relations in Aqaba."
+                        },
+                        {
+                            icon: "award",
+                            title: "Cashier – Al Fouad & Abdin Pharmacies (Egypt)",
+                            period: "April 2024 – November 2025",
+                            desc: "Handled payments, invoicing, and shift closings; recognized as \"Perfect Cashier of the Month\" (Dec 2024)."
+                        },
+                        {
+                            icon: "briefcase",
+                            title: "Manager & Supervisor – Beauties House / Rising Center",
+                            period: "2018 – 2024",
+                            desc: "Led sales, inventory, customer service, and training events; awarded \"Best Supervisor\" (Dec 2018)."
+                        },
+                        {
+                            icon: "graduation",
+                            title: "Education & Certifications",
+                            period: "B.Ed. & Science – Sohag University (2020)",
+                            desc: "IC3 Certiport, Project Management, CPT (Ressala), plus Microsoft Office, Adobe Illustrator, Softech & Be-Connect."
+                        }
+                    ]
+                }
+            });
+
+            const I18N = {
+                ar: {
+                    docSuffix: "بطاقة تواصل رقمية",
+                    saveContact: "حفظ في جهات الاتصال",
+                    call: "اتصال مباشر",
+                    whatsapp: "واتساب",
+                    copyPhone: "نسخ الرقم",
+                    copyEmail: "نسخ البريد",
+                    copiedBtn: "تم النسخ ✓",
+                    tabLinks: "التواصل",
+                    tabExperience: "الخبرات",
+                    tabInquiry: "رسالة سريعة",
+                    namePlaceholder: "اسمك الكريم",
+                    msgPlaceholder: "اكتب رسالتك أو استفسارك باختصار...",
+                    sendWa: "إرسال عبر واتساب",
+                    sendMail: "إرسال عبر البريد",
+                    inquiryEmpty: "اكتب رسالة أولاً قبل الإرسال",
+                    footer: "بطاقة تواصل رقمية محدثة وفق السيرة الذاتية",
+                    qrTitle: "رمز QR للبطاقة",
+                    qrTabUrl: "رابط البطاقة",
+                    qrTabVcard: "بطاقة اتصال",
+                    qrHintUrl: "امسح الرمز بكاميرا الهاتف لفتح صفحة البطاقة مباشرة.",
+                    qrHintVcard: "امسح الرمز لإضافة بيانات الاتصال مباشرة إلى الهاتف.",
+                    qrDownload: "تنزيل PNG",
+                    qrCopyLink: "نسخ الرابط",
+                    qrOffline: "تعذر تحميل مولد QR بدون اتصال بالإنترنت.",
+                    qrError: "تعذر إنشاء رمز QR لهذه البيانات.",
+                    toastVcard: "تم تجهيز ملف جهة الاتصال",
+                    toastPhone: "تم نسخ رقم الهاتف",
+                    toastEmail: "تم نسخ البريد الإلكتروني",
+                    toastLink: "تم نسخ رابط البطاقة",
+                    toastCopiedItem: "تم النسخ إلى الحافظة",
+                    toastQrPng: "تم تنزيل صورة رمز QR",
+                    toastCopyFail: "تعذر النسخ التلقائي",
+                    toastShareFallback: "انسخ الرابط من شريط العنوان للمشاركة",
+                    langBtn: "EN"
+                },
+                en: {
+                    docSuffix: "Digital Contact Card",
+                    saveContact: "Save to Contacts",
+                    call: "Call Now",
+                    whatsapp: "WhatsApp",
+                    copyPhone: "Copy Phone",
+                    copyEmail: "Copy Email",
+                    copiedBtn: "Copied ✓",
+                    tabLinks: "Links",
+                    tabExperience: "Experience",
+                    tabInquiry: "Quick Message",
+                    namePlaceholder: "Your Name",
+                    msgPlaceholder: "Write a brief message or inquiry...",
+                    sendWa: "Send via WhatsApp",
+                    sendMail: "Send via Email",
+                    inquiryEmpty: "Please write a message first",
+                    footer: "Digital Contact Card • Updated from CV",
+                    qrTitle: "Card QR Code",
+                    qrTabUrl: "Card Link",
+                    qrTabVcard: "Direct vCard",
+                    qrHintUrl: "Scan with your phone camera to open this card directly.",
+                    qrHintVcard: "Scan to save contact details directly to your phone.",
+                    qrDownload: "Download PNG",
+                    qrCopyLink: "Copy Link",
+                    qrOffline: "QR generator requires an internet connection.",
+                    qrError: "Could not generate QR code for this data.",
+                    toastVcard: "Contact file ready",
+                    toastPhone: "Phone number copied",
+                    toastEmail: "Email address copied",
+                    toastLink: "Card link copied",
+                    toastCopiedItem: "Copied to clipboard",
+                    toastQrPng: "QR image downloaded",
+                    toastCopyFail: "Automatic copy failed",
+                    toastShareFallback: "Copy the URL from the address bar to share",
+                    langBtn: "ع"
+                }
+            };
+
+            const SVG_PATHS = Object.freeze({
+                email: [
+                    ["path", { d: "M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" }],
+                    ["polyline", { points: "22,6 12,13 2,6" }]
+                ],
+                linkedin: [
+                    ["path", { d: "M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" }],
+                    ["rect", { x: "2", y: "9", width: "4", height: "12" }],
+                    ["circle", { cx: "4", cy: "4", r: "2" }]
+                ],
+                github: [
+                    ["path", { d: "M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" }]
+                ],
+                map: [
+                    ["path", { d: "M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" }],
+                    ["circle", { cx: "12", cy: "10", r: "3" }]
+                ],
+                copy: [
+                    ["rect", { x: "9", y: "9", width: "13", height: "13", rx: "2", ry: "2" }],
+                    ["path", { d: "M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" }]
+                ],
+                hotel: [
+                    ["path", { d: "M3 21h18" }],
+                    ["path", { d: "M5 21V7l8-4v18" }],
+                    ["path", { d: "M19 21V11l-6-4" }]
+                ],
+                award: [
+                    ["circle", { cx: "12", cy: "8", r: "6" }],
+                    ["path", { d: "M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" }]
+                ],
+                graduation: [
+                    ["path", { d: "M22 10v6M2 10l10-5 10 5-10 5z" }],
+                    ["path", { d: "M6 12v5c3 3 9 3 12 0v-5" }]
+                ],
+                briefcase: [
+                    ["rect", { x: "2", y: "7", width: "20", height: "14", rx: "2", ry: "2" }],
+                    ["path", { d: "M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" }]
+                ],
+                arrow: [
+                    ["line", { x1: "19", y1: "12", x2: "5", y2: "12" }],
+                    ["polyline", { points: "12 19 5 12 12 5" }]
+                ],
+                moon: [
+                    ["path", { d: "M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" }]
+                ],
+                sun: [
+                    ["circle", { cx: "12", cy: "12", r: "5" }],
+                    ["line", { x1: "12", y1: "1", x2: "12", y2: "3" }],
+                    ["line", { x1: "12", y1: "21", x2: "12", y2: "23" }],
+                    ["line", { x1: "4.22", y1: "4.22", x2: "5.64", y2: "5.64" }],
+                    ["line", { x1: "18.36", y1: "18.36", x2: "19.78", y2: "19.78" }],
+                    ["line", { x1: "1", y1: "12", x2: "3", y2: "12" }],
+                    ["line", { x1: "21", y1: "12", x2: "23", y2: "12" }],
+                    ["line", { x1: "4.22", y1: "19.78", x2: "5.64", y2: "18.36" }],
+                    ["line", { x1: "18.36", y1: "5.64", x2: "19.78", y2: "4.22" }]
+                ],
+                link: [
+                    ["path", { d: "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" }],
+                    ["path", { d: "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" }]
                 ]
-            };
-
-            const SVG_PATHS = {
-                copy: ['<rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>', 2],
-                check: ['<polyline points="20 6 9 17 4 12"/>', 2.4],
-                phone: ['<rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>', 2],
-                email: ['<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>', 2],
-                send: ['<line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>', 2],
-                globe: ['<circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>', 2],
-                external: ['<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>', 2],
-                facebook: ['<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>', 2],
-                linkedin: ['<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>', 2],
-                github: ['<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>', 2],
-                telegram: ['<line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>', 2],
-                x: ['<path d="M4 4l16 16"/><path d="M20 4L4 20"/>', 2.2],
-                twitter: ['<path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>', 2],
-                instagram: ['<rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>', 2],
-                youtube: ['<path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>', 2],
-                link: ['<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>', 2]
-            };
-
-            function buildSvg(name, decorative = true) {
-                const [inner, sw] = SVG_PATHS[name] || SVG_PATHS.link;
-                const aria = decorative ? ' aria-hidden="true"' : '';
-                return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"${aria}>${inner}</svg>`;
-            }
+            });
 
             const $ = (id) => document.getElementById(id);
-            const rootEl = document.documentElement;
-            const metaThemeColor = $('meta-theme-color');
-            const themeToggleBtn = $('theme-toggle');
-            const themeIconMoon = $('theme-icon-moon');
-            const themeIconSun = $('theme-icon-sun');
-            const printBtn = $('print-btn');
-            const scrollBarEl = $('scroll-progress-bar');
-            const avatarImg = $('profile-avatar');
-            const avatarFallback = $('avatar-fallback');
-            const toastEl = $('toast');
-            const toastMsgEl = $('toast-message');
-            const vcardBtn = $('download-vcard');
-            const vcardBtnText = $('vcard-btn-text');
-            const shareVcardBtn = $('share-vcard-btn');
-            const shareBtn = $('share-btn');
-            const copyAllBtn = $('copy-all-btn');
-            const waHelperRow = $('wa-helper-row');
-            const copyWaMsgBtn = $('copy-wa-msg-btn');
-            const infoListEl = $('info-list');
-            const socialLinksRow = $('social-links-row');
 
-            const qrBtn = $('qr-btn');
-            const qrModal = $('qr-modal');
-            const qrClose = $('qr-close');
-            const qrDownload = $('qr-download');
-            const qrCopyLinkBtn = $('qr-copy-link');
-            const qrCanvas = $('qr-canvas');
-            const qrTargetText = $('qr-target-text');
-            const qrModeLinkBtn = $('qr-mode-link');
-            const qrModeContactBtn = $('qr-mode-contact');
+            function readStorage(key) {
+                try { return localStorage.getItem(key); } catch (_) { return null; }
+            }
 
-            const actionModal = $('action-modal');
-            const actionModalTitle = $('action-modal-title');
-            const actionModalSubtitle = $('action-modal-subtitle');
-            const actionSheetList = $('action-sheet-list');
-            const actionModalClose = $('action-modal-close');
+            function writeStorage(key, value) {
+                try { localStorage.setItem(key, value); } catch (_) {}
+            }
+
+            function sanitizeUrl(rawUrl, allowedProtocols) {
+                if (typeof rawUrl !== "string") return "";
+                try {
+                    const parsed = new URL(rawUrl.trim(), window.location.href);
+                    return allowedProtocols.includes(parsed.protocol) ? parsed.href : "";
+                } catch (_) {
+                    return "";
+                }
+            }
+
+            function createSvgElement(type) {
+                const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+                svg.setAttribute("viewBox", "0 0 24 24");
+                svg.setAttribute("fill", "none");
+                svg.setAttribute("stroke", "currentColor");
+                svg.setAttribute("stroke-width", "2");
+                svg.setAttribute("stroke-linecap", "round");
+                svg.setAttribute("stroke-linejoin", "round");
+                svg.setAttribute("aria-hidden", "true");
+
+                (SVG_PATHS[type] || SVG_PATHS.link).forEach(([tag, attrs]) => {
+                    const el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+                    Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v));
+                    svg.appendChild(el);
+                });
+                return svg;
+            }
+
+            let currentLang = readStorage("card_lang") === "en" ? "en" : "ar";
+            let currentQrMode = "url";
+            const cleanPhone = String(PROFILE.phone || "").replace(/[^\d+]/g, "");
+            const cleanWhatsApp = String(PROFILE.whatsapp || "").replace(/\D/g, "");
+            const safeLinkedIn = sanitizeUrl(PROFILE.linkedinUrl, ["https:", "http:"]);
+
+            const callBtn = $("callBtn");
+            const whatsappBtn = $("whatsappBtn");
+            if (cleanPhone) callBtn.href = `tel:${cleanPhone}`; else callBtn.style.display = "none";
+            if (cleanWhatsApp) whatsappBtn.href = `https://wa.me/${cleanWhatsApp}`; else whatsappBtn.style.display = "none";
 
             let toastTimer = null;
-            let lastFocusedElement = null;
-            let currentQrMode = 'link';
-            const buttonResetTimers = new WeakMap();
+            function showToast(message) {
+                const toast = $("toastBox");
+                toast.textContent = message;
+                toast.classList.add("show");
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => toast.classList.remove("show"), 2300);
+            }
 
-            const cleanText = (val) => String(val ?? '').replace(/[\r\n\u0000-\u001F\u007F]+/g, ' ').trim().slice(0, 500);
-            const isSafeHttpUrl = (url) => {
-                const candidate = cleanText(url);
-                if (!candidate) return false;
+            const copyResetTimers = new WeakMap();
+            async function copyText(text, btnElement, confirmMessage) {
+                if (!text) return false;
+                let copied = false;
                 try {
-                    const parsed = new URL(candidate);
-                    return parsed.protocol === 'https:' || parsed.protocol === 'http:';
-                } catch (e) {
+                    if (navigator.clipboard && window.isSecureContext) {
+                        await navigator.clipboard.writeText(text);
+                        copied = true;
+                    }
+                } catch (_) {}
+
+                if (!copied) {
+                    try {
+                        const temp = document.createElement("textarea");
+                        temp.value = text;
+                        temp.setAttribute("readonly", "");
+                        temp.style.cssText = "position:fixed;opacity:0;";
+                        document.body.appendChild(temp);
+                        temp.select();
+                        copied = document.execCommand("copy");
+                        document.body.removeChild(temp);
+                    } catch (_) {}
+                }
+
+                if (!copied) {
+                    showToast(I18N[currentLang].toastCopyFail);
                     return false;
                 }
-            };
-            const isSafePhone = (phone) => /^\+?[0-9\s\-()]{6,22}$/.test(cleanText(phone));
-            const isSafeEmail = (email) => /^[^\s@<>()[\]\\,;:\s@"]+@[^\s@<>()[\]\\,;:\s@"]+\.[^\s@<>()[\]\\,;:\s@"]{2,}$/.test(cleanText(email));
-            const sanitizeFileSlug = (slug) => {
-                const s = cleanText(slug).replace(/[^a-zA-Z0-9_-]/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
-                return s || 'Contact-Card';
-            };
-            const escapeVCard = (val) => cleanText(val).replace(/([\\;,])/g, '\\$1');
-            const escapeMeCard = (val) => cleanText(val).replace(/([\\;,:"])/g, '\\$1');
-            const formatUrl = (url) => cleanText(url).replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '');
 
-            function foldVCardLine(line, maxBytes = 75) {
-                const encoder = new TextEncoder();
-                if (encoder.encode(line).length <= maxBytes) return line;
-                const chars = Array.from(line);
-                const lines = [];
-                let current = '';
-                for (let i = 0; i < chars.length; i++) {
-                    const ch = chars[i];
-                    const limit = lines.length === 0 ? maxBytes : maxBytes - 1;
-                    if (encoder.encode(current + ch).length > limit && current.length > 0) {
-                        lines.push(lines.length === 0 ? current : ` ${current}`);
-                        current = ch;
-                    } else {
-                        current += ch;
-                    }
+                if (btnElement) {
+                    const labelSpan = btnElement.querySelector("span");
+                    const original = labelSpan.dataset.orig || labelSpan.textContent;
+                    labelSpan.dataset.orig = original;
+                    labelSpan.textContent = I18N[currentLang].copiedBtn;
+                    btnElement.classList.add("copied");
+                    clearTimeout(copyResetTimers.get(btnElement));
+                    copyResetTimers.set(btnElement, setTimeout(() => {
+                        labelSpan.textContent = original;
+                        btnElement.classList.remove("copied");
+                    }, 1500));
                 }
-                if (current.length > 0) {
-                    lines.push(lines.length === 0 ? current : ` ${current}`);
-                }
-                return lines.join('\r\n');
+                showToast(confirmMessage);
+                return true;
             }
 
-            function updateScrollProgress() {
-                if (!scrollBarEl) return;
-                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-                const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
-                scrollBarEl.style.width = `${pct}%`;
+            function escapeVCard(val) {
+                return String(val || "")
+                    .replace(/\\/g, "\\\\")
+                    .replace(/\n/g, "\\n")
+                    .replace(/;/g, "\\;")
+                    .replace(/,/g, "\\,");
             }
 
-            window.addEventListener('scroll', updateScrollProgress, { passive: true });
-            updateScrollProgress();
-
-            function syncThemeUI(theme, persist) {
-                const isDark = theme === 'dark';
-                rootEl.setAttribute('data-theme', isDark ? 'dark' : 'light');
-                themeIconMoon.style.display = isDark ? 'none' : 'block';
-                themeIconSun.style.display = isDark ? 'block' : 'none';
-                if (metaThemeColor) metaThemeColor.setAttribute('content', isDark ? '#0b1120' : '#0f766e');
-                if (persist) {
-                    try { localStorage.setItem('contact_card_theme', theme); } catch (e) { }
-                }
+            function buildVCardString() {
+                const data = PROFILE[currentLang];
+                const fullName = `${data.firstName} ${data.lastName}`.trim();
+                const cardUrl = getShareUrl();
+                return [
+                    "BEGIN:VCARD",
+                    "VERSION:3.0",
+                    `N;CHARSET=UTF-8:${escapeVCard(data.lastName)};${escapeVCard(data.firstName)};;;`,
+                    `FN;CHARSET=UTF-8:${escapeVCard(fullName)}`,
+                    `TITLE;CHARSET=UTF-8:${escapeVCard(data.role)}`,
+                    cleanPhone ? `TEL;TYPE=CELL,VOICE:${cleanPhone}` : "",
+                    PROFILE.email ? `EMAIL;TYPE=INTERNET:${escapeVCard(PROFILE.email)}` : "",
+                    safeLinkedIn ? `URL;TYPE=LinkedIn:${escapeVCard(safeLinkedIn)}` : "",
+                    cardUrl ? `URL:${escapeVCard(cardUrl)}` : "",
+                    data.location ? `ADR;CHARSET=UTF-8;TYPE=WORK:;;${escapeVCard(data.location)};;;;` : "",
+                    `NOTE;CHARSET=UTF-8:${escapeVCard(data.bio)}`,
+                    "END:VCARD"
+                ].filter(Boolean).join("\r\n");
             }
 
-            syncThemeUI(rootEl.getAttribute('data-theme') || 'light', false);
-
-            themeToggleBtn.addEventListener('click', () => {
-                syncThemeUI(rootEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true);
-            });
-
-            printBtn.addEventListener('click', () => {
-                window.print();
-            });
-
-            function showToast(message) {
-                toastMsgEl.textContent = cleanText(message);
-                toastEl.classList.add('show');
-                clearTimeout(toastTimer);
-                toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
-            }
-
-            function triggerDownload(href, filename) {
-                const link = document.createElement('a');
-                link.href = href;
-                const extMatch = /\.([a-zA-Z0-9]+)$/.exec(filename);
-                const baseName = sanitizeFileSlug(filename.replace(/\.[^.]+$/, ''));
-                link.download = extMatch ? `${baseName}.${extMatch[1]}` : baseName;
-                link.rel = 'noopener';
+            function downloadVCard() {
+                const data = PROFILE[currentLang];
+                const fullName = `${data.firstName} ${data.lastName}`.trim();
+                const blob = new Blob([buildVCardString()], { type: "text/vcard;charset=utf-8" });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement("a");
+                link.href = url;
+                link.download = `${fullName.replace(/\s+/g, "_") || "contact"}.vcf`;
                 document.body.appendChild(link);
                 link.click();
                 document.body.removeChild(link);
-            }
-
-            function copyText(text, onSuccess, onFail) {
-                const safeStr = String(text ?? '').slice(0, 4000);
-                if (!safeStr) return showToast('لا يوجد محتوى متاح للنسخ');
-
-                const fail = () => {
-                    if (typeof onFail === 'function') onFail();
-                    else showToast('تعذّر النسخ في هذا المتصفح');
-                };
-
-                const legacyCopy = () => {
-                    const ta = document.createElement('textarea');
-                    ta.value = safeStr;
-                    ta.setAttribute('readonly', '');
-                    ta.style.cssText = 'position:fixed;opacity:0';
-                    document.body.appendChild(ta);
-                    ta.select();
-                    let ok = false;
-                    try { ok = Boolean(document.execCommand('copy')); } catch (e) { ok = false; }
-                    document.body.removeChild(ta);
-                    if (ok && typeof onSuccess === 'function') onSuccess();
-                    else fail();
-                };
-
-                if (navigator.clipboard && window.isSecureContext) {
-                    navigator.clipboard.writeText(safeStr)
-                        .then(() => { if (typeof onSuccess === 'function') onSuccess(); })
-                        .catch(legacyCopy);
-                } else {
-                    legacyCopy();
-                }
-            }
-
-            function markCopied(btn) {
-                if (btn.classList.contains('icon-action-btn')) {
-                    if (!btn.dataset.origHtml) btn.dataset.origHtml = btn.innerHTML;
-                    btn.classList.add('copied');
-                    btn.innerHTML = buildSvg('check');
-                    clearTimeout(buttonResetTimers.get(btn));
-                    buttonResetTimers.set(btn, setTimeout(() => {
-                        btn.classList.remove('copied');
-                        btn.innerHTML = btn.dataset.origHtml;
-                    }, 1800));
-                    return;
-                }
-
-                const labelEl = btn.querySelector('.btn-label-text') || btn;
-                if (!btn.dataset.orig) btn.dataset.orig = labelEl.textContent;
-                btn.classList.add('copied');
-                labelEl.textContent = 'تم النسخ';
-                clearTimeout(buttonResetTimers.get(btn));
-                buttonResetTimers.set(btn, setTimeout(() => {
-                    btn.classList.remove('copied');
-                    labelEl.textContent = btn.dataset.orig;
-                }, 1800));
-            }
-
-            function attachCopyAction(btn, getVal, toastMessage) {
-                btn.addEventListener('click', () => {
-                    const val = typeof getVal === 'function' ? getVal() : getVal;
-                    if (!val) return showToast('لا يوجد محتوى متاح للنسخ');
-                    copyText(val, () => {
-                        showToast(toastMessage);
-                        markCopied(btn);
-                    });
-                });
-            }
-
-            function createCopyButton(value, toastMessage, ariaLabel) {
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'icon-action-btn';
-                btn.dataset.role = 'copy';
-                btn.setAttribute('aria-label', ariaLabel);
-                btn.setAttribute('title', ariaLabel);
-                btn.innerHTML = buildSvg('copy');
-                attachCopyAction(btn, value, toastMessage);
-                return btn;
-            }
-
-            function createInfoRow({ iconName, label, value, tone, actions }) {
-                const item = document.createElement('div');
-                item.className = 'info-item';
-                item.innerHTML = `
-                    <div class="info-main">
-                        <div class="info-icon" data-tone="${tone || ''}">${buildSvg(iconName)}</div>
-                        <div class="info-text">
-                            <span class="info-label"></span>
-                            <span class="info-value"></span>
-                        </div>
-                    </div>`;
-                item.querySelector('.info-label').textContent = label;
-                item.querySelector('.info-value').textContent = value;
-
-                const group = document.createElement('div');
-                group.className = 'action-group';
-                actions.forEach((el) => group.appendChild(el));
-                item.appendChild(group);
-                return item;
-            }
-
-            function openModal(modalEl, focusTarget) {
-                lastFocusedElement = document.activeElement;
-                modalEl.classList.add('open');
-                document.body.classList.add('modal-open');
-                if (focusTarget) focusTarget.focus();
-            }
-
-            function closeModal(modalEl) {
-                modalEl.classList.remove('open');
-                if (!document.querySelector('.modal-backdrop.open')) {
-                    document.body.classList.remove('modal-open');
-                }
-                if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
-                    lastFocusedElement.focus();
-                }
-            }
-
-            function bindModalClose(modalEl, closeBtn) {
-                closeBtn.addEventListener('click', () => closeModal(modalEl));
-                modalEl.addEventListener('click', (e) => { if (e.target === modalEl) closeModal(modalEl); });
-            }
-
-            function getValidSocials() {
-                return (CONTACT_DATA.socials || []).filter((item) => item && cleanText(item.label) && isSafeHttpUrl(item.url));
-            }
-
-            function getSocialByPlatform(name) {
-                const re = new RegExp(name, 'i');
-                const found = getValidSocials().find((s) => cleanText(s.platform).toLowerCase() === name || re.test(cleanText(s.label)));
-                return found ? cleanText(found.url) : '';
+                setTimeout(() => URL.revokeObjectURL(url), 1000);
+                showToast(I18N[currentLang].toastVcard);
             }
 
             function getShareUrl() {
-                if (window.location && /^https?:$/i.test(window.location.protocol) && isSafeHttpUrl(window.location.href)) {
-                    return window.location.href;
-                }
-                const gh = getSocialByPlatform('github');
-                if (gh) return gh;
-                return isSafeHttpUrl(CONTACT_DATA.website) ? cleanText(CONTACT_DATA.website) : '';
+                return window.location.href.startsWith("http")
+                    ? window.location.href
+                    : "https://mahmoudabdellah313.github.io/";
             }
 
-            function buildWhatsappUrl() {
-                const cleanWa = cleanText(CONTACT_DATA.whatsappNumber).replace(/[^\d]/g, '');
-                if (!/^\d{7,15}$/.test(cleanWa)) return '';
-                const msg = cleanText(CONTACT_DATA.whatsappMessage).slice(0, 600);
-                return msg
-                    ? `https://wa.me/${cleanWa}?text=${encodeURIComponent(msg)}`
-                    : `https://wa.me/${cleanWa}`;
-            }
+            function renderProfile(lang) {
+                currentLang = lang;
+                const data = PROFILE[lang];
+                const t = I18N[lang];
+                const fullName = `${data.firstName} ${data.lastName}`.trim();
 
-            function buildSummaryText() {
-                const locationText = [cleanText(CONTACT_DATA.city), cleanText(CONTACT_DATA.country)].filter(Boolean).join('، ');
-                const lines = [
-                    cleanText(CONTACT_DATA.fullName),
-                    cleanText(CONTACT_DATA.title),
-                    cleanText(CONTACT_DATA.company),
-                    locationText ? `الموقع: ${locationText}` : '',
-                    CONTACT_DATA.phoneDisplay ? `الهاتف: ${cleanText(CONTACT_DATA.phoneDisplay)}` : '',
-                    isSafeEmail(CONTACT_DATA.email) ? `البريد: ${cleanText(CONTACT_DATA.email)}` : '',
-                    isSafeHttpUrl(CONTACT_DATA.website) ? `الموقع الإلكتروني: ${cleanText(CONTACT_DATA.website)}` : ''
-                ];
-                getValidSocials().forEach((s) => lines.push(`${cleanText(s.label)}: ${cleanText(s.url)}`));
-                return lines.filter(Boolean).join('\n');
-            }
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+                document.title = `${fullName} | ${t.docSuffix}`;
 
-            function openEmailSheet() {
-                if (!isSafeEmail(CONTACT_DATA.email)) return showToast('عنوان البريد الإلكتروني غير صالح');
-                const safeEmail = cleanText(CONTACT_DATA.email);
-                const subject = encodeURIComponent(`تواصل عبر البطاقة الرقمية - ${cleanText(CONTACT_DATA.fullName)}`);
-                actionModalTitle.textContent = 'إرسال بريد إلكتروني';
-                actionModalSubtitle.textContent = safeEmail;
-                actionSheetList.innerHTML = '';
+                const textBindings = {
+                    displayName: fullName,
+                    displayRole: data.role,
+                    displayBio: data.bio,
+                    statusText: data.status,
+                    saveContactLabel: t.saveContact,
+                    callLabel: t.call,
+                    whatsappLabel: t.whatsapp,
+                    copyPhoneLabel: t.copyPhone,
+                    copyEmailLabel: t.copyEmail,
+                    tabLinksBtn: t.tabLinks,
+                    tabExperienceBtn: t.tabExperience,
+                    tabInquiryBtn: t.tabInquiry,
+                    sendWaLabel: t.sendWa,
+                    sendMailLabel: t.sendMail,
+                    footerText: t.footer,
+                    langToggleBtn: t.langBtn,
+                    qrModalTitle: t.qrTitle,
+                    tabUrlBtn: t.qrTabUrl,
+                    tabVcardBtn: t.qrTabVcard,
+                    downloadQrLabel: t.qrDownload,
+                    copyModalLinkLabel: t.qrCopyLink
+                };
 
-                const options = [
-                    {
-                        text: 'فتح تطبيق البريد الافتراضي',
-                        arrow: '←',
-                        href: `mailto:${encodeURIComponent(safeEmail)}?subject=${subject}`,
-                        external: false
-                    },
-                    {
-                        text: 'إرسال عبر Gmail في المتصفح',
-                        arrow: '↗',
-                        href: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(safeEmail)}&su=${subject}`,
-                        external: true
+                Object.entries(textBindings).forEach(([id, val]) => {
+                    const el = $(id);
+                    if (el) {
+                        el.textContent = val;
+                        delete el.dataset.orig;
                     }
-                ];
-
-                let firstLink = null;
-                options.forEach((opt) => {
-                    const a = document.createElement('a');
-                    a.className = 'sheet-option';
-                    a.href = opt.href;
-                    if (opt.external) {
-                        a.target = '_blank';
-                        a.rel = 'noopener noreferrer';
-                    }
-                    a.innerHTML = `<span></span><span></span>`;
-                    a.children[0].textContent = opt.text;
-                    a.children[1].textContent = opt.arrow;
-                    a.addEventListener('click', () => closeModal(actionModal));
-                    actionSheetList.appendChild(a);
-                    if (!firstLink) firstLink = a;
                 });
 
-                openModal(actionModal, firstLink);
-            }
+                $("visitorName").placeholder = t.namePlaceholder;
+                $("visitorMsg").placeholder = t.msgPlaceholder;
 
-            function hydrateCard() {
-                const fullName = cleanText(CONTACT_DATA.fullName) || 'بطاقة التواصل';
-                document.title = `بطاقة التواصل الرقمية | ${fullName}`;
-                avatarImg.alt = `الصورة الشخصية لـ ${fullName}`;
+                const topicSelect = $("inquiryTopic");
+                topicSelect.textContent = "";
+                data.topics.forEach(topic => {
+                    const opt = document.createElement("option");
+                    opt.value = topic;
+                    opt.textContent = topic;
+                    topicSelect.appendChild(opt);
+                });
 
-                const parts = fullName.split(/\s+/).filter(Boolean);
-                avatarFallback.textContent = parts.length <= 1
-                    ? (parts[0] || 'م').slice(0, 2)
-                    : `${parts[0][0]} ${parts[parts.length - 1][0]}`;
-
-                if (cleanText(CONTACT_DATA.status)) {
-                    $('display-status').textContent = cleanText(CONTACT_DATA.status);
+                const avatarBox = $("avatarBox");
+                const fallbackInitial = (data.firstName || "M").trim().charAt(0) || "M";
+                const safeAvatar = sanitizeUrl(PROFILE.avatarUrl, ["https:", "http:"]);
+                avatarBox.textContent = "";
+                if (safeAvatar) {
+                    const img = document.createElement("img");
+                    img.src = safeAvatar;
+                    img.alt = fullName;
+                    img.loading = "lazy";
+                    img.referrerPolicy = "no-referrer";
+                    img.addEventListener("error", () => { avatarBox.textContent = fallbackInitial; });
+                    avatarBox.appendChild(img);
                 } else {
-                    $('status-badge').style.display = 'none';
+                    avatarBox.textContent = fallbackInitial;
                 }
 
-                $('display-name').textContent = fullName;
+                const skillsContainer = $("skillsContainer");
+                skillsContainer.textContent = "";
+                data.skills.forEach(skill => {
+                    const chip = document.createElement("span");
+                    chip.className = "skill-chip";
+                    chip.textContent = skill;
+                    skillsContainer.appendChild(chip);
+                });
 
-                if (cleanText(CONTACT_DATA.title)) {
-                    const titleEl = $('display-title');
-                    titleEl.textContent = cleanText(CONTACT_DATA.title);
-                    titleEl.style.display = 'block';
-                }
+                const linksContainer = $("linksContainer");
+                linksContainer.textContent = "";
+                data.links.forEach(item => {
+                    const safeHref = sanitizeUrl(item.url, ["https:", "http:", "mailto:", "tel:"]);
+                    if (!safeHref) return;
 
-                const locText = [cleanText(CONTACT_DATA.city), cleanText(CONTACT_DATA.country)].filter(Boolean).join('، ');
-                if (locText) {
-                    $('display-location').textContent = locText;
-                } else {
-                    $('display-location-wrap').style.display = 'none';
-                }
+                    const row = document.createElement("div");
+                    row.className = "link-row";
 
-                if (cleanText(CONTACT_DATA.company)) {
-                    const companyEl = $('display-company');
-                    companyEl.textContent = cleanText(CONTACT_DATA.company);
-                    companyEl.style.display = 'block';
-                }
+                    const a = document.createElement("a");
+                    a.className = "link-item";
+                    a.href = safeHref;
+                    if (safeHref.startsWith("http")) {
+                        a.target = "_blank";
+                        a.rel = "noopener noreferrer";
+                    }
 
-                if (cleanText(CONTACT_DATA.note)) {
-                    const noteEl = $('display-note');
-                    noteEl.textContent = cleanText(CONTACT_DATA.note);
-                    noteEl.style.display = 'block';
-                }
+                    const startDiv = document.createElement("div");
+                    startDiv.className = "link-start";
 
-                const callLinkEl = $('call-link');
-                const cleanPhone = cleanText(CONTACT_DATA.phoneRaw);
-                if (cleanPhone && isSafePhone(cleanPhone)) {
-                    callLinkEl.href = `tel:${cleanPhone.replace(/[^+\d]/g, '')}`;
-                } else {
-                    callLinkEl.removeAttribute('href');
-                    callLinkEl.setAttribute('aria-disabled', 'true');
-                }
+                    const iconWrap = document.createElement("span");
+                    iconWrap.className = `link-icon type-${item.type || "link"}`;
+                    iconWrap.appendChild(createSvgElement(item.type));
 
-                const waLinkEl = $('whatsapp-link');
-                const waUrl = buildWhatsappUrl();
-                if (waUrl && isSafeHttpUrl(waUrl)) {
-                    waLinkEl.href = waUrl;
-                } else {
-                    waLinkEl.removeAttribute('href');
-                    waLinkEl.setAttribute('aria-disabled', 'true');
-                }
+                    const metaDiv = document.createElement("div");
+                    metaDiv.className = "link-meta";
 
-                if (cleanText(CONTACT_DATA.whatsappMessage)) {
-                    waHelperRow.style.display = 'flex';
-                }
+                    const labelSpan = document.createElement("span");
+                    labelSpan.className = "link-label";
+                    labelSpan.textContent = item.label;
 
-                const sendEmailBtn = document.createElement('button');
-                sendEmailBtn.type = 'button';
-                sendEmailBtn.className = 'icon-action-btn';
-                sendEmailBtn.dataset.role = 'send';
-                sendEmailBtn.setAttribute('aria-label', 'إرسال بريد إلكتروني');
-                sendEmailBtn.setAttribute('title', 'إرسال بريد إلكتروني');
-                sendEmailBtn.innerHTML = buildSvg('send');
-                sendEmailBtn.addEventListener('click', openEmailSheet);
+                    const valueSpan = document.createElement("span");
+                    valueSpan.className = "link-value";
+                    valueSpan.textContent = item.value;
 
-                infoListEl.innerHTML = '';
-                if (CONTACT_DATA.phoneDisplay && isSafePhone(CONTACT_DATA.phoneDisplay)) {
-                    infoListEl.appendChild(createInfoRow({
-                        iconName: 'phone',
-                        label: 'رقم الهاتف',
-                        value: cleanText(CONTACT_DATA.phoneDisplay),
-                        tone: 'phone',
-                        actions: [createCopyButton(cleanPhone || cleanText(CONTACT_DATA.phoneDisplay), 'تم نسخ رقم الهاتف', 'نسخ رقم الهاتف')]
-                    }));
-                }
+                    metaDiv.append(labelSpan, valueSpan);
+                    startDiv.append(iconWrap, metaDiv);
 
-                if (isSafeEmail(CONTACT_DATA.email)) {
-                    infoListEl.appendChild(createInfoRow({
-                        iconName: 'email',
-                        label: 'البريد الإلكتروني',
-                        value: cleanText(CONTACT_DATA.email),
-                        tone: 'email',
-                        actions: [
-                            createCopyButton(cleanText(CONTACT_DATA.email), 'تم نسخ البريد الإلكتروني', 'نسخ البريد الإلكتروني'),
-                            sendEmailBtn
-                        ]
-                    }));
-                }
+                    const arrowSpan = document.createElement("span");
+                    arrowSpan.className = "link-arrow";
+                    arrowSpan.appendChild(createSvgElement("arrow"));
 
-                if (isSafeHttpUrl(CONTACT_DATA.website)) {
-                    const safeWeb = cleanText(CONTACT_DATA.website);
-                    const visitWebLink = document.createElement('a');
-                    visitWebLink.className = 'icon-action-btn';
-                    visitWebLink.dataset.role = 'external';
-                    visitWebLink.href = safeWeb;
-                    visitWebLink.target = '_blank';
-                    visitWebLink.rel = 'noopener noreferrer';
-                    visitWebLink.setAttribute('aria-label', 'زيارة الموقع الإلكتروني');
-                    visitWebLink.setAttribute('title', 'زيارة الموقع الإلكتروني');
-                    visitWebLink.innerHTML = buildSvg('external');
+                    a.append(startDiv, arrowSpan);
 
-                    infoListEl.appendChild(createInfoRow({
-                        iconName: 'globe',
-                        label: 'الموقع الإلكتروني',
-                        value: formatUrl(safeWeb),
-                        tone: 'web',
-                        actions: [
-                            createCopyButton(safeWeb, 'تم نسخ رابط الموقع', 'نسخ رابط الموقع'),
-                            visitWebLink
-                        ]
-                    }));
-                }
-
-                socialLinksRow.innerHTML = '';
-                const validSocials = getValidSocials();
-                if (validSocials.length > 0) {
-                    validSocials.forEach((item) => {
-                        const a = document.createElement('a');
-                        const plat = cleanText(item.platform || item.label).toLowerCase();
-                        a.className = 'social-pill';
-                        a.dataset.platform = plat;
-                        a.href = cleanText(item.url);
-                        a.target = '_blank';
-                        a.rel = 'noopener noreferrer';
-                        a.innerHTML = `${buildSvg(plat)}<span></span>`;
-                        a.querySelector('span').textContent = cleanText(item.label);
-                        socialLinksRow.appendChild(a);
+                    const copyBtn = document.createElement("button");
+                    copyBtn.className = "link-copy-mini";
+                    copyBtn.type = "button";
+                    copyBtn.setAttribute("aria-label", item.label);
+                    copyBtn.title = item.value;
+                    copyBtn.appendChild(createSvgElement("copy"));
+                    copyBtn.addEventListener("click", () => {
+                        const target = item.type === "email" ? PROFILE.email : item.url;
+                        copyText(target, null, I18N[currentLang].toastCopiedItem);
                     });
-                    socialLinksRow.style.display = 'flex';
-                }
 
-                const year = Math.max(2026, new Date().getFullYear());
-                $('copyright-footer').textContent = `© ${year} ${fullName}. جميع الحقوق محفوظة.`;
-
-                if (typeof navigator.canShare === 'function') {
-                    try {
-                        const probe = new File(['BEGIN:VCARD\r\nEND:VCARD'], 'test.vcf', { type: 'text/vcard' });
-                        if (navigator.canShare({ files: [probe] })) {
-                            shareVcardBtn.style.display = 'inline-flex';
-                        }
-                    } catch (e) { }
-                }
-            }
-
-            hydrateCard();
-
-            avatarImg.addEventListener('error', () => {
-                avatarImg.style.display = 'none';
-                avatarFallback.style.display = 'flex';
-            });
-
-            attachCopyAction(copyWaMsgBtn, () => cleanText(CONTACT_DATA.whatsappMessage), 'تم نسخ رسالة واتساب الجاهزة');
-            attachCopyAction(copyAllBtn, buildSummaryText, 'تم نسخ جميع بيانات التواصل');
-
-            shareBtn.addEventListener('click', async () => {
-                const url = getShareUrl();
-                if (!url) return showToast('لا يوجد رابط متاح للمشاركة حالياً');
-                const fullName = cleanText(CONTACT_DATA.fullName);
-                const shareTitle = `بطاقة التواصل | ${fullName}`;
-                const shareText = CONTACT_DATA.title
-                    ? `${fullName} - ${cleanText(CONTACT_DATA.title)}`
-                    : fullName;
-
-                if (navigator.share) {
-                    try {
-                        await navigator.share({ title: shareTitle, text: shareText, url });
-                        return;
-                    } catch (e) {
-                        if (e && e.name === 'AbortError') return;
-                    }
-                }
-
-                copyText(url, () => showToast('تم نسخ رابط البطاقة للمشاركة'));
-            });
-
-            /* مولّد رمز QR محلي بالكامل (ISO/IEC 18004 - مستوى M) */
-            const StandardQR = (function () {
-                const EXP = new Uint8Array(512);
-                const LOG = new Uint8Array(256);
-                let v = 1;
-                for (let i = 0; i < 255; i++) {
-                    EXP[i] = v;
-                    LOG[v] = i;
-                    v <<= 1;
-                    if (v & 256) v ^= 0x11d;
-                }
-                for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
-
-                const gfMul = (a, b) => (a === 0 || b === 0 ? 0 : EXP[(LOG[a] + LOG[b]) % 255]);
-
-                function rsEncode(data, ecLen) {
-                    let poly = [1];
-                    for (let i = 0; i < ecLen; i++) {
-                        const next = new Array(poly.length + 1).fill(0);
-                        for (let j = 0; j < poly.length; j++) {
-                            next[j] ^= poly[j];
-                            next[j + 1] ^= gfMul(poly[j], EXP[i]);
-                        }
-                        poly = next;
-                    }
-                    const buf = new Uint8Array(data.length + ecLen);
-                    buf.set(data);
-                    for (let i = 0; i < data.length; i++) {
-                        const lead = buf[i];
-                        if (lead !== 0) {
-                            for (let j = 1; j < poly.length; j++) buf[i + j] ^= gfMul(poly[j], lead);
-                        }
-                    }
-                    return Array.from(buf.slice(data.length));
-                }
-
-                const VERSION_M = [
-                    null,
-                    [16, 10, 1, []],
-                    [28, 16, 1, [6, 18]],
-                    [44, 26, 1, [6, 22]],
-                    [64, 18, 2, [6, 26]],
-                    [86, 24, 2, [6, 30]],
-                    [108, 16, 4, [6, 34]],
-                    [124, 18, 4, [6, 22, 38]],
-                    [154, 22, 4, [6, 24, 42]]
-                ];
-                const FORMAT_BITS_M = [0x5412, 0x5125, 0x5e7c, 0x5b4b, 0x45f9, 0x40ce, 0x4f97, 0x4aa0];
-                const VERSION_BITS = { 7: 0x07c94, 8: 0x085bc };
-
-                function chooseVersion(byteLen) {
-                    for (let ver = 1; ver <= 8; ver++) {
-                        const maxBytes = Math.floor((VERSION_M[ver][0] * 8 - 12) / 8);
-                        if (byteLen <= maxBytes) return ver;
-                    }
-                    return 8;
-                }
-
-                function buildCodewords(bytes, ver) {
-                    const totalData = VERSION_M[ver][0];
-                    const maxBytes = Math.floor((totalData * 8 - 12) / 8);
-                    const sliced = bytes.slice(0, maxBytes);
-                    const bits = [];
-                    const pushBits = (num, len) => {
-                        for (let i = len - 1; i >= 0; i--) bits.push((num >> i) & 1);
-                    };
-
-                    pushBits(0b0100, 4);
-                    pushBits(sliced.length, 8);
-                    for (const b of sliced) pushBits(b, 8);
-
-                    const cap = totalData * 8;
-                    const term = Math.min(4, cap - bits.length);
-                    if (term > 0) pushBits(0, term);
-                    while (bits.length % 8 !== 0) bits.push(0);
-
-                    const dataCw = [];
-                    for (let i = 0; i < bits.length; i += 8) {
-                        let byteVal = 0;
-                        for (let b = 0; b < 8; b++) byteVal = (byteVal << 1) | bits[i + b];
-                        dataCw.push(byteVal);
-                    }
-
-                    const pads = [0xec, 0x11];
-                    let p = 0;
-                    while (dataCw.length < totalData) dataCw.push(pads[p++ % 2]);
-
-                    const [, ecPerBlock, numBlocks] = VERSION_M[ver];
-                    const shortLen = Math.floor(totalData / numBlocks);
-                    const longCount = totalData % numBlocks;
-                    const dataBlocks = [];
-                    const ecBlocks = [];
-                    let offset = 0;
-
-                    for (let b = 0; b < numBlocks; b++) {
-                        const len = shortLen + (b >= numBlocks - longCount ? 1 : 0);
-                        const block = dataCw.slice(offset, offset + len);
-                        offset += len;
-                        dataBlocks.push(block);
-                        ecBlocks.push(rsEncode(block, ecPerBlock));
-                    }
-
-                    const out = [];
-                    const maxLen = shortLen + (longCount > 0 ? 1 : 0);
-                    for (let i = 0; i < maxLen; i++) {
-                        for (let b = 0; b < numBlocks; b++) {
-                            if (i < dataBlocks[b].length) out.push(dataBlocks[b][i]);
-                        }
-                    }
-                    for (let i = 0; i < ecPerBlock; i++) {
-                        for (let b = 0; b < numBlocks; b++) out.push(ecBlocks[b][i]);
-                    }
-                    return out;
-                }
-
-                function createBaseMatrix(ver) {
-                    const size = 17 + ver * 4;
-                    const grid = Array.from({ length: size }, () => Array(size).fill(0));
-                    const reserved = Array.from({ length: size }, () => Array(size).fill(false));
-
-                    const setMod = (r, c, dark) => {
-                        if (r >= 0 && r < size && c >= 0 && c < size) {
-                            grid[r][c] = dark ? 1 : 0;
-                            reserved[r][c] = true;
-                        }
-                    };
-
-                    const placeFinder = (r0, c0) => {
-                        for (let r = -1; r <= 7; r++) {
-                            for (let c = -1; c <= 7; c++) {
-                                const inside = r >= 0 && r <= 6 && c >= 0 && c <= 6;
-                                const dark = inside && (r === 0 || r === 6 || c === 0 || c === 6 || (r >= 2 && r <= 4 && c >= 2 && c <= 4));
-                                setMod(r0 + r, c0 + c, dark);
-                            }
-                        }
-                    };
-
-                    placeFinder(0, 0);
-                    placeFinder(0, size - 7);
-                    placeFinder(size - 7, 0);
-
-                    for (let i = 8; i < size - 8; i++) {
-                        setMod(6, i, i % 2 === 0);
-                        setMod(i, 6, i % 2 === 0);
-                    }
-
-                    const centers = VERSION_M[ver][3];
-                    for (const rCenter of centers) {
-                        for (const cCenter of centers) {
-                            if (reserved[rCenter][cCenter]) continue;
-                            for (let dr = -2; dr <= 2; dr++) {
-                                for (let dc = -2; dc <= 2; dc++) {
-                                    setMod(rCenter + dr, cCenter + dc, Math.abs(dr) === 2 || Math.abs(dc) === 2 || (!dr && !dc));
-                                }
-                            }
-                        }
-                    }
-
-                    setMod(size - 8, 8, true);
-
-                    for (let i = 0; i < 9; i++) {
-                        if (i !== 6) {
-                            reserved[8][i] = true;
-                            reserved[i][8] = true;
-                        }
-                    }
-                    for (let i = 0; i < 8; i++) {
-                        reserved[8][size - 1 - i] = true;
-                        reserved[size - 1 - i][8] = true;
-                    }
-
-                    if (ver >= 7) {
-                        for (let i = 0; i < 6; i++) {
-                            for (let j = 0; j < 3; j++) {
-                                reserved[i][size - 11 + j] = true;
-                                reserved[size - 11 + j][i] = true;
-                            }
-                        }
-                    }
-
-                    return { grid, reserved, size };
-                }
-
-                const MASKS = [
-                    (r, c) => (r + c) % 2 === 0,
-                    (r) => r % 2 === 0,
-                    (_, c) => c % 3 === 0,
-                    (r, c) => (r + c) % 3 === 0,
-                    (r, c) => (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0,
-                    (r, c) => ((r * c) % 2) + ((r * c) % 3) === 0,
-                    (r, c) => (((r * c) % 2) + ((r * c) % 3)) % 2 === 0,
-                    (r, c) => (((r + c) % 2) + ((r * c) % 3)) % 2 === 0
-                ];
-
-                function applyInfoBits(grid, size, ver, maskId) {
-                    const fBits = FORMAT_BITS_M[maskId];
-                    const coordsA = [
-                        [8, 0], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5], [8, 7], [8, 8],
-                        [7, 8], [5, 8], [4, 8], [3, 8], [2, 8], [1, 8], [0, 8]
-                    ];
-                    const coordsB = [
-                        [size - 1, 8], [size - 2, 8], [size - 3, 8], [size - 4, 8], [size - 5, 8], [size - 6, 8], [size - 7, 8],
-                        [8, size - 8], [8, size - 7], [8, size - 6], [8, size - 5], [8, size - 4], [8, size - 3], [8, size - 2], [8, size - 1]
-                    ];
-                    for (let i = 0; i < 15; i++) {
-                        const bit = ((fBits >> (14 - i)) & 1) === 1 ? 1 : 0;
-                        grid[coordsA[i][0]][coordsA[i][1]] = bit;
-                        grid[coordsB[i][0]][coordsB[i][1]] = bit;
-                    }
-                    if (ver >= 7 && VERSION_BITS[ver]) {
-                        const vBits = VERSION_BITS[ver];
-                        for (let i = 0; i < 18; i++) {
-                            const bit = ((vBits >> (17 - i)) & 1) === 1 ? 1 : 0;
-                            const r = Math.floor(i / 3);
-                            const c = size - 11 + (i % 3);
-                            grid[r][c] = bit;
-                            grid[c][r] = bit;
-                        }
-                    }
-                }
-
-                function penaltyScore(grid, size) {
-                    let score = 0;
-                    const countRuns = (line) => {
-                        let run = 1;
-                        for (let i = 1; i < line.length; i++) {
-                            if (line[i] === line[i - 1]) run++;
-                            else {
-                                if (run >= 5) score += 3 + (run - 5);
-                                run = 1;
-                            }
-                        }
-                        if (run >= 5) score += 3 + (run - 5);
-                    };
-
-                    for (let r = 0; r < size; r++) {
-                        countRuns(grid[r]);
-                        countRuns(grid.map((row) => row[r]));
-                    }
-
-                    for (let r = 0; r < size - 1; r++) {
-                        for (let c = 0; c < size - 1; c++) {
-                            const v = grid[r][c];
-                            if (v === grid[r][c + 1] && v === grid[r + 1][c] && v === grid[r + 1][c + 1]) score += 3;
-                        }
-                    }
-                    return score;
-                }
-
-                function encode(text) {
-                    const bytes = new TextEncoder().encode(String(text ?? ''));
-                    const ver = chooseVersion(bytes.length);
-                    const codewords = buildCodewords(bytes, ver);
-                    const { grid, reserved, size } = createBaseMatrix(ver);
-
-                    const raw = grid.map((r) => r.slice());
-                    let bitIdx = 0;
-                    const totalBits = codewords.length * 8;
-                    let upward = true;
-
-                    for (let col = size - 1; col > 0; col -= 2) {
-                        if (col === 6) col--;
-                        for (let step = 0; step < size; step++) {
-                            const row = upward ? size - 1 - step : step;
-                            for (let dx = 0; dx < 2; dx++) {
-                                const c = col - dx;
-                                if (!reserved[row][c]) {
-                                    raw[row][c] = bitIdx < totalBits
-                                        ? (codewords[bitIdx >> 3] >> (7 - (bitIdx++ & 7))) & 1
-                                        : 0;
-                                }
-                            }
-                        }
-                        upward = !upward;
-                    }
-
-                    let best = null;
-                    let bestScore = Infinity;
-
-                    for (let m = 0; m < 8; m++) {
-                        const cand = raw.map((r) => r.slice());
-                        for (let r = 0; r < size; r++) {
-                            for (let c = 0; c < size; c++) {
-                                if (!reserved[r][c] && MASKS[m](r, c)) cand[r][c] ^= 1;
-                            }
-                        }
-                        applyInfoBits(cand, size, ver, m);
-                        const score = penaltyScore(cand, size);
-                        if (score < bestScore) {
-                            bestScore = score;
-                            best = cand;
-                        }
-                    }
-                    return best;
-                }
-
-                return { encode };
-            })();
-
-            function drawQRCode(canvas, text) {
-                const matrix = StandardQR.encode(text);
-                const modules = matrix.length;
-                const ctx = canvas.getContext('2d');
-                const scale = Math.min(2, Math.max(1, window.devicePixelRatio || 1));
-                const logicalSize = 220;
-                canvas.width = logicalSize * scale;
-                canvas.height = logicalSize * scale;
-                ctx.setTransform(scale, 0, 0, scale, 0, 0);
-
-                const quietZone = 16;
-                const cellSize = (logicalSize - quietZone * 2) / modules;
-                ctx.fillStyle = '#ffffff';
-                ctx.fillRect(0, 0, logicalSize, logicalSize);
-                ctx.fillStyle = '#0f172a';
-
-                for (let r = 0; r < modules; r++) {
-                    for (let c = 0; c < modules; c++) {
-                        if (matrix[r][c]) {
-                            const x = Math.floor(quietZone + c * cellSize);
-                            const y = Math.floor(quietZone + r * cellSize);
-                            ctx.fillRect(x, y, Math.ceil(quietZone + (c + 1) * cellSize) - x, Math.ceil(quietZone + (r + 1) * cellSize) - y);
-                        }
-                    }
-                }
-            }
-
-            function getMeCardPayload() {
-                const gh = getSocialByPlatform('github');
-                const li = getSocialByPlatform('linkedin');
-                const fb = getSocialByPlatform('facebook');
-                const primaryUrl = isSafeHttpUrl(CONTACT_DATA.website) ? cleanText(CONTACT_DATA.website) : gh;
-                const extraLinks = [
-                    gh && gh !== primaryUrl ? `GitHub ${gh}` : '',
-                    li ? `LinkedIn ${li}` : '',
-                    fb ? `Facebook ${fb}` : ''
-                ].filter(Boolean);
-                const fields = [
-                    CONTACT_DATA.fullName ? `N:${escapeMeCard(CONTACT_DATA.fullName)}` : '',
-                    isSafePhone(CONTACT_DATA.phoneRaw) ? `TEL:${escapeMeCard(cleanText(CONTACT_DATA.phoneRaw))}` : '',
-                    isSafeEmail(CONTACT_DATA.email) ? `EMAIL:${escapeMeCard(cleanText(CONTACT_DATA.email))}` : '',
-                    primaryUrl ? `URL:${escapeMeCard(primaryUrl)}` : '',
-                    extraLinks.length ? `NOTE:${escapeMeCard(extraLinks.join(' | '))}` : ''
-                ].filter(Boolean);
-                return `MECARD:${fields.join(';')};;`;
-            }
-
-            function getCurrentQrPayload() {
-                return currentQrMode === 'contact' ? getMeCardPayload() : getShareUrl();
-            }
-
-            function renderQr(mode) {
-                currentQrMode = mode === 'contact' ? 'contact' : 'link';
-                const isContact = currentQrMode === 'contact';
-                qrModeLinkBtn.classList.toggle('active', !isContact);
-                qrModeLinkBtn.setAttribute('aria-selected', String(!isContact));
-                qrModeContactBtn.classList.toggle('active', isContact);
-                qrModeContactBtn.setAttribute('aria-selected', String(isContact));
-
-                const payload = getCurrentQrPayload();
-                drawQRCode(qrCanvas, payload);
-                qrTargetText.textContent = isContact
-                    ? `${cleanText(CONTACT_DATA.fullName)} (${cleanText(CONTACT_DATA.phoneRaw)})`
-                    : payload;
-            }
-
-            attachCopyAction(
-                qrCopyLinkBtn,
-                getCurrentQrPayload,
-                () => currentQrMode === 'contact' ? 'تم نسخ بيانات جهة الاتصال (MeCard)' : 'تم نسخ رابط البطاقة'
-            );
-
-            qrModeLinkBtn.addEventListener('click', () => renderQr('link'));
-            qrModeContactBtn.addEventListener('click', () => renderQr('contact'));
-
-            qrBtn.addEventListener('click', () => {
-                renderQr('link');
-                openModal(qrModal, qrClose);
-            });
-
-            qrDownload.addEventListener('click', () => {
-                triggerDownload(
-                    qrCanvas.toDataURL('image/png'),
-                    `${sanitizeFileSlug(CONTACT_DATA.fileSlug)}-${currentQrMode === 'contact' ? 'Contact-QR' : 'Link-QR'}.png`
-                );
-                showToast('تم حفظ صورة رمز QR');
-            });
-
-            bindModalClose(qrModal, qrClose);
-            bindModalClose(actionModal, actionModalClose);
-
-            document.addEventListener('keydown', (e) => {
-                const openM = document.querySelector('.modal-backdrop.open');
-                if (!openM) return;
-                if (e.key === 'Escape') {
-                    closeModal(openM);
-                    return;
-                }
-                if (e.key === 'Tab') {
-                    const focusables = openM.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])');
-                    if (!focusables.length) return;
-                    const first = focusables[0];
-                    const last = focusables[focusables.length - 1];
-                    if (e.shiftKey && document.activeElement === first) {
-                        e.preventDefault();
-                        last.focus();
-                    } else if (!e.shiftKey && document.activeElement === last) {
-                        e.preventDefault();
-                        first.focus();
-                    }
-                }
-            });
-
-            function getAvatarBase64() {
-                return new Promise((resolve) => {
-                    if (!avatarImg.complete || avatarImg.naturalWidth === 0 || avatarImg.style.display === 'none') {
-                        return resolve(null);
-                    }
-                    try {
-                        const c = document.createElement('canvas');
-                        c.width = 240;
-                        c.height = 240;
-                        c.getContext('2d').drawImage(avatarImg, 0, 0, 240, 240);
-                        resolve(c.toDataURL('image/jpeg', 0.85).split(',')[1] || null);
-                    } catch (e) {
-                        resolve(null);
-                    }
+                    row.append(a, copyBtn);
+                    linksContainer.appendChild(row);
                 });
+
+                const experienceContainer = $("experienceContainer");
+                experienceContainer.textContent = "";
+                data.experience.forEach(exp => {
+                    const card = document.createElement("article");
+                    card.className = "service-card";
+
+                    const iconWrap = document.createElement("span");
+                    iconWrap.className = "service-icon";
+                    iconWrap.appendChild(createSvgElement(exp.icon));
+
+                    const body = document.createElement("div");
+                    const title = document.createElement("h3");
+                    title.className = "service-title";
+                    title.textContent = exp.title;
+
+                    const period = document.createElement("p");
+                    period.className = "service-period";
+                    period.textContent = exp.period;
+
+                    const desc = document.createElement("p");
+                    desc.className = "service-desc";
+                    desc.textContent = exp.desc;
+
+                    body.append(title, period, desc);
+                    card.append(iconWrap, body);
+                    experienceContainer.appendChild(card);
+                });
+
+                writeStorage("card_lang", lang);
             }
 
-            async function tryFetchStaticVCard() {
-                if (!window.location || !/^https?:$/i.test(window.location.protocol)) return null;
-                try {
-                    const res = await fetch('contact.vcf', { cache: 'no-store' });
-                    if (!res.ok) return null;
-                    const text = await res.text();
-                    if (!text || text.length > 500000) return null;
-                    if (!/BEGIN:VCARD/i.test(text) || !/END:VCARD/i.test(text)) return null;
-                    const phone = cleanText(CONTACT_DATA.phoneRaw);
-                    const email = cleanText(CONTACT_DATA.email).toLowerCase();
-                    if (phone && !text.includes(phone)) return null;
-                    if (email && !text.toLowerCase().includes(email)) return null;
-                    return text.replace(/\r?\n/g, '\r\n');
-                } catch (e) {
+            const tabsMap = [
+                { btn: $("tabLinksBtn"), panel: $("linksPanel"), key: "links" },
+                { btn: $("tabExperienceBtn"), panel: $("experiencePanel"), key: "experience" },
+                { btn: $("tabInquiryBtn"), panel: $("inquiryPanel"), key: "inquiry" }
+            ];
+
+            tabsMap.forEach(({ btn, key }) => {
+                btn.addEventListener("click", () => {
+                    tabsMap.forEach(t => {
+                        const active = t.key === key;
+                        t.btn.classList.toggle("active", active);
+                        t.btn.setAttribute("aria-selected", String(active));
+                        t.panel.classList.toggle("active", active);
+                    });
+                });
+            });
+
+            function buildInquiryPayload() {
+                const name = $("visitorName").value.trim();
+                const topic = $("inquiryTopic").value;
+                const msg = $("visitorMsg").value.trim();
+                if (!msg) {
+                    showToast(I18N[currentLang].inquiryEmpty);
+                    $("visitorMsg").focus();
                     return null;
                 }
+                const body = name ? `${topic}\n${name}:\n${msg}` : `${topic}\n${msg}`;
+                return { subject: name ? `${topic} - ${name}` : topic, body };
             }
 
-            async function createVCardFile() {
-                const staticVCard = await tryFetchStaticVCard();
-                let content = staticVCard;
-                const safeSlug = sanitizeFileSlug(CONTACT_DATA.fileSlug);
-
-                if (!content) {
-                    const photoBase64 = await getAvatarBase64();
-                    const validSocials = getValidSocials();
-                    const ghUrl = getSocialByPlatform('github');
-                    const vcardUrl = isSafeHttpUrl(CONTACT_DATA.website) ? cleanText(CONTACT_DATA.website) : ghUrl;
-                    const notes = [];
-                    if (CONTACT_DATA.note) notes.push(cleanText(CONTACT_DATA.note));
-                    validSocials.forEach((soc) => notes.push(`${cleanText(soc.label)}: ${cleanText(soc.url)}`));
-
-                    const rawLines = [
-                        'BEGIN:VCARD',
-                        'VERSION:3.0',
-                        `N;CHARSET=UTF-8:${escapeVCard(CONTACT_DATA.lastName)};${escapeVCard(CONTACT_DATA.firstName)};;;`,
-                        `FN;CHARSET=UTF-8:${escapeVCard(CONTACT_DATA.fullName)}`
-                    ];
-                    if (CONTACT_DATA.company) rawLines.push(`ORG;CHARSET=UTF-8:${escapeVCard(CONTACT_DATA.company)}`);
-                    if (CONTACT_DATA.title) rawLines.push(`TITLE;CHARSET=UTF-8:${escapeVCard(CONTACT_DATA.title)}`);
-                    if (CONTACT_DATA.city || CONTACT_DATA.country) {
-                        rawLines.push(`ADR;TYPE=WORK;CHARSET=UTF-8:;;${escapeVCard(CONTACT_DATA.city)};;${escapeVCard(CONTACT_DATA.country)}`);
-                    }
-                    if (isSafePhone(CONTACT_DATA.phoneRaw)) rawLines.push(`TEL;TYPE=CELL:${cleanText(CONTACT_DATA.phoneRaw)}`);
-                    if (isSafeEmail(CONTACT_DATA.email)) rawLines.push(`EMAIL;TYPE=INTERNET:${cleanText(CONTACT_DATA.email)}`);
-                    if (vcardUrl) rawLines.push(`URL:${cleanText(vcardUrl)}`);
-                    validSocials.forEach((soc) => {
-                        rawLines.push(`X-SOCIALPROFILE;TYPE=${escapeVCard(soc.label)}:${cleanText(soc.url)}`);
-                    });
-                    if (notes.length) rawLines.push(`NOTE;CHARSET=UTF-8:${escapeVCard(notes.join(' | '))}`);
-                    rawLines.push(`REV:${new Date().toISOString()}`);
-
-                    if (photoBase64) {
-                        rawLines.push(`PHOTO;ENCODING=b;TYPE=JPEG:${photoBase64}`);
-                    }
-                    rawLines.push('END:VCARD');
-
-                    content = rawLines.map((ln) => foldVCardLine(ln)).join('\r\n');
-                }
-
-                return {
-                    blob: new Blob([content], { type: 'text/vcard;charset=utf-8' }),
-                    file: new File([content], `${safeSlug}.vcf`, { type: 'text/vcard' }),
-                    filename: `${safeSlug}.vcf`
-                };
-            }
-
-            vcardBtn.addEventListener('click', async () => {
-                const orig = vcardBtnText.textContent;
-                vcardBtn.disabled = true;
-                vcardBtnText.textContent = 'جاري تجهيز الملف...';
-                try {
-                    const { blob, filename } = await createVCardFile();
-                    const url = URL.createObjectURL(blob);
-                    triggerDownload(url, filename);
-                    setTimeout(() => URL.revokeObjectURL(url), 1000);
-                    showToast('تم حفظ ملف جهة الاتصال بنجاح');
-                } catch (e) {
-                    showToast('تعذّر إنشاء ملف جهة الاتصال');
-                } finally {
-                    vcardBtn.disabled = false;
-                    vcardBtnText.textContent = orig;
+            $("sendInquiryWaBtn").addEventListener("click", () => {
+                const payload = buildInquiryPayload();
+                if (payload && cleanWhatsApp) {
+                    window.open(`https://wa.me/${cleanWhatsApp}?text=${encodeURIComponent(payload.body)}`, "_blank", "noopener,noreferrer");
                 }
             });
 
-            shareVcardBtn.addEventListener('click', async () => {
-                shareVcardBtn.disabled = true;
-                try {
-                    const { file } = await createVCardFile();
-                    await navigator.share({ title: cleanText(CONTACT_DATA.fullName), files: [file] });
-                } catch (e) {
-                    showToast('تعذّر مشاركة ملف جهة الاتصال');
-                } finally {
-                    shareVcardBtn.disabled = false;
+            $("sendInquiryMailBtn").addEventListener("click", () => {
+                const payload = buildInquiryPayload();
+                if (payload && PROFILE.email) {
+                    window.location.href = `mailto:${PROFILE.email}?subject=${encodeURIComponent(payload.subject)}&body=${encodeURIComponent(payload.body)}`;
                 }
             });
+
+            $("saveContactBtn").addEventListener("click", downloadVCard);
+            $("copyPhoneBtn").addEventListener("click", function () { copyText(cleanPhone, this, I18N[currentLang].toastPhone); });
+            $("copyEmailBtn").addEventListener("click", function () { copyText(PROFILE.email, this, I18N[currentLang].toastEmail); });
+
+            $("shareBtn").addEventListener("click", async () => {
+                const data = PROFILE[currentLang];
+                const fullName = `${data.firstName} ${data.lastName}`.trim();
+                const shareUrl = getShareUrl();
+                if (navigator.share) {
+                    try {
+                        await navigator.share({ title: fullName, text: `${fullName} - ${data.role}`, url: shareUrl });
+                        return;
+                    } catch (err) {
+                        if (err && err.name === "AbortError") return;
+                    }
+                }
+                const ok = await copyText(shareUrl, null, I18N[currentLang].toastLink);
+                if (!ok) showToast(I18N[currentLang].toastShareFallback);
+            });
+
+            const qrModal = $("qrModal");
+            const qrFrame = $("qrFrame");
+            const qrHint = $("qrHint");
+            const tabUrlBtn = $("tabUrlBtn");
+            const tabVcardBtn = $("tabVcardBtn");
+
+            function toUtf8QrString(str) {
+                const bytes = new TextEncoder().encode(str);
+                return Array.from(bytes, b => String.fromCharCode(b)).join("");
+            }
+
+            function renderQR(mode) {
+                currentQrMode = mode;
+                const isUrl = mode === "url";
+                const t = I18N[currentLang];
+                tabUrlBtn.classList.toggle("active", isUrl);
+                tabVcardBtn.classList.toggle("active", !isUrl);
+                tabUrlBtn.setAttribute("aria-selected", String(isUrl));
+                tabVcardBtn.setAttribute("aria-selected", String(!isUrl));
+                qrHint.textContent = isUrl ? t.qrHintUrl : t.qrHintVcard;
+
+                qrFrame.textContent = "";
+                if (typeof window.qrcode !== "function") {
+                    const msg = document.createElement("p");
+                    msg.style.cssText = "color:#64748b;font-size:12px;padding:12px;";
+                    msg.textContent = t.qrOffline;
+                    qrFrame.appendChild(msg);
+                    return;
+                }
+
+                try {
+                    const qr = window.qrcode(0, "M");
+                    qr.addData(toUtf8QrString(isUrl ? getShareUrl() : buildVCardString()));
+                    qr.make();
+
+                    const count = qr.getModuleCount();
+                    const cell = Math.floor(352 / count);
+                    const size = cell * count;
+                    const canvas = document.createElement("canvas");
+                    canvas.width = size;
+                    canvas.height = size;
+                    const ctx = canvas.getContext("2d");
+                    ctx.fillStyle = "#ffffff";
+                    ctx.fillRect(0, 0, size, size);
+                    ctx.fillStyle = "#0f172a";
+
+                    for (let r = 0; r < count; r++) {
+                        for (let c = 0; c < count; c++) {
+                            if (qr.isDark(r, c)) ctx.fillRect(c * cell, r * cell, cell, cell);
+                        }
+                    }
+                    qrFrame.appendChild(canvas);
+                } catch (_) {
+                    const err = document.createElement("p");
+                    err.style.cssText = "color:#64748b;font-size:12px;padding:12px;";
+                    err.textContent = t.qrError;
+                    qrFrame.appendChild(err);
+                }
+            }
+
+            const openQrModal = () => { renderQR(currentQrMode); qrModal.classList.add("open"); };
+            const closeQrModal = () => { qrModal.classList.remove("open"); };
+
+            $("qrOpenBtn").addEventListener("click", openQrModal);
+            $("qrOpenTopBtn").addEventListener("click", openQrModal);
+            $("qrCloseBtn").addEventListener("click", closeQrModal);
+            qrModal.addEventListener("click", (e) => { if (e.target === qrModal) closeQrModal(); });
+            document.addEventListener("keydown", (e) => { if (e.key === "Escape" && qrModal.classList.contains("open")) closeQrModal(); });
+
+            tabUrlBtn.addEventListener("click", () => renderQR("url"));
+            tabVcardBtn.addEventListener("click", () => renderQR("vcard"));
+
+            $("downloadQrBtn").addEventListener("click", () => {
+                const canvas = qrFrame.querySelector("canvas");
+                if (!canvas) { showToast(I18N[currentLang].qrError); return; }
+                const link = document.createElement("a");
+                link.download = `qr-${currentQrMode}.png`;
+                link.href = canvas.toDataURL("image/png");
+                link.click();
+                showToast(I18N[currentLang].toastQrPng);
+            });
+
+            $("copyModalLinkBtn").addEventListener("click", () => copyText(getShareUrl(), null, I18N[currentLang].toastLink));
+
+            $("langToggleBtn").addEventListener("click", () => {
+                renderProfile(currentLang === "ar" ? "en" : "ar");
+                if (qrModal.classList.contains("open")) renderQR(currentQrMode);
+            });
+
+            const themeToggleBtn = $("themeToggleBtn");
+            function applyTheme(theme) {
+                const safe = theme === "dark" ? "dark" : "light";
+                document.documentElement.setAttribute("data-theme", safe);
+                themeToggleBtn.textContent = "";
+                themeToggleBtn.appendChild(createSvgElement(safe === "dark" ? "sun" : "moon"));
+                writeStorage("card_theme", safe);
+            }
+            const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+            applyTheme(readStorage("card_theme") || (prefersDark ? "dark" : "light"));
+
+            themeToggleBtn.addEventListener("click", () => {
+                applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+            });
+
+            renderProfile(currentLang);
         })();
     </script>
 </body>
